@@ -1297,3 +1297,17 @@ button:focus-visible {
     transform: none;
   }
 }
+
+/* ======================================
+   HOMEPAGE HERO BANNER
+   INCREASED IMAGE TRANSPARENCY
+====================================== */
+
+.hero-banner::before {
+  background: linear-gradient(
+    110deg,
+    rgba(8,27,54,.63),
+    rgba(11,31,59,.43),
+    rgba(8,27,54,.57)
+  );
+}
