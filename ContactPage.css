@@ -582,3 +582,24 @@ button:focus-visible {
   }
 
 }
+/* ======================================
+   RESPONSIVE CONTACT HERO
+   PRESERVE ORIGINAL IMAGE PROPORTIONS
+====================================== */
+
+@media (max-width: 900px) {
+
+  .contact-hero {
+    width: 100%;
+
+    height: auto;
+    min-height: 0;
+
+    aspect-ratio: 16 / 9;
+
+    background-size: contain;
+    background-position: center center;
+    background-repeat: no-repeat;
+  }
+
+}
