@@ -215,8 +215,8 @@ h1, h2, h3, h4 {
 .hero-slide-1 {
   background-image:
     linear-gradient(
-      rgba(11, 40, 80, 0.72),
-      rgba(11, 40, 80, 0.82)
+      rgba(11, 40, 80, 0.42),
+      rgba(11, 40, 80, 0.52)
     ),
     url("./Event1.jpeg");
   animation-delay: 0s;
@@ -225,8 +225,8 @@ h1, h2, h3, h4 {
 .hero-slide-2 {
   background-image:
     linear-gradient(
-      rgba(11, 40, 80, 0.72),
-      rgba(11, 40, 80, 0.82)
+      rgba(11, 40, 80, 0.42),
+      rgba(11, 40, 80, 0.52)
     ),
     url("./Event2.jpeg");
   animation-delay: 6s;
@@ -235,8 +235,8 @@ h1, h2, h3, h4 {
 .hero-slide-3 {
   background-image:
     linear-gradient(
-      rgba(11, 40, 80, 0.72),
-      rgba(11, 40, 80, 0.82)
+      rgba(11, 40, 80, 0.42),
+      rgba(11, 40, 80, 0.52)
     ),
     url("./Event3.jpeg");
   background-position: center 25%;
