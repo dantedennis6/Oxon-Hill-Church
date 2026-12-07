@@ -227,7 +227,7 @@ button:focus-visible {
    NO TRANSPARENCY
    NO HTML TEXT
 
-   IMAGE: ContactUs1.png
+   IMAGE: ContactUs1.jpeg
 ====================================== */
 
 .contact-hero {
@@ -239,7 +239,7 @@ button:focus-visible {
 
   background-color: var(--navy-dark);
 
-  background-image: url("./ContactUs1.png");
+  background-image: url("./ContactUs1.jpeg");
 
   /*
      FIT THE ENTIRE IMAGE
