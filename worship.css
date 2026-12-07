@@ -214,8 +214,8 @@ button:focus-visible {
   background-image:
     linear-gradient(
       125deg,
-      rgba(7, 25, 53, .80),
-      rgba(14, 48, 91, .66)
+      rgba(7, 25, 53, .70),
+      rgba(14, 48, 91, .56)
     ),
     url("./Worship1.jpg");
 
