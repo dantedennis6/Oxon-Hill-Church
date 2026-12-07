@@ -231,7 +231,7 @@ button:focus-visible {
   align-items: center;
   justify-content: center;
 
-  background-image: url("./hero-bible.jpeg");
+  background-image: url("./hero-bible.png");
   background-size: cover;
   background-position: left bottom;
   background-repeat: no-repeat;
