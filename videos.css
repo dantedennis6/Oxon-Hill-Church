@@ -223,8 +223,8 @@ button:focus-visible {
 
   background-image:
     linear-gradient(
-      rgba(11,40,80,.32),
-      rgba(11,40,80,.42)
+      rgba(11,40,80,.25),
+      rgba(11,40,80,.35)
     ),
     url("./videos1.png");
 
