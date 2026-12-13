@@ -5,6 +5,14 @@
       "title": "Men's Retreat",
       "date": "2026-10-30",
       "image": "/images/uploads/img_3224.jpeg"
+    },
+    {
+      "status": "upcoming",
+      "title": "New Year's Watch Night",
+      "date": "2026-12-31",
+      "time": "10:30 PM",
+      "description": "Come join us on Zoom as we bring in the new year!\n\nContact the church office for more information.",
+      "image": "/images/uploads/new-year-s-eve-watch-night.jpg"
     }
   ]
 }
