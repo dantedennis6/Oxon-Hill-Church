@@ -24,19 +24,224 @@
   <link rel="stylesheet" href="./footer.css">
 
   <!-- ======================================
-       UPDATED VIDEOS HERO BANNER
+       RESPONSIVE VIDEOS HERO BANNER
        IMAGE: Videos.png
+       ORIGINAL DIMENSIONS: 2048 x 640
   ====================================== -->
 
   <style>
 
+    /* ======================================
+       DESKTOP HERO BANNER
+    ====================================== */
+
     .page-hero {
-      background-image:
+
+      --videos-hero-background:
         linear-gradient(
           rgba(11,40,80,.25),
           rgba(11,40,80,.35)
         ),
         url("./Videos.png");
+
+      background-image: var(--videos-hero-background);
+    }
+
+    /* ======================================
+       TABLETS, IPADS AND LANDSCAPE DEVICES
+
+       DISPLAY THE ENTIRE IMAGE WITHOUT
+       CROPPING OR STRETCHING
+    ====================================== */
+
+    @media (max-width: 1366px), (pointer: coarse) {
+
+      .page-hero {
+        width: 100%;
+
+        height: auto;
+        min-height: 0;
+
+        box-sizing: content-box;
+
+        aspect-ratio: 2048 / 640;
+
+        padding: 0;
+
+        background-size:
+          100% 100%,
+          contain;
+
+        background-position:
+          center center,
+          center center;
+
+        background-repeat:
+          no-repeat,
+          no-repeat;
+
+        background-color: var(--navy-dark);
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .page-hero > .content-width {
+        width: 100%;
+        padding: 16px 25px;
+      }
+
+      .page-hero .eyebrow {
+        font-size: clamp(.75rem, 1.4vw, 1.05rem);
+        margin-bottom: 10px;
+        line-height: 1.4;
+      }
+
+      .page-hero h1 {
+        font-size: clamp(1.6rem, 3.5vw, 3.2rem);
+        line-height: 1.25;
+        margin: 0 auto 12px;
+
+        text-shadow: 0 3px 12px rgba(0,0,0,.85);
+      }
+
+      .page-hero .video-hero-description {
+        max-width: 800px;
+
+        font-size: clamp(.9rem, 1.5vw, 1.09rem);
+        line-height: 1.55;
+
+        margin: 0 auto;
+      }
+
+    }
+
+    /* ======================================
+       MOBILE PHONES
+
+       FULL IMAGE WITH CENTERED HEADING
+       DESCRIPTION BELOW THE IMAGE
+    ====================================== */
+
+    @media (max-width: 700px) {
+
+      .page-hero {
+        display: block;
+
+        width: 100%;
+        height: auto;
+        min-height: 0;
+
+        aspect-ratio: auto;
+        box-sizing: border-box;
+
+        padding: 0;
+
+        background-image: none;
+        background-color: var(--navy-dark);
+      }
+
+      .page-hero > .content-width {
+        width: 100%;
+        max-width: none;
+
+        margin: 0;
+        padding: 0;
+      }
+
+      .video-hero-heading {
+        box-sizing: border-box;
+
+        width: 100%;
+        aspect-ratio: 2048 / 640;
+
+        padding: 8px 12px;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        background-image: var(--videos-hero-background);
+
+        background-size:
+          100% 100%,
+          contain;
+
+        background-position:
+          center center,
+          center center;
+
+        background-repeat:
+          no-repeat,
+          no-repeat;
+
+        background-color: var(--navy-dark);
+
+        text-align: center;
+      }
+
+      .page-hero .eyebrow {
+        font-size: clamp(.65rem, 2.3vw, .9rem);
+        letter-spacing: .08em;
+        line-height: 1.4;
+
+        margin: 0 0 7px;
+
+        text-shadow: 0 2px 6px rgba(0,0,0,.75);
+      }
+
+      .page-hero h1 {
+        font-size: clamp(1.05rem, 4.3vw, 1.9rem);
+        line-height: 1.3;
+
+        margin: 0;
+
+        text-shadow: 0 3px 8px rgba(0,0,0,.85);
+      }
+
+      .page-hero .video-hero-description {
+        width: 100%;
+        max-width: 600px;
+
+        margin: 0 auto;
+        padding: 17px 20px 20px;
+
+        color: #f1f5fb;
+
+        font-size: .95rem;
+        line-height: 1.65;
+        text-align: center;
+        text-wrap: pretty;
+      }
+
+    }
+
+    /* ======================================
+       EXTRA SMALL MOBILE SCREENS
+    ====================================== */
+
+    @media (max-width: 360px) {
+
+      .video-hero-heading {
+        padding: 5px 8px;
+      }
+
+      .page-hero .eyebrow {
+        font-size: .62rem;
+        margin-bottom: 5px;
+      }
+
+      .page-hero h1 {
+        font-size: 1rem;
+      }
+
+      .page-hero .video-hero-description {
+        font-size: .88rem;
+        padding: 14px 15px 17px;
+      }
+
     }
 
   </style>
@@ -108,17 +313,25 @@
 
   <main>
 
-    <!-- HERO BANNER -->
+    <!-- ======================================
+         RESPONSIVE HERO BANNER
+    ====================================== -->
+
     <section class="page-hero" aria-labelledby="page-title">
+
       <div class="content-width">
 
-        <p class="eyebrow">Worship With Us Online</p>
+        <div class="video-hero-heading">
 
-        <h1 id="page-title">
-          Videos and Live Worship
-        </h1>
+          <p class="eyebrow">Worship With Us Online</p>
 
-        <p>
+          <h1 id="page-title">
+            Videos and Live Worship
+          </h1>
+
+        </div>
+
+        <p class="video-hero-description">
           Join us online for Sunday worship,
           explore previous Bible lessons,
           and continue growing in the knowledge
@@ -126,6 +339,7 @@
         </p>
 
       </div>
+
     </section>
 
     <!-- LIVE WORSHIP SECTION -->
