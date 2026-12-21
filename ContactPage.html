@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -23,6 +22,65 @@
 
   <link rel="stylesheet" href="./ContactPage.css">
   <link rel="stylesheet" href="./footer.css">
+
+  <!-- =====================================
+       UPDATED RESPONSIVE CONTACT HERO
+       IMAGE: ContactBanner.png
+       ORIGINAL DIMENSIONS: 2048 x 640
+  ====================================== -->
+
+  <style>
+
+    /* =====================================
+       DESKTOP HERO BANNER
+    ====================================== */
+
+    .contact-hero {
+      position: relative;
+
+      width: 100%;
+
+      background-image: url("./ContactBanner.png");
+
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+
+      background-color: var(--navy-dark);
+
+      overflow: hidden;
+    }
+
+    /* =====================================
+       TABLETS, IPADS AND MOBILE DEVICES
+
+       DISPLAY THE ENTIRE IMAGE WITHOUT
+       CROPPING OR STRETCHING
+    ====================================== */
+
+    @media (max-width: 1366px), (pointer: coarse) {
+
+      .contact-hero {
+        width: 100%;
+
+        height: auto;
+        min-height: 0;
+
+        aspect-ratio: 2048 / 640;
+
+        box-sizing: content-box;
+
+        background-size: contain;
+        background-position: center center;
+        background-repeat: no-repeat;
+
+        overflow: hidden;
+      }
+
+    }
+
+  </style>
+
 </head>
 
 <body>
@@ -94,14 +152,15 @@
 
 
   <!-- =====================================
-       HERO BANNER
-       IMAGE ONLY
+       RESPONSIVE HERO BANNER
+       IMAGE: ContactBanner.png
+       IMAGE ONLY - NO ADDITIONAL OVERLAY
   ====================================== -->
 
   <section
     class="contact-hero"
     role="img"
-    aria-label="Contact Oxon Hill Church of Christ"
+    aria-label="Contact us. We would love to hear from you!"
   >
   </section>
 
@@ -182,7 +241,7 @@
           <!-- DIRECTIONS -->
 
           <a
-            href="https://www.google.com/maps/dir/?api=1&destination=4201+Brinkley+Road,+Temple+Hills,+MD+20748"
+            href="https://www.google.com/maps/dir/?api=1&amp;destination=4201+Brinkley+Road,+Temple+Hills,+MD+20748"
             class="directions-button"
             target="_blank"
             rel="noopener noreferrer"
