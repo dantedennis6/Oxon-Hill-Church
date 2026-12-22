@@ -2,30 +2,421 @@
 <html lang="en">
 
 <head>
+
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
 
   <meta name="description"
         content="Explore special programs, gospel meetings, fellowship gatherings, and upcoming events at Oxon Hill Church of Christ.">
 
   <title>Ministries and Events | Oxon Hill Church of Christ</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- GOOGLE FONTS -->
 
-  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Montserrat:wght@400;600;700;800&display=swap"
-        rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Montserrat:wght@400;600;700;800&display=swap"
+    rel="stylesheet">
 
   <!-- PAGE-SPECIFIC STYLES -->
+
   <link rel="stylesheet" href="./events.css">
   <link rel="stylesheet" href="./footer.css">
+
+  <!-- ======================================
+       STANDARD RESPONSIVE HERO BANNER
+
+       MATCHES ALL WEBSITE HERO BANNERS
+
+       ASPECT RATIO: 16:5
+       MAXIMUM IMAGE HEIGHT: 440PX
+
+       PRESERVES EXISTING SLIDESHOW
+  ====================================== -->
+
+  <style>
+
+    /* ======================================
+       HERO SECTION
+    ====================================== */
+
+    .page-hero {
+      position: relative;
+      isolation: isolate;
+
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+
+      width: 100%;
+      height: auto;
+
+      min-height: 0;
+      max-height: none;
+
+      margin: 0;
+      padding: 0;
+
+      background: none;
+
+      border: none;
+
+      color: var(--white);
+      text-align: center;
+
+      overflow: hidden;
+    }
+
+    /* ======================================
+       STANDARD SLIDESHOW DIMENSIONS
+    ====================================== */
+
+    .page-hero .hero-slideshow {
+      grid-area: 1 / 1;
+
+      position: relative;
+      inset: auto;
+
+      z-index: 0;
+
+      align-self: start;
+
+      width: 100%;
+      height: auto;
+
+      min-height: 0;
+      max-height: 440px;
+
+      aspect-ratio: 16 / 5;
+      box-sizing: content-box;
+
+      background-color: var(--dark-navy);
+
+      border-top: 3px solid var(--orange);
+      border-bottom: 3px solid var(--orange);
+
+      overflow: hidden;
+    }
+
+    /* ======================================
+       SLIDESHOW IMAGES
+
+       EXISTING IMAGES AND ANIMATIONS
+       REMAIN CONTROLLED BY EVENTS.CSS
+    ====================================== */
+
+    .page-hero .hero-slide {
+      background-size:
+        100% 100%,
+        cover;
+
+      background-repeat:
+        no-repeat,
+        no-repeat;
+    }
+
+    /* ======================================
+       HERO CONTENT
+    ====================================== */
+
+    .page-hero .hero-container {
+      grid-area: 1 / 1;
+
+      position: relative;
+      z-index: 1;
+
+      align-self: center;
+      justify-self: center;
+
+      width: 100%;
+      max-width: 850px;
+
+      margin: 0;
+      padding: 15px 25px;
+
+      box-sizing: border-box;
+
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+
+      text-align: center;
+    }
+
+    .page-hero .hero-heading {
+      width: 100%;
+    }
+
+    /* HERO EYEBROW */
+
+    .page-hero .eyebrow {
+      margin: 0 0 12px;
+
+      color: var(--orange);
+
+      font-family: "Montserrat", Arial, sans-serif;
+      font-size: 1.05rem;
+      font-weight: 800;
+
+      letter-spacing: 0.12em;
+      line-height: 1.5;
+
+      text-transform: uppercase;
+
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.75);
+    }
+
+    /* HERO TITLE */
+
+    .page-hero h1 {
+      margin: 0 auto 15px;
+
+      color: var(--white);
+
+      font-family: "Montserrat", Arial, sans-serif;
+      font-size: clamp(2.1rem, 4.5vw, 3.6rem);
+      font-weight: 800;
+      line-height: 1.35;
+
+      text-shadow: 0 3px 12px rgba(0, 0, 0, 0.75);
+    }
+
+    /* ORANGE HEADING ACCENT */
+
+    .page-hero .hero-accent {
+      width: 75px;
+      height: 4px;
+
+      margin: 0 auto 18px;
+
+      background: var(--orange);
+      border-radius: 10px;
+    }
+
+    /* HERO DESCRIPTION */
+
+    .page-hero .hero-description {
+      max-width: 720px;
+
+      margin: 0 auto;
+      padding: 0;
+
+      color: #e4ecf6;
+
+      font-family: "Lato", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.6;
+
+      text-align: center;
+
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
+    }
+
+    /* ======================================
+       LAPTOPS, TABLETS AND IPADS
+    ====================================== */
+
+    @media (max-width: 1408px) {
+
+      .page-hero .hero-container {
+        padding: 10px 18px;
+      }
+
+      .page-hero .eyebrow {
+        font-size: clamp(12px, 1.4vw, 17px);
+        line-height: 1.3;
+
+        margin-bottom: 8px;
+      }
+
+      .page-hero h1 {
+        font-size: clamp(20px, 4vw, 48px);
+        line-height: 1.3;
+
+        margin-bottom: 10px;
+      }
+
+      .page-hero .hero-accent {
+        width: 60px;
+        height: 3px;
+
+        margin-bottom: 12px;
+      }
+
+      .page-hero .hero-description {
+        font-size: clamp(14px, 1.5vw, 17px);
+        line-height: 1.5;
+      }
+
+    }
+
+    /* ======================================
+       MOBILE DEVICES
+
+       MATCH THE SAME BANNER DIMENSIONS
+
+       DISPLAY LONGER DESCRIPTION BELOW
+       THE IMAGE FOR BETTER READABILITY
+    ====================================== */
+
+    @media (max-width: 700px) {
+
+      .page-hero {
+        grid-template-rows: auto auto;
+      }
+
+      .page-hero .hero-container {
+        display: contents;
+      }
+
+      .page-hero .hero-heading {
+        grid-area: 1 / 1;
+
+        position: relative;
+        z-index: 1;
+
+        align-self: center;
+        justify-self: center;
+
+        width: 100%;
+
+        padding: 8px 14px;
+
+        box-sizing: border-box;
+
+        text-align: center;
+      }
+
+      .page-hero .eyebrow {
+        font-size: clamp(10px, 2.4vw, 14px);
+
+        letter-spacing: 0.08em;
+        line-height: 1.2;
+
+        margin-bottom: 5px;
+      }
+
+      .page-hero h1 {
+        font-size: clamp(16px, 4.4vw, 30px);
+        line-height: 1.25;
+
+        margin-bottom: 8px;
+
+        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
+      }
+
+      .page-hero .hero-accent {
+        width: 40px;
+        height: 3px;
+
+        margin: 0 auto;
+      }
+
+      .page-hero .hero-description {
+        grid-area: 2 / 1;
+
+        width: 100%;
+        max-width: 720px;
+
+        margin: 0 auto;
+        padding: 22px 20px 0;
+
+        box-sizing: border-box;
+
+        background: var(--white);
+        color: var(--text);
+
+        font-size: 15px;
+        line-height: 1.75;
+
+        text-align: center;
+        text-shadow: none;
+      }
+
+    }
+
+    /* ======================================
+       SMALL MOBILE DEVICES
+    ====================================== */
+
+    @media (max-width: 480px) {
+
+      .page-hero .hero-heading {
+        padding: 6px 12px;
+      }
+
+      .page-hero .eyebrow {
+        margin-bottom: 4px;
+      }
+
+      .page-hero h1 {
+        font-size: clamp(16px, 4.4vw, 22px);
+
+        margin-bottom: 6px;
+      }
+
+      .page-hero .hero-accent {
+        width: 35px;
+        height: 3px;
+      }
+
+    }
+
+    /* ======================================
+       EXTRA SMALL MOBILE DEVICES
+    ====================================== */
+
+    @media (max-width: 360px) {
+
+      .page-hero .hero-heading {
+        padding: 5px 8px;
+      }
+
+      .page-hero .eyebrow {
+        font-size: 10px;
+      }
+
+      .page-hero h1 {
+        font-size: 16px;
+      }
+
+      .page-hero .hero-description {
+        padding: 20px 15px 0;
+      }
+
+    }
+
+    /* ======================================
+       REDUCED MOTION
+    ====================================== */
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .page-hero h1 {
+        animation: none;
+      }
+
+    }
+
+  </style>
 
 </head>
 
 <body>
 
-  <!-- HEADER -->
+  <!-- ======================================
+       HEADER
+  ====================================== -->
+
   <header class="site-header">
+
     <div class="header-container">
 
       <a class="site-logo"
@@ -33,7 +424,10 @@
          aria-label="Oxon Hill Church of Christ home">
 
         <span class="logo-name">Oxon Hill</span>
-        <span class="logo-subtitle">CHURCH OF CHRIST</span>
+
+        <span class="logo-subtitle">
+          CHURCH OF CHRIST
+        </span>
 
       </a>
 
@@ -54,32 +448,54 @@
            aria-label="Main navigation">
 
         <a href="./">Home</a>
-        <a href="./beliefs.html">What We Believe</a>
-        <a href="./worship.html">Worship</a>
-        <a href="./videos.html">Videos</a>
+
+        <a href="./beliefs.html">
+          What We Believe
+        </a>
+
+        <a href="./worship.html">
+          Worship
+        </a>
+
+        <a href="./videos.html">
+          Videos
+        </a>
 
         <a href="./events.html"
            class="active"
            aria-current="page">
+
           Ministries/Events
+
         </a>
 
-        <a href="./giving.html">Giving</a>
+        <a href="./giving.html">
+          Giving
+        </a>
 
       </nav>
 
       <a href="./ContactPage.html"
          class="contact-button">
+
         Contact Us
+
       </a>
 
     </div>
+
   </header>
 
   <main>
 
-    <!-- HERO -->
-    <section class="page-hero">
+    <!-- ======================================
+         STANDARD RESPONSIVE HERO BANNER
+
+         EXISTING THREE-IMAGE SLIDESHOW
+    ====================================== -->
+
+    <section class="page-hero"
+             aria-labelledby="page-title">
 
       <div class="hero-slideshow"
            aria-hidden="true">
@@ -92,13 +508,20 @@
 
       <div class="hero-container">
 
-        <p class="eyebrow">
-          FELLOWSHIP AND COMMUNITY
-        </p>
+        <div class="hero-heading">
 
-        <h1>Ministries and Events</h1>
+          <p class="eyebrow">
+            FELLOWSHIP AND COMMUNITY
+          </p>
 
-        <div class="hero-accent"></div>
+          <h1 id="page-title">
+            Ministries and Events
+          </h1>
+
+          <div class="hero-accent"
+               aria-hidden="true"></div>
+
+        </div>
 
         <p class="hero-description">
           Stay connected with the Oxon Hill Church of Christ.
@@ -108,16 +531,22 @@
         </p>
 
       </div>
+
     </section>
 
-    <!-- CHURCH CALENDAR -->
+    <!-- ======================================
+         CHURCH CALENDAR
+    ====================================== -->
+
     <section class="calendar-section">
 
       <div class="content-container">
 
         <div class="section-heading">
 
-          <p class="eyebrow">STAY CONNECTED</p>
+          <p class="eyebrow">
+            STAY CONNECTED
+          </p>
 
           <h2>Church Events Calendar</h2>
 
@@ -131,6 +560,8 @@
         <div class="custom-calendar">
 
           <div class="custom-calendar-header">
+
+            <!-- PREVIOUS MONTH -->
 
             <button type="button"
                     class="calendar-nav-button"
@@ -153,6 +584,8 @@
 
             </button>
 
+            <!-- CALENDAR MONTH HEADING -->
+
             <div class="calendar-month-heading">
 
               <p>MONTHLY SCHEDULE</p>
@@ -160,6 +593,8 @@
               <h3 id="calendar-month-title"></h3>
 
             </div>
+
+            <!-- NEXT MONTH -->
 
             <button type="button"
                     class="calendar-nav-button"
@@ -184,12 +619,17 @@
 
           </div>
 
+          <!-- CALENDAR DAYS -->
+
           <div id="calendar-days"
                class="calendar-days"
                aria-live="polite"
                aria-label="Monthly events calendar"
                tabindex="0">
+
           </div>
+
+          <!-- CALENDAR FOOTER -->
 
           <div class="custom-calendar-footer">
 
@@ -214,7 +654,10 @@
 
     </section>
 
-    <!-- UPCOMING EVENTS -->
+    <!-- ======================================
+         UPCOMING EVENTS
+    ====================================== -->
+
     <section class="highlights-section upcoming-section"
              id="upcoming-events">
 
@@ -222,7 +665,9 @@
 
         <div class="section-heading">
 
-          <p class="eyebrow">WHAT'S AHEAD</p>
+          <p class="eyebrow">
+            WHAT'S AHEAD
+          </p>
 
           <h2>Upcoming Events</h2>
 
@@ -235,13 +680,17 @@
 
         <div class="highlights-grid upcoming-grid"
              id="upcoming-events-grid">
+
         </div>
 
       </div>
 
     </section>
 
-    <!-- PAST EVENTS -->
+    <!-- ======================================
+         PAST EVENTS
+    ====================================== -->
+
     <section class="highlights-section past-section"
              id="past-events">
 
@@ -264,13 +713,17 @@
 
         <div class="highlights-grid"
              id="past-events-grid">
+
         </div>
 
       </div>
 
     </section>
 
-    <!-- SCRIPTURE -->
+    <!-- ======================================
+         SCRIPTURE
+    ====================================== -->
+
     <section class="scripture-section">
 
       <div class="content-container">
@@ -291,7 +744,9 @@
           </blockquote>
 
           <p class="scripture-reference">
+
             Hebrews 10:24–25 (KJV)
+
           </p>
 
         </div>
@@ -300,7 +755,10 @@
 
     </section>
 
-    <!-- INVITATION -->
+    <!-- ======================================
+         INVITATION
+    ====================================== -->
+
     <section class="invitation-section">
 
       <div class="content-container invitation-content">
@@ -321,12 +779,16 @@
 
           <a href="./ContactPage.html"
              class="primary-button">
+
             Contact Us
+
           </a>
 
           <a href="./worship.html"
              class="secondary-button">
+
             Learn About Our Worship
+
           </a>
 
         </div>
@@ -337,16 +799,17 @@
 
   </main>
 
-  <!-- =====================================
+  <!-- ======================================
        STANDARD WEBSITE FOOTER
        SHARED WITH ALL WEBSITE PAGES
-  ===================================== -->
+  ====================================== -->
 
   <footer class="site-footer">
 
     <div class="footer-container">
 
       <!-- CHURCH DESCRIPTION -->
+
       <div class="footer-column footer-about">
 
         <h3>Oxon Hill Church of Christ</h3>
@@ -360,6 +823,7 @@
       </div>
 
       <!-- QUICK LINKS -->
+
       <div class="footer-column">
 
         <h3>Quick Links</h3>
@@ -374,6 +838,7 @@
       </div>
 
       <!-- VISIT US -->
+
       <div class="footer-column">
 
         <h3>Visit Us</h3>
@@ -384,16 +849,21 @@
         </p>
 
         <a href="tel:+13018945412">
+
           (301) 894-5412
+
         </a>
 
         <a href="mailto:1oxonhillcoc@gmail.com">
+
           1oxonhillcoc@gmail.com
+
         </a>
 
       </div>
 
       <!-- SOCIAL MEDIA -->
+
       <div class="footer-column">
 
         <h3>Connect With Us</h3>
@@ -401,6 +871,7 @@
         <div class="footer-social-links">
 
           <!-- FACEBOOK -->
+
           <a
             href="https://www.facebook.com/p/Oxon-Hill-Church-of-Christ-100064627841522/"
             class="footer-social-icon facebook-icon"
@@ -421,6 +892,7 @@
           </a>
 
           <!-- YOUTUBE -->
+
           <a
             href="https://www.youtube.com/@oxonhill-r8r"
             class="footer-social-icon youtube-icon"
@@ -446,6 +918,8 @@
 
     </div>
 
+    <!-- COPYRIGHT -->
+
     <div class="footer-bottom">
 
       &copy; <span id="current-year"></span>
@@ -456,9 +930,9 @@
 
   </footer>
 
-  <!-- =====================================
+  <!-- ======================================
        CALENDAR JAVASCRIPT
-  ===================================== -->
+  ====================================== -->
 
   <script>
 
@@ -496,6 +970,9 @@
       });
 
     });
+
+
+    /* AUTOMATIC COPYRIGHT YEAR */
 
     document.getElementById("current-year").textContent =
       new Date().getFullYear();
@@ -594,10 +1071,14 @@
 
     }
 
-    const initialToday = getEasternToday();
+    const initialToday =
+      getEasternToday();
 
-    let displayedYear = initialToday.year;
-    let displayedMonth = initialToday.month;
+    let displayedYear =
+      initialToday.year;
+
+    let displayedMonth =
+      initialToday.month;
 
 
     /* ANNUAL HOLIDAYS */
@@ -607,13 +1088,16 @@
       const holidays = [];
 
       function addHoliday(title) {
+
         holidays.push({
           title: title,
           time: ""
         });
+
       }
 
       const fixedHolidays = {
+
         "01-01": "New Year's Day",
         "06-19": "Juneteenth",
         "07-04": "Independence Day",
@@ -621,6 +1105,7 @@
         "12-24": "Christmas Eve",
         "12-25": "Christmas Day",
         "12-31": "New Year's Eve"
+
       };
 
       const dateKey =
@@ -747,7 +1232,8 @@
 
       }
 
-      const easter = getEasterDate(year);
+      const easter =
+        getEasterDate(year);
 
       if (
         month === easter.getMonth() &&
@@ -840,7 +1326,8 @@
           0
         ).getDate();
 
-      const today = getEasternToday();
+      const today =
+        getEasternToday();
 
       for (
         let day = 1;
@@ -858,19 +1345,23 @@
         const weekday =
           weekdayNames[currentDate.getDay()];
 
-        const dateKey = formatDateKey(
-          displayedYear,
-          displayedMonth,
-          day
-        );
+        const dateKey =
+          formatDateKey(
+            displayedYear,
+            displayedMonth,
+            day
+          );
 
         const allEvents = [
+
           ...getRecurringEvents(
             displayedYear,
             displayedMonth,
             day
           ),
+
           ...(specialEvents[dateKey] || [])
+
         ];
 
         const isToday =
@@ -922,6 +1413,7 @@
         weekdayLabel.textContent = weekday;
 
         dateColumn.appendChild(dateNumber);
+
         dateColumn.appendChild(weekdayLabel);
 
         if (isToday) {
@@ -999,6 +1491,7 @@
         }
 
         dayRow.appendChild(dateColumn);
+
         dayRow.appendChild(eventsColumn);
 
         calendarDays.appendChild(dayRow);
@@ -1008,7 +1501,9 @@
       if (scrollToToday) {
 
         requestAnimationFrame(() => {
+
           scrollCalendarToToday();
+
         });
 
       }
@@ -1016,7 +1511,7 @@
     }
 
 
-    /* CALENDAR NAVIGATION */
+    /* PREVIOUS MONTH */
 
     document.getElementById("previous-month")
       .addEventListener("click", () => {
@@ -1024,13 +1519,18 @@
         displayedMonth--;
 
         if (displayedMonth < 0) {
+
           displayedMonth = 11;
           displayedYear--;
+
         }
 
         renderCalendar(false);
 
       });
+
+
+    /* NEXT MONTH */
 
     document.getElementById("next-month")
       .addEventListener("click", () => {
@@ -1038,8 +1538,10 @@
         displayedMonth++;
 
         if (displayedMonth > 11) {
+
           displayedMonth = 0;
           displayedYear++;
+
         }
 
         renderCalendar(false);
@@ -1052,7 +1554,8 @@
     document.getElementById("current-month-button")
       .addEventListener("click", () => {
 
-        const today = getEasternToday();
+        const today =
+          getEasternToday();
 
         displayedYear = today.year;
         displayedMonth = today.month;
@@ -1067,13 +1570,19 @@
     renderCalendar(true);
 
     loadSpecialEvents().then(() => {
+
       renderCalendar(true);
+
     });
 
   </script>
 
-  <!-- FEATURED EVENTS -->
+  <!-- ======================================
+       FEATURED EVENTS
+  ====================================== -->
+
   <script src="./featured-events.js" defer></script>
 
 </body>
+
 </html>
