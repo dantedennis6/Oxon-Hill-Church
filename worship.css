@@ -1,7 +1,10 @@
-
 /* ======================================
    OXON HILL CHURCH OF CHRIST
    WORSHIP PAGE
+   WORSHIP.CSS
+
+   HEADER STYLES: HEADER.CSS
+   FOOTER STYLES: FOOTER.CSS
 ====================================== */
 
 :root {
@@ -15,198 +18,68 @@
   --soft: #f5f8fc;
 }
 
-/* GLOBAL */
+
+/* ======================================
+   GLOBAL
+====================================== */
 
 * {
   box-sizing: border-box;
 }
 
+
 html {
   scroll-behavior: smooth;
 }
 
+
 body {
   margin: 0;
+
   background: var(--white);
   color: var(--text);
+
   font-family: "Lato", Arial, sans-serif;
+
   line-height: 1.7;
 }
+
 
 a {
   text-decoration: none;
 }
 
+
 a:focus-visible,
 summary:focus-visible,
 button:focus-visible {
   outline: 3px solid var(--orange);
+
   outline-offset: 4px;
 }
 
+
 .content-width {
   max-width: 1150px;
+
   margin-left: auto;
   margin-right: auto;
+
   padding-left: 25px;
   padding-right: 25px;
 }
 
-/* ======================================
-   HEADER
-====================================== */
-
-.site-header {
-  width: 100%;
-  background: var(--white);
-  padding: 0;
-  box-shadow: 0 2px 12px rgba(0,0,0,.07);
-  position: relative;
-  z-index: 100;
-}
-
-.header-container {
-  width: min(1320px, 96%);
-  max-width: 1320px;
-  min-height: 94px;
-  margin: auto;
-
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 22px;
-}
-
-/* CHURCH LOGO */
-
-.site-logo {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: center;
-
-  flex: 0 0 190px;
-  width: 190px;
-  min-width: 190px;
-
-  color: var(--navy);
-  white-space: nowrap;
-}
-
-.logo-name {
-  display: block;
-  font-family: "Montserrat", sans-serif;
-  font-size: 25px;
-  font-weight: 800;
-  line-height: 1.1;
-  letter-spacing: 0;
-}
-
-.logo-subtitle {
-  display: block;
-  font-family: "Montserrat", sans-serif;
-  font-size: 14px;
-  font-weight: 800;
-  line-height: 1.25;
-  letter-spacing: 1.5px;
-  margin-top: 5px;
-  color: var(--navy);
-  white-space: nowrap;
-}
-
-/* NAVIGATION */
-
-.main-nav {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-wrap: nowrap;
-  gap: 20px;
-  margin: 0;
-  padding: 0;
-}
-
-.main-nav .nav-link {
-  display: inline-block;
-  padding: 0;
-  color: var(--navy-dark);
-
-  font-family: "Montserrat", Arial, sans-serif;
-  font-size: 12px;
-  font-weight: 700;
-  white-space: nowrap;
-  text-align: center;
-
-  transition:
-    color .25s ease,
-    transform .25s ease;
-}
-
-.main-nav .nav-link:hover {
-  color: var(--orange);
-  transform: translateY(-2px);
-}
-
-.main-nav .nav-link.active,
-.main-nav .nav-link[aria-current="page"] {
-  color: var(--orange);
-}
-
-/* CONTACT BUTTON */
-
-.contact-button {
-  display: inline-block;
-  flex-shrink: 0;
-  padding: 13px 22px;
-
-  background: var(--orange);
-  color: var(--white);
-  border: none;
-  border-radius: 7px;
-
-  font-family: "Montserrat", Arial, sans-serif;
-  font-size: 13px;
-  font-weight: 700;
-  text-align: center;
-  white-space: nowrap;
-
-  transition:
-    background .25s ease,
-    transform .25s ease,
-    box-shadow .25s ease;
-}
-
-.contact-button:hover {
-  background: var(--orange-dark);
-  transform: translateY(-3px);
-  box-shadow: 0 8px 20px rgba(243,107,28,.22);
-}
-
-/* MOBILE MENU */
-
-.menu-toggle {
-  display: none;
-  background: none;
-  border: none;
-  cursor: pointer;
-  padding: 10px;
-}
-
-.menu-toggle span {
-  display: block;
-  width: 25px;
-  height: 3px;
-  background: var(--navy);
-  margin: 5px 0;
-  border-radius: 3px;
-}
 
 /* ======================================
    HERO BANNER - WORSHIP1.JPG
+
+   RESPONSIVE HERO OVERRIDES ARE
+   LOCATED IN WORSHIP.HTML
 ====================================== */
 
 .page-hero {
   position: relative;
+
   isolation: isolate;
 
   background-color: var(--navy-dark);
@@ -220,10 +93,13 @@ button:focus-visible {
     url("./Worship1.jpg");
 
   background-position: center center;
+
   background-repeat: no-repeat;
+
   background-size: cover;
 
   color: var(--white);
+
   text-align: center;
 
   border-top: 3px solid var(--orange);
@@ -232,39 +108,58 @@ button:focus-visible {
   padding: 96px 0 100px;
 }
 
+
 .hero-content {
   position: relative;
+
   z-index: 1;
 }
 
-/* ORANGE SECTION LABELS */
+
+/* ======================================
+   ORANGE SECTION LABELS
+====================================== */
 
 .eyebrow {
   margin: 0 0 12px;
+
   color: var(--orange);
 
   font-family: "Montserrat", Arial, sans-serif;
+
   font-size: 1.05rem;
   font-weight: 800;
+
   letter-spacing: .12em;
+
   line-height: 1.5;
+
   text-transform: uppercase;
 }
+
 
 .page-hero .eyebrow {
   color: var(--orange);
 }
 
-/* HERO TITLE */
+
+/* ======================================
+   HERO TITLE
+====================================== */
 
 .page-hero h1 {
   margin: 0 auto 20px;
+
   max-width: 900px;
 
   color: var(--white);
+
   font-family: "Montserrat", Arial, sans-serif;
+
   font-size: clamp(2.1rem, 4.5vw, 3.5rem);
+
   line-height: 1.22;
+
   font-weight: 800;
 
   text-shadow: 0 3px 12px rgba(0,0,0,.75);
@@ -272,25 +167,36 @@ button:focus-visible {
   animation: heroFadeIn 1.5s ease-out both;
 }
 
+
 @keyframes heroFadeIn {
+
   from {
     opacity: 0;
+
     transform: translateY(20px);
   }
 
   to {
     opacity: 1;
+
     transform: translateY(0);
   }
+
 }
+
 
 .page-hero p:last-child {
   max-width: 850px;
+
   margin: 0 auto;
+
   font-size: 1.09rem;
+
   color: #f1f5fb;
+
   text-shadow: 0 2px 8px rgba(0,0,0,.65);
 }
+
 
 /* ======================================
    WORSHIP SECTION
@@ -299,31 +205,44 @@ button:focus-visible {
 .worship-section {
   padding-top: 66px;
   padding-bottom: 76px;
+
   position: relative;
+
   transition: box-shadow .6s ease;
 }
 
+
 .section-intro {
   max-width: 830px;
+
   margin: 0 auto 32px;
+
   text-align: center;
 }
+
 
 .section-intro h2,
 .invitation-inner h2 {
   margin: 0 0 15px;
+
   color: var(--navy);
 
   font-family: "Montserrat", Arial, sans-serif;
+
   font-size: clamp(1.6rem, 3vw, 2.3rem);
+
   font-weight: 800;
+
   line-height: 1.3;
 }
 
+
 .section-intro > p:last-child {
   margin: 0 auto;
+
   font-size: 1.02rem;
 }
+
 
 /* ======================================
    EXPANDABLE WORSHIP CARDS
@@ -331,17 +250,24 @@ button:focus-visible {
 
 .card-list {
   max-width: 940px;
+
   margin: 0 auto;
 
   display: grid;
+
   gap: 18px;
 }
 
+
 .worship-card {
   position: relative;
+
   background: var(--white);
+
   border: 2px solid #cad7e5;
+
   border-radius: 10px;
+
   overflow: hidden;
 
   box-shadow: 0 2px 8px rgba(21,59,114,.04);
@@ -354,8 +280,14 @@ button:focus-visible {
   will-change: height;
 }
 
+
+/* ======================================
+   WORSHIP CARD HOVER EFFECT
+====================================== */
+
 .worship-card:hover {
   transform: translateY(-6px) scale(1.01);
+
   border-color: var(--orange);
 
   box-shadow:
@@ -365,10 +297,13 @@ button:focus-visible {
   z-index: 2;
 }
 
+
 .worship-card[open] {
   border-color: var(--orange);
+
   box-shadow: 0 8px 22px rgba(21,59,114,.12);
 }
+
 
 .worship-card[open]:hover {
   transform: translateY(-6px) scale(1.01);
@@ -378,200 +313,297 @@ button:focus-visible {
     0 0 8px rgba(243,107,28,.12);
 }
 
+
+/* ======================================
+   WORSHIP CARD SUMMARY
+====================================== */
+
 .worship-card summary {
   display: flex;
+
   align-items: center;
+
   gap: 18px;
 
   padding: 20px 23px;
+
   cursor: pointer;
+
   list-style: none;
 }
+
 
 .worship-card summary::-webkit-details-marker {
   display: none;
 }
 
+
+/* ======================================
+   WORSHIP CARD NUMBERS
+====================================== */
+
 .card-number {
   display: flex;
+
   flex: none;
+
   align-items: center;
   justify-content: center;
 
   width: 48px;
   height: 48px;
+
   border-radius: 9px;
 
   background: var(--navy);
+
   color: var(--white);
 
   font-family: "Montserrat", Arial, sans-serif;
+
   font-size: 1.05rem;
+
   font-weight: 800;
 }
 
+
+/* ======================================
+   WORSHIP CARD LABELS
+====================================== */
+
 .card-label {
   flex: 1;
+
   min-width: 0;
 
   display: flex;
+
   flex-direction: column;
+
   gap: 3px;
 }
+
 
 .card-label strong {
   color: var(--navy);
 
   font-family: "Montserrat", Arial, sans-serif;
+
   font-size: clamp(1rem, 2vw, 1.17rem);
+
   font-weight: 800;
+
   line-height: 1.4;
 }
 
+
 .card-label > span {
   font-size: .97rem;
+
   line-height: 1.55;
 }
 
-/* READING STATUS */
+
+/* ======================================
+   READING STATUS
+====================================== */
 
 .reading-status {
   display: inline-flex;
+
   align-items: center;
   justify-content: center;
+
   gap: 6px;
+
   flex-shrink: 0;
 
   font-family: "Montserrat", Arial, sans-serif;
+
   font-size: 11px;
   font-weight: 700;
+
   line-height: 1.3;
+
   white-space: nowrap;
 
   transition: color .25s ease;
 }
 
+
 .status-dot {
   display: inline-block;
+
   flex-shrink: 0;
 
   width: 8px;
   height: 8px;
+
   border-radius: 50%;
 }
+
+
+/* UNREAD STATUS */
 
 .reading-status.unread {
   color: #a62020;
 }
 
+
 .reading-status.unread .status-dot {
   background: #c62828;
 }
+
+
+/* READ STATUS */
 
 .reading-status.read {
   color: #176b36;
 }
 
+
 .reading-status.read .status-dot {
   background: #21834a;
 }
 
-/* PLUS / MINUS ICON */
+
+/* ======================================
+   PLUS / MINUS ICON
+====================================== */
 
 .toggle {
   position: relative;
+
   flex: none;
 
   width: 30px;
   height: 30px;
+
   border-radius: 50%;
 
   background: #e9eff7;
 }
 
+
 .toggle::before,
 .toggle::after {
   content: "";
+
   position: absolute;
+
   top: 50%;
   left: 50%;
 
   width: 12px;
   height: 2px;
+
   background: var(--navy);
 
   transform: translate(-50%, -50%);
 }
 
+
 .toggle::after {
   transform: translate(-50%, -50%) rotate(90deg);
+
   transition: transform .45s ease;
 }
+
 
 .worship-card[open] .toggle::after {
   transform: translate(-50%, -50%) rotate(0);
 }
 
-/* EXPANDED SCRIPTURE CONTENT */
+
+/* ======================================
+   EXPANDED SCRIPTURE CONTENT
+====================================== */
 
 .card-content {
   padding: 18px 26px 26px 89px;
+
   border-top: 1px solid var(--border);
 }
+
 
 .card-content > p {
   margin: 0 0 17px;
 }
 
+
 .card-content blockquote {
   margin: 13px 0 0;
+
   padding: 18px 20px;
 
   border-left: 4px solid var(--orange);
+
   border-radius: 0 8px 8px 0;
 
   background: var(--soft);
 }
 
+
 .card-content blockquote strong {
   display: block;
+
   margin-bottom: 7px;
 
   color: var(--navy);
+
   font-family: "Montserrat", Arial, sans-serif;
+
   font-size: .96rem;
 }
+
 
 .card-content blockquote p {
   margin: 0;
 }
 
-/* KJV SCRIPTURE NOTICE */
+
+/* ======================================
+   KJV SCRIPTURE NOTICE
+====================================== */
 
 .translation-note {
   max-width: 940px;
+
   margin: 20px auto 0;
+
   text-align: center;
 
   color: var(--orange);
+
   font-size: .88rem;
 }
 
+
+/* ======================================
+   SCRIPTURE UNRAVEL ANIMATION
+====================================== */
+
 @keyframes scriptureUnravel {
+
   from {
     opacity: 0;
+
     transform: translateY(-12px);
   }
 
   to {
     opacity: 1;
+
     transform: translateY(0);
   }
+
 }
+
 
 .worship-card[open] .card-content {
   animation: scriptureUnravel .65s ease-out both;
 }
+
 
 /* ======================================
    OVAL SPOTLIGHT EFFECT
@@ -579,6 +611,7 @@ button:focus-visible {
 
 .worship-spotlight-overlay {
   position: fixed;
+
   inset: 0;
 
   background: radial-gradient(
@@ -590,7 +623,9 @@ button:focus-visible {
   );
 
   opacity: 0;
+
   visibility: hidden;
+
   pointer-events: none;
 
   z-index: 150;
@@ -600,14 +635,18 @@ button:focus-visible {
     visibility .7s ease;
 }
 
+
 .worship-spotlight-overlay.active {
   opacity: 1;
+
   visibility: visible;
 }
+
 
 .worship-section.spotlight-active {
   box-shadow: 0 0 45px rgba(243,107,28,.15);
 }
+
 
 /* ======================================
    WORSHIP AND BIBLE STUDY SCHEDULE
@@ -615,23 +654,34 @@ button:focus-visible {
 
 .schedule-section {
   background: var(--soft);
+
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
 
   padding: 65px 0 75px;
 }
 
+
 .schedule-grid {
   display: grid;
+
   grid-template-columns: repeat(3, minmax(0, 1fr));
+
   gap: 20px;
 }
+
+
+/* ======================================
+   SCHEDULE DAY CARDS
+====================================== */
 
 .day-card {
   padding: 24px;
 
   background: var(--white);
+
   border: 1px solid #b9cbdd;
+
   border-radius: 10px;
 
   transition:
@@ -640,25 +690,36 @@ button:focus-visible {
     box-shadow .25s ease;
 }
 
+
 .day-card:hover {
   transform: translateY(-4px);
+
   border-color: var(--orange);
+
   box-shadow: 0 8px 22px rgba(21,59,114,.12);
 }
 
+
 .day-card h3 {
   position: relative;
+
   margin: 0 0 17px;
+
   padding-left: 16px;
 
   color: var(--navy);
+
   font-family: "Montserrat", Arial, sans-serif;
+
   font-size: 1.35rem;
 }
 
+
 .day-card h3::before {
   content: "";
+
   position: absolute;
+
   left: 0;
   top: 7px;
 
@@ -666,47 +727,67 @@ button:focus-visible {
   height: 23px;
 
   background: var(--orange);
+
   border-radius: 3px;
 }
 
+
 .schedule-line {
   display: flex;
+
   justify-content: space-between;
+
   gap: 10px;
 
   padding: 12px 0;
+
   border-top: 1px solid var(--border);
+
   font-size: .95rem;
 }
 
+
 .schedule-line strong {
   flex: none;
+
   color: var(--navy);
+
   white-space: nowrap;
 }
 
+
 .schedule-line small {
   display: block;
+
   font-size: .82rem;
+
   margin-top: 5px;
+
   line-height: 1.45;
 }
+
 
 /* BRIGHT ORANGE SATURDAY NOTICE */
 
 .schedule-line .schedule-exception {
   color: var(--orange);
+
   font-style: italic;
 }
+
 
 /* BRIGHT ORANGE ZOOM NOTICE */
 
 .schedule-note {
   margin: 15px 0 0;
+
   color: var(--orange);
+
   font-size: .9rem;
+
   font-style: italic;
 }
+
 
 /* ======================================
    CLOSING INVITATION
@@ -714,47 +795,68 @@ button:focus-visible {
 
 .invitation-section {
   background: #fff5ee;
+
   border-top: 1px solid #f5d8c5;
+
   padding: 68px 0 75px;
 }
+
 
 .invitation-inner {
   text-align: center;
 }
 
+
 .invitation-inner > p {
   max-width: 750px;
+
   margin: 0 auto 18px;
+
   font-size: 1.06rem;
 }
 
+
 .invitation-address {
   font-weight: 700;
+
   color: var(--navy);
 }
 
+
 .invitation-actions {
   display: flex;
+
   justify-content: center;
+
   flex-wrap: wrap;
+
   gap: 13px;
+
   margin-top: 25px;
 }
 
-/* INVITATION BUTTONS */
+
+/* ======================================
+   INVITATION BUTTONS
+====================================== */
 
 .primary-button,
 .secondary-button {
   display: inline-block;
+
   padding: 13px 22px;
 
   border: none;
+
   border-radius: 7px;
 
   font-family: "Montserrat", Arial, sans-serif;
+
   font-size: 13px;
   font-weight: 700;
+
   text-align: center;
+
   white-space: nowrap;
 
   transition:
@@ -763,56 +865,53 @@ button:focus-visible {
     box-shadow .25s ease;
 }
 
+
+/* DIRECTIONS BUTTON */
+
 .primary-button {
   background: var(--navy);
+
   color: var(--white);
 }
+
 
 .primary-button:hover {
   background: var(--navy-dark);
+
   transform: translateY(-3px);
+
   box-shadow: 0 8px 20px rgba(21,59,114,.22);
 }
 
+
+/* CONTACT BUTTON IN CLOSING INVITATION */
+
 .secondary-button {
   background: var(--orange);
+
   color: var(--white);
 }
 
+
 .secondary-button:hover {
   background: var(--orange-dark);
+
   transform: translateY(-3px);
+
   box-shadow: 0 8px 20px rgba(243,107,28,.22);
 }
 
-/* ======================================
-   SHARED FOOTER
-
-   All footer styling is maintained in
-   footer.css, which is loaded after
-   worship.css in worship.html.
-====================================== */
 
 /* ======================================
-   TABLET HEADER
+   SHARED HEADER AND FOOTER
+
+   HEADER STYLING IS MAINTAINED
+   SEPARATELY IN HEADER.CSS
+
+   FOOTER STYLING IS MAINTAINED
+   SEPARATELY IN FOOTER.CSS
 ====================================== */
 
-@media (max-width: 1100px) {
-
-  .site-header .header-container {
-    flex-wrap: wrap;
-    justify-content: space-between;
-    padding: 18px 0;
-  }
-
-  .site-header .main-nav {
-    order: 3;
-    width: 100%;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 16px;
-  }
-}
 
 /* ======================================
    TABLET CONTENT
@@ -823,73 +922,9 @@ button:focus-visible {
   .schedule-grid {
     grid-template-columns: 1fr 1fr;
   }
+
 }
 
-/* ======================================
-   MOBILE HEADER
-====================================== */
-
-@media (max-width: 700px) {
-
-  .site-header .header-container {
-    width: 92%;
-    min-height: 75px;
-    gap: 10px;
-  }
-
-  .site-header .site-logo {
-    flex: 0 0 165px;
-    width: 165px;
-    min-width: 165px;
-  }
-
-  .site-header .logo-name {
-    font-size: 21px;
-  }
-
-  .site-header .logo-subtitle {
-    font-size: 11px;
-    letter-spacing: 1px;
-    margin-top: 5px;
-  }
-
-  .site-header .menu-toggle {
-    display: block;
-    margin-left: auto;
-    order: 1;
-  }
-
-  .site-header .main-nav {
-    display: none;
-    order: 3;
-    width: 100%;
-
-    flex-direction: column;
-    align-items: stretch;
-    flex-wrap: nowrap;
-    gap: 0;
-
-    padding: 12px 0;
-    border-top: 1px solid var(--border);
-  }
-
-  .site-header .main-nav.open {
-    display: flex;
-  }
-
-  .site-header .main-nav .nav-link {
-    display: block;
-    padding: 13px 10px;
-    font-size: 13px;
-    text-align: left;
-  }
-
-  .site-header .contact-button {
-    order: 2;
-    padding: 10px 13px;
-    font-size: 11px;
-  }
-}
 
 /* ======================================
    MOBILE CONTENT
@@ -899,107 +934,113 @@ button:focus-visible {
 
   .content-width {
     padding-left: 15px;
+
     padding-right: 15px;
   }
 
+
+  /* HERO SECTION */
+
   .page-hero {
     padding: 70px 0 76px;
+
     background-position: center center;
   }
+
 
   .page-hero h1 {
     font-size: 2.05rem;
   }
 
+
+  /* WORSHIP SECTION */
+
   .worship-section {
     padding-top: 45px;
+
     padding-bottom: 55px;
   }
 
+
   .worship-card summary {
     padding: 16px 12px;
+
     gap: 10px;
   }
+
 
   .card-number {
     width: 40px;
     height: 40px;
+
     font-size: .9rem;
   }
+
 
   .card-label strong {
     font-size: .98rem;
   }
 
+
   .card-label > span {
     font-size: .91rem;
   }
 
+
+  /* READING STATUS */
+
   .reading-status {
     gap: 4px;
+
     font-size: 10px;
   }
+
 
   .status-dot {
     width: 7px;
     height: 7px;
   }
 
+
+  /* EXPANDABLE CARD ICON */
+
   .toggle {
     width: 26px;
     height: 26px;
   }
 
+
   .card-content {
     padding: 18px 16px 20px;
   }
+
+
+  /* WORSHIP SCHEDULE */
 
   .schedule-section {
     padding: 45px 0 55px;
   }
 
+
   .schedule-grid {
     grid-template-columns: 1fr;
   }
 
+
+  /* CLOSING INVITATION */
+
   .invitation-section {
     padding: 50px 0 58px;
   }
+
 }
 
-/* ======================================
-   NARROW MOBILE SCREENS
-====================================== */
-
-@media (max-width: 390px) {
-
-  .site-header .site-logo {
-    flex-basis: 145px;
-    width: 145px;
-    min-width: 145px;
-  }
-
-  .site-header .logo-name {
-    font-size: 19px;
-  }
-
-  .site-header .logo-subtitle {
-    font-size: 9.5px;
-    letter-spacing: .8px;
-  }
-
-  .site-header .contact-button {
-    padding: 9px 10px;
-    font-size: 10px;
-  }
-
-  .site-header .menu-toggle {
-    padding: 6px;
-  }
-}
 
 /* ======================================
    REDUCED MOTION
+
+   HEADER ACCESSIBILITY IS HANDLED
+   SEPARATELY BY HEADER.CSS
 ====================================== */
 
 @media (prefers-reduced-motion: reduce) {
@@ -1008,16 +1049,17 @@ button:focus-visible {
     scroll-behavior: auto;
   }
 
+
   .page-hero h1 {
     animation: none;
   }
+
 
   .worship-card[open] .card-content {
     animation: none !important;
   }
 
-  .nav-link,
-  .contact-button,
+
   .worship-card,
   .toggle::after,
   .reading-status,
@@ -1029,8 +1071,7 @@ button:focus-visible {
     transition: none;
   }
 
-  .nav-link:hover,
-  .contact-button:hover,
+
   .worship-card:hover,
   .worship-card[open]:hover,
   .day-card:hover,
@@ -1038,4 +1079,5 @@ button:focus-visible {
   .secondary-button:hover {
     transform: none;
   }
+
 }
