@@ -31,228 +31,43 @@
   <!-- PAGE STYLES -->
 
   <link rel="stylesheet" href="./ContactPage.css">
+
+  <!-- SHARED WEBSITE HEADER -->
+
+  <link rel="stylesheet" href="./header.css">
+
+  <!-- SHARED WEBSITE FOOTER -->
+
   <link rel="stylesheet" href="./footer.css">
 
-  <!-- ======================================
-       STANDARD RESPONSIVE HERO BANNER
+  <!-- SHARED HEADER JAVASCRIPT -->
 
-       MATCHES ALL WEBSITE HERO BANNERS
-
-       IMAGE: ContactUsHeroBanner.png
-       ASPECT RATIO: 16:5
-       MAXIMUM CONTENT HEIGHT: 440PX
-
-       IMAGE ONLY
-       NO DARK OVERLAY
-       NO ADDITIONAL HTML TEXT
-       NO IMAGE DISTORTION
-  ====================================== -->
-
-  <style>
-
-    /* ======================================
-       DESKTOP HERO BANNER
-    ====================================== */
-
-    .contact-hero {
-      position: relative;
-
-      width: 100%;
-      height: auto;
-
-      min-height: 0;
-      max-height: 440px;
-
-      aspect-ratio: 16 / 5;
-      box-sizing: content-box;
-
-      margin: 0;
-      padding: 0;
-
-      background-color: var(--navy-dark);
-
-      background-image: url("./ContactUsHeroBanner.png");
-
-      background-size: cover;
-      background-position: center center;
-      background-repeat: no-repeat;
-
-      border-top: 3px solid var(--orange);
-      border-bottom: 3px solid var(--orange);
-
-      overflow: hidden;
-    }
-
-    /* ======================================
-       ENSURE THERE IS NO IMAGE OVERLAY
-    ====================================== */
-
-    .contact-hero::before,
-    .contact-hero::after {
-      content: none;
-      display: none;
-    }
-
-    /* ======================================
-       TABLETS, IPADS AND SMALLER DESKTOPS
-
-       PRESERVE THE ENTIRE IMAGE WITHOUT
-       CROPPING OR DISTORTION
-    ====================================== */
-
-    @media (max-width: 1408px) {
-
-      .contact-hero {
-        width: 100%;
-        height: auto;
-
-        min-height: 0;
-        max-height: 440px;
-
-        aspect-ratio: 16 / 5;
-
-        background-size: contain;
-        background-position: center center;
-        background-repeat: no-repeat;
-
-        overflow: hidden;
-      }
-
-    }
-
-    /* ======================================
-       MOBILE PHONES
-
-       MAINTAIN THE SAME IMAGE PROPORTIONS
-       AS ALL OTHER WEBSITE BANNERS
-    ====================================== */
-
-    @media (max-width: 700px) {
-
-      .contact-hero {
-        width: 100%;
-        height: auto;
-
-        min-height: 0;
-
-        aspect-ratio: 16 / 5;
-
-        background-size: contain;
-        background-position: center center;
-      }
-
-    }
-
-    /* ======================================
-       SMALL MOBILE DEVICES
-    ====================================== */
-
-    @media (max-width: 480px) {
-
-      .contact-hero {
-        width: 100%;
-        height: auto;
-
-        min-height: 0;
-
-        aspect-ratio: 16 / 5;
-
-        background-size: contain;
-      }
-
-    }
-
-  </style>
+  <script src="./header.js" defer></script>
 
 </head>
 
 <body>
 
   <!-- ======================================
-       HEADER
+       SHARED WEBSITE HEADER
+
+       AUTOMATICALLY LOADED FROM header.html
+       CONTROLLED BY header.js
+       STYLED BY header.css
   ====================================== -->
 
-  <header class="site-header">
-
-    <div class="header-container">
-
-      <a href="./"
-         class="site-logo"
-         aria-label="Oxon Hill Church of Christ Home">
-
-        <span class="logo-name">Oxon Hill</span>
-
-        <span class="logo-subtitle">
-          CHURCH OF CHRIST
-        </span>
-
-      </a>
-
-      <nav class="main-nav"
-           id="mainNav"
-           aria-label="Main navigation">
-
-        <a href="./" class="nav-link">
-          Home
-        </a>
-
-        <a href="./beliefs.html" class="nav-link">
-          What We Believe
-        </a>
-
-        <a href="./worship.html" class="nav-link">
-          Worship
-        </a>
-
-        <a href="./videos.html" class="nav-link">
-          Videos
-        </a>
-
-        <a href="./events.html" class="nav-link">
-          Ministries/Events
-        </a>
-
-        <a href="./giving.html" class="nav-link">
-          Giving
-        </a>
-
-      </nav>
-
-      <a
-        href="./ContactPage.html"
-        class="contact-button"
-        aria-current="page"
-      >
-
-        Contact Us
-
-      </a>
-
-      <button
-        class="menu-toggle"
-        type="button"
-        aria-label="Toggle navigation menu"
-        aria-controls="mainNav"
-        aria-expanded="false"
-      >
-
-        <span></span>
-        <span></span>
-        <span></span>
-
-      </button>
-
-    </div>
-
-  </header>
+  <div id="header-container"></div>
 
   <!-- ======================================
        STANDARD RESPONSIVE HERO BANNER
 
        IMAGE: ContactUsHeroBanner.png
+       ASPECT RATIO: 16:5
+       MAXIMUM IMAGE HEIGHT: 440PX
 
        IMAGE ONLY
        NO ADDITIONAL OVERLAY
+       CONTROLLED BY ContactPage.css
   ====================================== -->
 
   <section
@@ -516,7 +331,10 @@
   </footer>
 
   <!-- ======================================
-       JAVASCRIPT
+       PAGE-SPECIFIC JAVASCRIPT
+
+       MOBILE NAVIGATION IS NOW CONTROLLED
+       BY THE SHARED header.js FILE
   ====================================== -->
 
   <script>
@@ -525,46 +343,6 @@
 
     document.getElementById("currentYear").textContent =
       new Date().getFullYear();
-
-
-    // MOBILE NAVIGATION
-
-    const menuToggle =
-      document.querySelector(".menu-toggle");
-
-    const mainNav =
-      document.querySelector(".main-nav");
-
-
-    menuToggle.addEventListener("click", function () {
-
-      const isOpen =
-        mainNav.classList.toggle("open");
-
-      menuToggle.setAttribute(
-        "aria-expanded",
-        String(isOpen)
-      );
-
-    });
-
-
-    // CLOSE MOBILE NAV AFTER CLICKING LINK
-
-    document.querySelectorAll(".main-nav a").forEach(function (link) {
-
-      link.addEventListener("click", function () {
-
-        mainNav.classList.remove("open");
-
-        menuToggle.setAttribute(
-          "aria-expanded",
-          "false"
-        );
-
-      });
-
-    });
 
   </script>
 
