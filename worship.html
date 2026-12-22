@@ -25,16 +25,22 @@
     href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@400;500;600;700;800;900&display=swap"
     rel="stylesheet">
 
+  <!-- PAGE STYLES -->
+
   <link rel="stylesheet" href="./worship.css">
   <link rel="stylesheet" href="./footer.css">
 
   <!-- ======================================
        STANDARD RESPONSIVE HERO BANNER
 
-       MATCHES HOMEPAGE AND BELIEFS PAGE
+       MATCHES OTHER WEBSITE PAGES
+
+       IMAGE: Worship1.jpg
        ASPECT RATIO: 16:5
        MAXIMUM IMAGE HEIGHT: 440PX
-       IMAGE: Worship1.jpg
+
+       MOBILE DESCRIPTION MATCHES
+       MINISTRIES AND EVENTS PAGE
   ====================================== -->
 
   <style>
@@ -60,10 +66,10 @@
       padding: 0;
 
       background: none;
-
       border: none;
 
       color: var(--white);
+
       text-align: center;
 
       overflow: hidden;
@@ -77,6 +83,7 @@
 
     .worship-hero-image {
       grid-area: 1 / 1;
+
       align-self: start;
 
       width: 100%;
@@ -86,6 +93,7 @@
       max-height: 440px;
 
       aspect-ratio: 16 / 5;
+
       box-sizing: content-box;
 
       background-color: var(--navy-dark);
@@ -139,6 +147,7 @@
 
       display: flex;
       flex-direction: column;
+
       align-items: center;
       justify-content: center;
 
@@ -149,6 +158,8 @@
       width: 100%;
     }
 
+    /* HERO EYEBROW */
+
     .page-hero .eyebrow {
       margin: 0 0 12px;
 
@@ -157,14 +168,18 @@
       font-family: "Montserrat", Arial, sans-serif;
       font-size: 1.05rem;
       font-weight: 800;
+
       letter-spacing: 0.12em;
       line-height: 1.5;
 
       text-transform: uppercase;
     }
 
+    /* HERO TITLE */
+
     .page-hero h1 {
       margin: 0 auto 15px;
+
       max-width: 900px;
 
       color: var(--white);
@@ -172,19 +187,32 @@
       font-family: "Montserrat", Arial, sans-serif;
       font-size: clamp(2.1rem, 4.5vw, 3.5rem);
       font-weight: 800;
+
       line-height: 1.22;
 
       text-shadow: 0 3px 12px rgba(0, 0, 0, 0.75);
     }
 
-    .page-hero .hero-description {
+    /* ======================================
+       DESKTOP HERO DESCRIPTION
+
+       WHITE TEXT WHEN DISPLAYED
+       OVER THE HERO IMAGE
+
+       SPECIFIC SELECTOR PREVENTS
+       WORSHIP.CSS FROM OVERRIDING IT
+    ====================================== */
+
+    .page-hero .hero-content > p.hero-description {
       max-width: 850px;
+
       margin: 0 auto;
 
       color: #f1f5fb;
 
       font-family: "Lato", Arial, sans-serif;
       font-size: 1.09rem;
+
       line-height: 1.6;
 
       text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
@@ -205,7 +233,7 @@
         line-height: 1.25;
       }
 
-      .page-hero .hero-description {
+      .page-hero .hero-content > p.hero-description {
         font-size: clamp(14px, 1.5vw, 17px);
         line-height: 1.5;
       }
@@ -215,9 +243,12 @@
     /* ======================================
        TABLETS AND IPADS
 
-       KEEP THE BANNER HEIGHT CONSISTENT
-       PLACE THE LONGER DESCRIPTION BELOW
-       THE IMAGE FOR BETTER READABILITY
+       KEEP THE HERO BANNER CONSISTENT
+
+       PLACE THE LONGER DESCRIPTION
+       UNDERNEATH THE IMAGE
+
+       MATCH MINISTRIES AND EVENTS PAGE
     ====================================== */
 
     @media (max-width: 900px) {
@@ -255,24 +286,31 @@
         line-height: 1.25;
       }
 
-      .page-hero .hero-description {
+      /* DARK, READABLE DESCRIPTION */
+
+      .page-hero .hero-content > p.hero-description {
         grid-area: 2 / 1;
 
         width: 100%;
-        max-width: 850px;
+        max-width: 720px;
 
         margin: 0 auto;
         padding: 25px 25px 0;
 
         box-sizing: border-box;
 
-        background: var(--white);
-        color: var(--text);
+        background: #ffffff;
 
+        color: #263445;
+
+        font-family: "Lato", Arial, sans-serif;
         font-size: 1rem;
+        font-weight: 400;
+
         line-height: 1.75;
 
         text-align: center;
+
         text-shadow: none;
       }
 
@@ -280,6 +318,8 @@
 
     /* ======================================
        MOBILE DEVICES
+
+       DESCRIPTION MATCHES EVENTS PAGE
     ====================================== */
 
     @media (max-width: 700px) {
@@ -292,22 +332,30 @@
         margin: 0 0 5px;
 
         font-size: clamp(10px, 2.4vw, 14px);
+
         letter-spacing: 0.08em;
         line-height: 1.2;
       }
 
       .page-hero h1 {
         font-size: clamp(16px, 4.4vw, 30px);
+
         line-height: 1.25;
 
         text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
       }
 
-      .page-hero .hero-description {
+      .page-hero .hero-content > p.hero-description {
         padding: 22px 20px 0;
 
+        color: #263445;
+
         font-size: 15px;
+        font-weight: 400;
+
         line-height: 1.75;
+
+        text-shadow: none;
       }
 
     }
@@ -346,13 +394,19 @@
         font-size: 16px;
       }
 
-      .page-hero .hero-description {
+      .page-hero .hero-content > p.hero-description {
         padding: 20px 15px 0;
+
+        color: #263445;
+
+        text-shadow: none;
       }
 
     }
 
-    /* REDUCED MOTION */
+    /* ======================================
+       REDUCED MOTION
+    ====================================== */
 
     @media (prefers-reduced-motion: reduce) {
 
@@ -410,9 +464,7 @@
         <a href="./worship.html"
            class="nav-link active"
            aria-current="page">
-
           Worship
-
         </a>
 
         <a href="./videos.html" class="nav-link">
@@ -443,9 +495,7 @@
 
       <a href="./ContactPage.html"
          class="contact-button">
-
         Contact Us
-
       </a>
 
     </div>
@@ -874,10 +924,8 @@
       </div>
 
       <p class="translation-note">
-
         Scripture quotations are from the King James Version (KJV),
         public domain in the United States.
-
       </p>
 
     </section>
@@ -914,6 +962,7 @@
             <div class="schedule-line">
 
               <span>Bible Study</span>
+
               <strong>9:30 AM</strong>
 
             </div>
@@ -931,6 +980,7 @@
             <div class="schedule-line">
 
               <span>Worship</span>
+
               <strong>10:30 AM</strong>
 
             </div>
@@ -946,6 +996,7 @@
             <div class="schedule-line">
 
               <span>Bible Study</span>
+
               <strong>7:00 PM</strong>
 
             </div>
@@ -1012,10 +1063,8 @@
         </p>
 
         <p class="invitation-address">
-
           4201 Brinkley Road,<br>
           Temple Hills, Maryland 20748
-
         </p>
 
         <div class="invitation-actions">
@@ -1094,11 +1143,15 @@
         </p>
 
         <a href="tel:+13018945412">
+
           (301) 894-5412
+
         </a>
 
         <a href="mailto:1oxonhillcoc@gmail.com">
+
           1oxonhillcoc@gmail.com
+
         </a>
 
       </div>
@@ -1177,19 +1230,22 @@
 
   <script>
 
-    // AUTOMATIC COPYRIGHT YEAR
+    /* AUTOMATIC COPYRIGHT YEAR */
 
     document.getElementById("current-year").textContent =
       new Date().getFullYear();
 
 
-    // MOBILE NAVIGATION
+    /* ======================================
+       MOBILE NAVIGATION
+    ====================================== */
 
     const menuToggle =
       document.querySelector(".menu-toggle");
 
     const mainNav =
       document.querySelector(".main-nav");
+
 
     menuToggle.addEventListener("click", function () {
 
@@ -1220,7 +1276,9 @@
     });
 
 
-    // OVAL SPOTLIGHT EFFECT
+    /* ======================================
+       OVAL SPOTLIGHT EFFECT
+    ====================================== */
 
     const worshipSection =
       document.querySelector(".worship-section");
@@ -1260,15 +1318,20 @@
       { passive: true }
     );
 
+
     window.addEventListener(
       "resize",
       updateWorshipSpotlight
     );
 
+
     updateWorshipSpotlight();
 
 
-    // READING STATUS AND SMOOTH CARD EXPANSION
+    /* ======================================
+       READING STATUS AND SMOOTH
+       CARD EXPANSION
+    ====================================== */
 
     const reducedMotion =
       window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -1276,6 +1339,8 @@
     const worshipCards =
       document.querySelectorAll(".worship-card");
 
+
+    /* RESET ALL WORSHIP CARDS */
 
     function resetWorshipCards() {
 
@@ -1293,6 +1358,7 @@
           card.querySelector(".status-text");
 
         status.classList.remove("read");
+
         status.classList.add("unread");
 
         statusText.textContent = "Unread";
@@ -1304,6 +1370,8 @@
 
     resetWorshipCards();
 
+
+    /* EXPAND AND COLLAPSE WORSHIP CARDS */
 
     worshipCards.forEach(function (card) {
 
@@ -1328,9 +1396,12 @@
         const opening = !card.open;
 
 
+        /* UPDATE READING STATUS */
+
         if (opening) {
 
           status.classList.remove("unread");
+
           status.classList.add("read");
 
           statusText.textContent = "Read";
@@ -1338,9 +1409,12 @@
         }
 
 
+        /* REDUCED MOTION SUPPORT */
+
         if (reducedMotion.matches || !card.animate) {
 
           card.open = opening;
+
           return;
 
         }
@@ -1352,6 +1426,7 @@
           card.getBoundingClientRect().height;
 
         card.open = true;
+
         card.style.height = "auto";
 
         const fullHeight =
@@ -1364,29 +1439,41 @@
           opening ? fullHeight : summaryHeight;
 
         card.style.height = startHeight + "px";
+
         card.style.overflow = "hidden";
 
+
+        /* SMOOTH ANIMATION */
 
         const animation = card.animate(
 
           [
+
             { height: startHeight + "px" },
+
             { height: endHeight + "px" }
+
           ],
 
           {
+
             duration: 750,
+
             easing: "cubic-bezier(0.22, 1, 0.36, 1)"
+
           }
 
         );
 
+
+        /* COMPLETE ANIMATION */
 
         const finishAnimation = function () {
 
           card.open = opening;
 
           card.style.height = "";
+
           card.style.overflow = "";
 
           isAnimating = false;
@@ -1395,12 +1482,15 @@
 
 
         animation.onfinish = finishAnimation;
+
         animation.oncancel = finishAnimation;
 
       });
 
     });
 
+
+    /* RESET CARDS WHEN RETURNING TO PAGE */
 
     window.addEventListener("pageshow", function () {
 
