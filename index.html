@@ -2,7 +2,9 @@
 <html lang="en">
 
 <head>
+
   <meta charset="UTF-8">
+
   <meta name="viewport"
         content="width=device-width, initial-scale=1.0">
 
@@ -10,6 +12,8 @@
         content="Welcome to Oxon Hill Church of Christ. Join us for worship, Bible study, and fellowship.">
 
   <title>Oxon Hill Church of Christ | Home</title>
+
+  <!-- GOOGLE FONTS -->
 
   <link rel="preconnect"
         href="https://fonts.googleapis.com">
@@ -21,8 +25,19 @@
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@400;500;600;700;800;900&display=swap"
         rel="stylesheet">
 
+  <!-- ======================================
+       WEBSITE STYLESHEETS
+  ====================================== -->
+
   <link rel="stylesheet" href="./style2.css">
+
+  <link rel="stylesheet" href="./header.css">
+
   <link rel="stylesheet" href="./footer.css">
+
+  <!-- SHARED HEADER JAVASCRIPT -->
+
+  <script src="./header.js" defer></script>
 
   <!-- ======================================
        STANDARDIZED WEBSITE HERO BANNER
@@ -183,65 +198,14 @@
 <body>
 
   <!-- ======================================
-       HEADER
+       SHARED WEBSITE HEADER
+
+       AUTOMATICALLY LOADED FROM HEADER.HTML
+       STYLED BY HEADER.CSS
+       CONTROLLED BY HEADER.JS
   ====================================== -->
 
-  <header class="site-header">
-
-    <div class="header-container">
-
-      <a href="./"
-         class="site-logo"
-         aria-label="Oxon Hill Church of Christ Home">
-
-        <span class="logo-name">Oxon Hill</span>
-        <span class="logo-subtitle">CHURCH OF CHRIST</span>
-
-      </a>
-
-      <button class="menu-toggle"
-              type="button"
-              aria-label="Toggle navigation"
-              aria-controls="main-navigation"
-              aria-expanded="false">
-
-        <span></span>
-        <span></span>
-        <span></span>
-
-      </button>
-
-      <nav class="main-nav"
-           id="main-navigation"
-           aria-label="Main navigation">
-
-        <a href="./"
-           class="nav-link active"
-           aria-current="page">Home</a>
-
-        <a href="./beliefs.html"
-           class="nav-link">What We Believe</a>
-
-        <a href="./worship.html"
-           class="nav-link">Worship</a>
-
-        <a href="./videos.html"
-           class="nav-link">Videos</a>
-
-        <a href="./events.html"
-           class="nav-link">Ministries/Events</a>
-
-        <a href="./giving.html"
-           class="nav-link">Giving</a>
-
-      </nav>
-
-      <a href="./ContactPage.html"
-         class="contact-button">Contact Us</a>
-
-    </div>
-
-  </header>
+  <div id="header-container"></div>
 
   <main>
 
@@ -355,6 +319,7 @@
                 <span>
                   New Converts/First Principles Class
                 </span>
+
                 <strong>9:30 AM</strong>
               </p>
 
@@ -400,6 +365,7 @@
               <p>
 
                 <span>
+
                   Bible Study
 
                   <small>
@@ -521,7 +487,9 @@
 
         <h2 id="location-heading"
             class="location-heading">
+
           Our Location
+
         </h2>
 
         <p class="location-address">
@@ -530,6 +498,8 @@
         </p>
 
       </div>
+
+      <!-- GOOGLE MAP -->
 
       <div class="map-container">
 
@@ -545,6 +515,8 @@
         </iframe>
 
       </div>
+
+      <!-- DIRECTIONS BUTTON -->
 
       <div class="directions-container">
 
@@ -585,7 +557,7 @@
 
   <!-- ======================================
        STANDARD WEBSITE FOOTER
-       MATCHES BELIEFS PAGE
+       CONTROLLED BY FOOTER.CSS
   ====================================== -->
 
   <footer class="site-footer">
@@ -593,6 +565,7 @@
     <div class="footer-container">
 
       <!-- CHURCH DESCRIPTION -->
+
       <div class="footer-column footer-about">
 
         <h3>Oxon Hill Church of Christ</h3>
@@ -606,6 +579,7 @@
       </div>
 
       <!-- QUICK LINKS -->
+
       <div class="footer-column">
 
         <h3>Quick Links</h3>
@@ -620,6 +594,7 @@
       </div>
 
       <!-- VISIT US -->
+
       <div class="footer-column">
 
         <h3>Visit Us</h3>
@@ -640,6 +615,7 @@
       </div>
 
       <!-- SOCIAL MEDIA -->
+
       <div class="footer-column">
 
         <h3>Connect With Us</h3>
@@ -647,6 +623,7 @@
         <div class="footer-social-links">
 
           <!-- FACEBOOK ICON -->
+
           <a
             href="https://www.facebook.com/p/Oxon-Hill-Church-of-Christ-100064627841522/"
             class="footer-social-icon facebook-icon"
@@ -667,6 +644,7 @@
           </a>
 
           <!-- YOUTUBE ICON -->
+
           <a
             href="https://www.youtube.com/channel/UCO5NVNcjxsgcHHzc_xCSlww"
             class="footer-social-icon youtube-icon"
@@ -692,6 +670,8 @@
 
     </div>
 
+    <!-- COPYRIGHT -->
+
     <div class="footer-bottom">
 
       &copy; <span id="current-year"></span>
@@ -703,49 +683,21 @@
   </footer>
 
   <!-- ======================================
-       MOBILE NAVIGATION
+       HOMEPAGE JAVASCRIPT
+
+       MOBILE NAVIGATION IS NOW
+       CONTROLLED BY HEADER.JS
   ====================================== -->
 
   <script>
 
-    const menuToggle =
-      document.querySelector(".menu-toggle");
-
-    const mainNav =
-      document.querySelector(".main-nav");
-
-    menuToggle.addEventListener("click", function () {
-
-      const isOpen =
-        mainNav.classList.toggle("open");
-
-      menuToggle.setAttribute(
-        "aria-expanded",
-        String(isOpen)
-      );
-
-    });
-
-    mainNav.querySelectorAll("a").forEach(function (link) {
-
-      link.addEventListener("click", function () {
-
-        mainNav.classList.remove("open");
-
-        menuToggle.setAttribute(
-          "aria-expanded",
-          "false"
-        );
-
-      });
-
-    });
-
     // Automatically update the copyright year.
+
     document.getElementById("current-year").textContent =
       new Date().getFullYear();
 
   </script>
 
 </body>
+
 </html>
