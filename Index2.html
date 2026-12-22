@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -22,9 +21,162 @@
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@400;500;600;700;800;900&display=swap"
         rel="stylesheet">
 
-  
-<link rel="stylesheet" href="./style2.css">
-<link rel="stylesheet" href="./footer.css">
+  <link rel="stylesheet" href="./style2.css">
+  <link rel="stylesheet" href="./footer.css">
+
+  <!-- ======================================
+       STANDARDIZED WEBSITE HERO BANNER
+
+       IMAGE: IndexHeroBanner.png
+       ORIGINAL DIMENSIONS: 2048 x 640
+       ASPECT RATIO: 16:5
+       MAXIMUM IMAGE HEIGHT: 440px
+
+       STANDARD FOR ALL WEBSITE PAGES
+  ====================================== -->
+
+  <style>
+
+    /* ======================================
+       STANDARD HERO BANNER DIMENSIONS
+    ====================================== */
+
+    .hero-banner {
+      position: relative;
+
+      width: 100%;
+
+      height: auto;
+      min-height: 0;
+      max-height: 440px;
+
+      aspect-ratio: 16 / 5;
+
+      box-sizing: content-box;
+
+      margin: 0;
+      padding: 0;
+
+      background-image: url("./IndexHeroBanner.png");
+
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+
+      background-color: var(--navy-dark);
+
+      border-top: 3px solid var(--orange);
+      border-bottom: 3px solid var(--orange);
+
+      overflow: hidden;
+    }
+
+    /* ======================================
+       CENTERED HERO CONTENT
+    ====================================== */
+
+    .hero-banner .hero-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+
+      width: 100%;
+      height: 100%;
+      min-height: 0;
+
+      padding: 15px 25px;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      text-align: center;
+    }
+
+    .hero-banner h1 {
+      margin: 0;
+
+      color: var(--white);
+
+      text-shadow: 0 3px 12px rgba(0,0,0,.75);
+    }
+
+    .hero-welcome,
+    .hero-church-name {
+      display: block;
+    }
+
+    /* ======================================
+       TABLETS, IPADS AND LANDSCAPE DEVICES
+    ====================================== */
+
+    @media (max-width: 1408px) {
+
+      .hero-banner {
+        background-size: contain;
+        background-position: center center;
+      }
+
+      .hero-banner .hero-overlay {
+        padding: 10px 18px;
+      }
+
+      .hero-banner h1 {
+        font-size: clamp(16px, 4vw, 48px);
+        line-height: 1.3;
+
+        text-shadow: 0 2px 8px rgba(0,0,0,.85);
+      }
+
+    }
+
+    /* ======================================
+       MOBILE DEVICES
+    ====================================== */
+
+    @media (max-width: 600px) {
+
+      .hero-banner .hero-overlay {
+        padding: 8px 12px;
+      }
+
+      .hero-banner h1 {
+        font-size: clamp(16px, 4.3vw, 26px);
+        line-height: 1.3;
+      }
+
+    }
+
+    /* ======================================
+       SMALL MOBILE DEVICES
+    ====================================== */
+
+    @media (max-width: 480px) {
+
+      .hero-banner .hero-overlay {
+        padding: 6px 10px;
+      }
+
+      .hero-banner h1 {
+        font-size: clamp(15px, 4.3vw, 21px);
+        line-height: 1.35;
+      }
+
+    }
+
+    /* ======================================
+       EXTRA SMALL MOBILE DEVICES
+    ====================================== */
+
+    @media (max-width: 360px) {
+
+      .hero-banner h1 {
+        font-size: 15px;
+      }
+
+    }
+
+  </style>
 
 </head>
 
@@ -38,7 +190,7 @@
 
     <div class="header-container">
 
-      <a href="./Index2.html"
+      <a href="./"
          class="site-logo"
          aria-label="Oxon Hill Church of Christ Home">
 
@@ -63,7 +215,7 @@
            id="main-navigation"
            aria-label="Main navigation">
 
-        <a href="./Index2.html"
+        <a href="./"
            class="nav-link active"
            aria-current="page">Home</a>
 
@@ -77,7 +229,7 @@
            class="nav-link">Videos</a>
 
         <a href="./events.html"
-           class="nav-link">Events/Activities</a>
+           class="nav-link">Ministries/Events</a>
 
         <a href="./giving.html"
            class="nav-link">Giving</a>
@@ -94,7 +246,8 @@
   <main>
 
     <!-- ======================================
-         HERO BANNER
+         STANDARDIZED RESPONSIVE HERO BANNER
+         IMAGE: IndexHeroBanner.png
     ====================================== -->
 
     <section class="hero-banner"
@@ -430,10 +583,10 @@
 
   </main>
 
-  <!-- =====================================
+  <!-- ======================================
        STANDARD WEBSITE FOOTER
        MATCHES BELIEFS PAGE
-  ===================================== -->
+  ====================================== -->
 
   <footer class="site-footer">
 
@@ -457,7 +610,7 @@
 
         <h3>Quick Links</h3>
 
-        <a href="./Index2.html">Home</a>
+        <a href="./">Home</a>
         <a href="./beliefs.html">What We Believe</a>
         <a href="./worship.html">Worship</a>
         <a href="./videos.html">Videos</a>
@@ -507,7 +660,7 @@
                  xmlns="http://www.w3.org/2000/svg"
                  aria-hidden="true">
 
-              <path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.51 1.49-3.89 3.77-3.89 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/>
+              <path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.51 1.49-3.89 3.78-3.89 1.1 0 2.25.2 2.25.2v2.47H15.2c-1.25 0-1.64.77-1.64 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/>
 
             </svg>
 
@@ -527,7 +680,7 @@
                  xmlns="http://www.w3.org/2000/svg"
                  aria-hidden="true">
 
-              <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0 .5-5.8ZM9.6 15.6V8.4l6.2 3.6-6.2 3.6Z"/>
+              <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.2 3.6-6.2 3.6Z"/>
 
             </svg>
 
