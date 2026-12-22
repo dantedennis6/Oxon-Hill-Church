@@ -25,21 +25,29 @@
     href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Montserrat:wght@400;600;700;800&display=swap"
     rel="stylesheet">
 
-  <!-- PAGE STYLES -->
+  <!-- ======================================
+       WEBSITE STYLESHEETS
+  ====================================== -->
+
+  <!-- PAGE-SPECIFIC STYLES -->
 
   <link rel="stylesheet" href="./events.css">
 
-  <!-- SHARED WEBSITE HEADER -->
+  <!-- SHARED HEADER STYLES -->
 
   <link rel="stylesheet" href="./header.css">
 
-  <!-- SHARED WEBSITE FOOTER -->
+  <!-- SHARED FOOTER STYLES -->
 
   <link rel="stylesheet" href="./footer.css">
 
-  <!-- SHARED HEADER JAVASCRIPT -->
+  <!-- ======================================
+       SHARED JAVASCRIPT FILES
+  ====================================== -->
 
   <script src="./header.js" defer></script>
+
+  <script src="./footer.js" defer></script>
 
   <!-- ======================================
        STANDARD RESPONSIVE HERO BANNER
@@ -85,6 +93,7 @@
 
       position: relative;
       inset: auto;
+
       z-index: 0;
 
       align-self: start;
@@ -191,6 +200,7 @@
       margin: 0 auto 18px;
 
       background: var(--orange);
+
       border-radius: 10px;
     }
 
@@ -226,18 +236,21 @@
       .page-hero .eyebrow {
         font-size: clamp(12px, 1.4vw, 17px);
         line-height: 1.3;
+
         margin-bottom: 8px;
       }
 
       .page-hero h1 {
         font-size: clamp(20px, 4vw, 48px);
         line-height: 1.3;
+
         margin-bottom: 10px;
       }
 
       .page-hero .hero-accent {
         width: 60px;
         height: 3px;
+
         margin-bottom: 12px;
       }
 
@@ -269,28 +282,34 @@
         grid-area: 1 / 1;
 
         position: relative;
+
         z-index: 1;
 
         align-self: center;
         justify-self: center;
 
         width: 100%;
+
         padding: 8px 14px;
 
         box-sizing: border-box;
+
         text-align: center;
       }
 
       .page-hero .eyebrow {
         font-size: clamp(10px, 2.4vw, 14px);
+
         letter-spacing: 0.08em;
         line-height: 1.2;
+
         margin-bottom: 5px;
       }
 
       .page-hero h1 {
         font-size: clamp(16px, 4.4vw, 30px);
         line-height: 1.25;
+
         margin-bottom: 8px;
 
         text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
@@ -299,6 +318,7 @@
       .page-hero .hero-accent {
         width: 40px;
         height: 3px;
+
         margin: 0 auto;
       }
 
@@ -320,6 +340,7 @@
         line-height: 1.75;
 
         text-align: center;
+
         text-shadow: none;
       }
 
@@ -339,6 +360,7 @@
 
       .page-hero h1 {
         font-size: clamp(16px, 4.4vw, 22px);
+
         margin-bottom: 6px;
       }
 
@@ -390,9 +412,9 @@
   <!-- ======================================
        SHARED WEBSITE HEADER
 
-       AUTOMATICALLY LOADED FROM header.html
-       CONTROLLED BY header.js
-       STYLED BY header.css
+       AUTOMATICALLY LOADED FROM HEADER.HTML
+       STYLED BY HEADER.CSS
+       CONTROLLED BY HEADER.JS
   ====================================== -->
 
   <div id="header-container"></div>
@@ -705,147 +727,36 @@
   </main>
 
   <!-- ======================================
-       STANDARD WEBSITE FOOTER
+       SHARED WEBSITE FOOTER
+
+       AUTOMATICALLY LOADED FROM FOOTER.HTML
+       STYLED BY FOOTER.CSS
+       CONTROLLED BY FOOTER.JS
+
+       COPYRIGHT YEAR AUTOMATICALLY UPDATED
+       BY FOOTER.JS
   ====================================== -->
 
-  <footer class="site-footer">
-
-    <div class="footer-container">
-
-      <!-- CHURCH DESCRIPTION -->
-
-      <div class="footer-column footer-about">
-
-        <h3>Oxon Hill Church of Christ</h3>
-
-        <p>
-          A congregation committed to worshiping God,
-          studying His Word, and sharing the gospel
-          of Jesus Christ.
-        </p>
-
-      </div>
-
-      <!-- QUICK LINKS -->
-
-      <div class="footer-column">
-
-        <h3>Quick Links</h3>
-
-        <a href="./">Home</a>
-        <a href="./beliefs.html">What We Believe</a>
-        <a href="./worship.html">Worship</a>
-        <a href="./videos.html">Videos</a>
-        <a href="./events.html">Events and Activities</a>
-        <a href="./giving.html">Giving</a>
-
-      </div>
-
-      <!-- VISIT US -->
-
-      <div class="footer-column">
-
-        <h3>Visit Us</h3>
-
-        <p>
-          4201 Brinkley Road<br>
-          Temple Hills, Maryland 20748
-        </p>
-
-        <a href="tel:+13018945412">
-          (301) 894-5412
-        </a>
-
-        <a href="mailto:1oxonhillcoc@gmail.com">
-          1oxonhillcoc@gmail.com
-        </a>
-
-      </div>
-
-      <!-- SOCIAL MEDIA -->
-
-      <div class="footer-column">
-
-        <h3>Connect With Us</h3>
-
-        <div class="footer-social-links">
-
-          <!-- FACEBOOK -->
-
-          <a
-            href="https://www.facebook.com/p/Oxon-Hill-Church-of-Christ-100064627841522/"
-            class="footer-social-icon facebook-icon"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Visit Oxon Hill Church of Christ on Facebook"
-            title="Facebook">
-
-            <svg viewBox="0 0 24 24"
-                 fill="currentColor"
-                 xmlns="http://www.w3.org/2000/svg"
-                 aria-hidden="true">
-
-              <path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.51 1.49-3.89 3.77-3.89 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/>
-
-            </svg>
-
-          </a>
-
-          <!-- YOUTUBE -->
-
-          <a
-            href="https://www.youtube.com/@oxonhill-r8r"
-            class="footer-social-icon youtube-icon"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Visit Oxon Hill Church of Christ on YouTube"
-            title="YouTube">
-
-            <svg viewBox="0 0 24 24"
-                 fill="currentColor"
-                 xmlns="http://www.w3.org/2000/svg"
-                 aria-hidden="true">
-
-              <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.2 3.6-6.2 3.6Z"/>
-
-            </svg>
-
-          </a>
-
-        </div>
-
-      </div>
-
-    </div>
-
-    <!-- COPYRIGHT -->
-
-    <div class="footer-bottom">
-
-      &copy; <span id="current-year"></span>
-      Oxon Hill Church of Christ.
-      All rights reserved.
-
-    </div>
-
-  </footer>
+  <div id="footer-container"></div>
 
   <!-- ======================================
-       CALENDAR JAVASCRIPT
+       PAGE-SPECIFIC JAVASCRIPT
 
-       MOBILE NAVIGATION IS NOW CONTROLLED
-       BY THE SHARED header.js FILE
+       CHURCH CALENDAR
+       ANNUAL HOLIDAYS
+       EASTERN TIME
+       CALENDAR NAVIGATION
+       SPECIAL EVENTS
+
+       MOBILE NAVIGATION: header.js
+       COPYRIGHT YEAR: footer.js
   ====================================== -->
 
   <script>
 
-    /* AUTOMATIC COPYRIGHT YEAR */
-
-    document.getElementById("current-year").textContent =
-      new Date().getFullYear();
-
-
-    /* LOAD EVENTS FROM JSON */
+    /* ======================================
+       LOAD EVENTS FROM JSON
+    ====================================== */
 
     let specialEvents = {};
 
@@ -895,7 +806,9 @@
     }
 
 
-    /* CALENDAR SETUP */
+    /* ======================================
+       CALENDAR SETUP
+    ====================================== */
 
     const calendarDays =
       document.getElementById("calendar-days");
@@ -914,7 +827,9 @@
     ];
 
 
-    /* EASTERN TIME */
+    /* ======================================
+       EASTERN TIME
+    ====================================== */
 
     function getEasternToday() {
 
@@ -941,10 +856,13 @@
     const initialToday = getEasternToday();
 
     let displayedYear = initialToday.year;
+
     let displayedMonth = initialToday.month;
 
 
-    /* ANNUAL HOLIDAYS */
+    /* ======================================
+       ANNUAL HOLIDAYS
+    ====================================== */
 
     function getRecurringEvents(year, month, day) {
 
@@ -978,7 +896,9 @@
       }
 
 
-      /* FLOATING HOLIDAY HELPERS */
+      /* ======================================
+         FLOATING HOLIDAY HELPERS
+      ====================================== */
 
       function nthWeekday(
         targetMonth,
@@ -995,6 +915,7 @@
 
       }
 
+
       function lastWeekday(targetMonth, weekday) {
 
         const lastDay =
@@ -1006,60 +927,95 @@
       }
 
 
-      /* FLOATING HOLIDAYS */
+      /* ======================================
+         FLOATING HOLIDAYS
+      ====================================== */
+
+      /* MARTIN LUTHER KING JR. DAY */
 
       if (
         month === 0 &&
         day === nthWeekday(0, 1, 3)
       ) {
+
         addHoliday("Martin Luther King Jr. Day");
+
       }
+
+
+      /* PRESIDENTS' DAY */
 
       if (
         month === 1 &&
         day === nthWeekday(1, 1, 3)
       ) {
+
         addHoliday("Presidents' Day");
+
       }
+
+
+      /* MEMORIAL DAY */
 
       if (
         month === 4 &&
         day === lastWeekday(4, 1)
       ) {
+
         addHoliday("Memorial Day");
+
       }
+
+
+      /* LABOR DAY */
 
       if (
         month === 8 &&
         day === nthWeekday(8, 1, 1)
       ) {
+
         addHoliday("Labor Day");
+
       }
+
+
+      /* COLUMBUS DAY */
 
       if (
         month === 9 &&
         day === nthWeekday(9, 1, 2)
       ) {
+
         addHoliday("Columbus Day");
+
       }
+
+
+      /* THANKSGIVING DAY */
 
       if (
         month === 10 &&
         day === nthWeekday(10, 4, 4)
       ) {
+
         addHoliday("Thanksgiving Day");
+
       }
 
 
-      /* EASTER CALCULATION */
+      /* ======================================
+         EASTER CALCULATION
+      ====================================== */
 
       function getEasterDate(year) {
 
         const a = year % 19;
         const b = Math.floor(year / 100);
         const c = year % 100;
+
         const d = Math.floor(b / 4);
         const e = b % 4;
+
         const f = Math.floor((b + 8) / 25);
         const g = Math.floor((b - f + 1) / 3);
 
@@ -1067,6 +1023,7 @@
           (19 * a + b - d - g + 15) % 30;
 
         const i = Math.floor(c / 4);
+
         const k = c % 4;
 
         const l =
@@ -1099,7 +1056,9 @@
         month === easter.getMonth() &&
         day === easter.getDate()
       ) {
+
         addHoliday("Easter");
+
       }
 
       return holidays;
@@ -1107,7 +1066,9 @@
     }
 
 
-    /* DATE KEY */
+    /* ======================================
+       DATE KEY
+    ====================================== */
 
     function formatDateKey(year, month, day) {
 
@@ -1120,7 +1081,9 @@
     }
 
 
-    /* SCROLL CALENDAR TO TODAY */
+    /* ======================================
+       SCROLL CALENDAR TO TODAY
+    ====================================== */
 
     function scrollCalendarToToday() {
 
@@ -1219,6 +1182,7 @@
             displayedMonth,
             day
           ),
+
           ...(specialEvents[dateKey] || [])
         ];
 
@@ -1228,7 +1192,9 @@
           day === today.day;
 
 
-        /* DAY ROW */
+        /* ======================================
+           DAY ROW
+        ====================================== */
 
         const dayRow =
           document.createElement("div");
@@ -1247,7 +1213,9 @@
         }
 
 
-        /* DATE COLUMN */
+        /* ======================================
+           DATE COLUMN
+        ====================================== */
 
         const dateColumn =
           document.createElement("div");
@@ -1271,7 +1239,11 @@
         weekdayLabel.textContent = weekday;
 
         dateColumn.appendChild(dateNumber);
+
         dateColumn.appendChild(weekdayLabel);
+
+
+        /* TODAY LABEL */
 
         if (isToday) {
 
@@ -1288,13 +1260,18 @@
         }
 
 
-        /* EVENTS COLUMN */
+        /* ======================================
+           EVENTS COLUMN
+        ====================================== */
 
         const eventsColumn =
           document.createElement("div");
 
         eventsColumn.className =
           "calendar-events";
+
+
+        /* NO EVENTS */
 
         if (allEvents.length === 0) {
 
@@ -1310,6 +1287,8 @@
 
         } else {
 
+          /* DISPLAY SCHEDULED EVENTS */
+
           allEvents.forEach(event => {
 
             const eventElement =
@@ -1324,6 +1303,9 @@
             title.textContent = event.title;
 
             eventElement.appendChild(title);
+
+
+            /* DISPLAY EVENT TIME */
 
             if (event.time) {
 
@@ -1347,17 +1329,26 @@
 
         }
 
+
+        /* ADD COMPLETED DAY ROW */
+
         dayRow.appendChild(dateColumn);
+
         dayRow.appendChild(eventsColumn);
 
         calendarDays.appendChild(dayRow);
 
       }
 
+
+      /* AUTOMATICALLY SCROLL TO TODAY */
+
       if (scrollToToday) {
 
         requestAnimationFrame(() => {
+
           scrollCalendarToToday();
+
         });
 
       }
@@ -1365,7 +1356,9 @@
     }
 
 
-    /* PREVIOUS MONTH */
+    /* ======================================
+       PREVIOUS MONTH BUTTON
+    ====================================== */
 
     document.getElementById("previous-month")
       .addEventListener("click", () => {
@@ -1373,8 +1366,11 @@
         displayedMonth--;
 
         if (displayedMonth < 0) {
+
           displayedMonth = 11;
+
           displayedYear--;
+
         }
 
         renderCalendar(false);
@@ -1382,7 +1378,9 @@
       });
 
 
-    /* NEXT MONTH */
+    /* ======================================
+       NEXT MONTH BUTTON
+    ====================================== */
 
     document.getElementById("next-month")
       .addEventListener("click", () => {
@@ -1390,8 +1388,11 @@
         displayedMonth++;
 
         if (displayedMonth > 11) {
+
           displayedMonth = 0;
+
           displayedYear++;
+
         }
 
         renderCalendar(false);
@@ -1399,7 +1400,9 @@
       });
 
 
-    /* RETURN TO TODAY */
+    /* ======================================
+       RETURN TO TODAY
+    ====================================== */
 
     document.getElementById("current-month-button")
       .addEventListener("click", () => {
@@ -1407,6 +1410,7 @@
         const today = getEasternToday();
 
         displayedYear = today.year;
+
         displayedMonth = today.month;
 
         renderCalendar(true);
@@ -1414,21 +1418,29 @@
       });
 
 
-    /* INITIALIZE CALENDAR */
+    /* ======================================
+       INITIALIZE CALENDAR
+    ====================================== */
 
     renderCalendar(true);
 
     loadSpecialEvents().then(() => {
+
       renderCalendar(true);
+
     });
 
   </script>
 
   <!-- ======================================
        FEATURED EVENTS
+
+       PRESERVES UPCOMING AND PAST
+       EVENT FUNCTIONALITY
   ====================================== -->
 
   <script src="./featured-events.js" defer></script>
 
 </body>
+
 </html>
