@@ -1,6 +1,9 @@
 /* ======================================
    OXON HILL CHURCH OF CHRIST
    CONTACT PAGE
+
+   HEADER STYLES: header.css
+   FOOTER STYLES: footer.css
 ====================================== */
 
 :root {
@@ -9,6 +12,7 @@
   --orange: #f36b1c;
   --orange-dark: #b7470b;
   --white: #ffffff;
+
   --text: #253449;
   --border: #d8e1ec;
   --light-bg: #f5f8fc;
@@ -28,8 +32,10 @@ html {
 
 body {
   margin: 0;
+
   background: var(--white);
   color: var(--text);
+
   font-family: "Lato", Arial, sans-serif;
   line-height: 1.6;
 }
@@ -38,6 +44,8 @@ a {
   text-decoration: none;
 }
 
+/* KEYBOARD ACCESSIBILITY */
+
 a:focus-visible,
 button:focus-visible {
   outline: 3px solid var(--orange);
@@ -45,207 +53,39 @@ button:focus-visible {
 }
 
 /* ======================================
-   HEADER
-====================================== */
+   STANDARD CONTACT HERO BANNER
 
-.site-header {
-  width: 100%;
-  background: var(--white);
-  padding: 0;
-  box-shadow: 0 2px 12px rgba(0,0,0,.07);
-  position: relative;
-  z-index: 100;
-}
+   IMAGE: ContactUsHeroBanner.png
+   ASPECT RATIO: 16:5
+   MAXIMUM IMAGE HEIGHT: 440PX
 
-.header-container {
-  width: min(1320px, 96%);
-  max-width: 1320px;
-  min-height: 94px;
-  margin: auto;
-
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 22px;
-}
-
-/* ======================================
-   LOGO
-====================================== */
-
-.site-logo {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: center;
-
-  width: 190px;
-  flex: 0 0 190px;
-  gap: 0;
-
-  color: var(--navy);
-  white-space: nowrap;
-}
-
-.logo-name {
-  display: block;
-  margin: 0;
-  padding: 0;
-
-  font-family: "Montserrat", Arial, sans-serif;
-  font-size: 25px;
-  font-weight: 800;
-  line-height: 1.1;
-}
-
-.logo-subtitle {
-  display: block;
-  margin: 5px 0 0;
-  padding: 0;
-
-  font-family: "Montserrat", Arial, sans-serif;
-  font-size: 14px;
-  font-weight: 800;
-  letter-spacing: 1.5px;
-  line-height: 1.2;
-  color: var(--navy);
-}
-
-/* ======================================
-   NAVIGATION
-====================================== */
-
-.main-nav {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-wrap: nowrap;
-
-  gap: 20px;
-  padding: 0;
-  margin: 0;
-}
-
-.main-nav .nav-link {
-  display: inline-block;
-  padding: 0;
-
-  background: transparent;
-  color: var(--navy-dark);
-
-  border: none;
-  box-shadow: none;
-
-  font-family: "Montserrat", Arial, sans-serif;
-  font-size: 12px;
-  font-weight: 700;
-
-  white-space: nowrap;
-  text-align: center;
-
-  transition:
-    color .25s ease,
-    transform .25s ease;
-}
-
-.main-nav .nav-link:hover {
-  color: var(--orange);
-  transform: translateY(-2px);
-}
-
-.main-nav .nav-link.active,
-.main-nav .nav-link[aria-current="page"] {
-  color: var(--orange);
-}
-
-/* ======================================
-   CONTACT BUTTON
-====================================== */
-
-.contact-button {
-  display: inline-block;
-  flex-shrink: 0;
-
-  padding: 13px 22px;
-
-  background: var(--orange);
-  color: var(--white);
-
-  border: none;
-  border-radius: 7px;
-
-  font-family: "Montserrat", Arial, sans-serif;
-  font-size: 13px;
-  font-weight: 700;
-
-  text-align: center;
-  white-space: nowrap;
-
-  transition:
-    background .25s ease,
-    transform .25s ease,
-    box-shadow .25s ease;
-}
-
-.contact-button:hover {
-  background: var(--orange-dark);
-  transform: translateY(-3px);
-  box-shadow: 0 8px 20px rgba(243,107,28,.22);
-}
-
-/* ======================================
-   MOBILE MENU BUTTON
-====================================== */
-
-.menu-toggle {
-  display: none;
-
-  background: none;
-  border: none;
-
-  cursor: pointer;
-  padding: 10px;
-}
-
-.menu-toggle span {
-  display: block;
-
-  width: 25px;
-  height: 3px;
-
-  background: var(--navy);
-
-  margin: 5px 0;
-  border-radius: 3px;
-}
-
-/* ======================================
-   CONTACT HERO BANNER
+   MATCHES ALL WEBSITE HERO BANNERS
 
    NO DARK OVERLAY
    NO TRANSPARENCY
-   NO HTML TEXT
-
-   IMAGE: NewContactUs.jpeg
+   NO ADDITIONAL HTML TEXT
 ====================================== */
 
 .contact-hero {
   position: relative;
 
   width: 100%;
-  height: 430px;
-  min-height: 430px;
+  height: auto;
+
+  min-height: 0;
+  max-height: 440px;
+
+  aspect-ratio: 16 / 5;
+  box-sizing: content-box;
+
+  margin: 0;
+  padding: 0;
 
   background-color: var(--navy-dark);
 
-  background-image: url("./NewContactUs.jpeg");
+  background-image: url("./ContactUsHeroBanner.png");
 
-  /*
-     PRESERVE EXISTING DESKTOP APPEARANCE
-     WITHOUT CROPPING
-  */
-
-  background-size: 100% 100%;
+  background-size: cover;
   background-position: center center;
   background-repeat: no-repeat;
 
@@ -256,12 +96,24 @@ button:focus-visible {
 }
 
 /* ======================================
+   REMOVE ANY HERO IMAGE OVERLAYS
+====================================== */
+
+.contact-hero::before,
+.contact-hero::after {
+  content: none;
+  display: none;
+}
+
+/* ======================================
    CONTACT SECTION
 ====================================== */
 
 .contact-section {
   max-width: 1150px;
+
   margin: 65px auto 90px;
+
   padding: 0 25px;
 }
 
@@ -278,6 +130,7 @@ button:focus-visible {
 .contact-information {
   width: 100%;
   max-width: 650px;
+
   margin: 0 auto;
 
   padding: 35px 28px;
@@ -287,8 +140,11 @@ button:focus-visible {
   border: 2px solid var(--navy);
   border-radius: 10px;
 
-  box-shadow: inset 0 5px 0 var(--orange);
+  box-shadow:
+    inset 0 5px 0 var(--orange);
 }
+
+/* CONTACT INFORMATION HEADING */
 
 .contact-information h1 {
   margin: 0 0 15px;
@@ -302,8 +158,11 @@ button:focus-visible {
   text-align: center;
 }
 
+/* INTRODUCTION */
+
 .information-intro {
   margin: 0 0 25px;
+
   text-align: center;
 }
 
@@ -313,8 +172,11 @@ button:focus-visible {
 
 .info-item {
   padding: 20px 0;
+
   border-top: 1px solid var(--border);
 }
+
+/* CONTACT DETAIL HEADINGS */
 
 .info-item h3 {
   margin: 0 0 8px;
@@ -326,19 +188,27 @@ button:focus-visible {
   font-weight: 700;
 }
 
+/* CONTACT DETAIL TEXT */
+
 .info-item p {
   margin: 0;
+
   line-height: 1.7;
+
   overflow-wrap: anywhere;
 }
 
+/* PHONE AND EMAIL LINKS */
+
 .info-item a {
   color: var(--navy);
+
   font-weight: 700;
 }
 
 .info-item a:hover {
   color: var(--orange-dark);
+
   text-decoration: underline;
 }
 
@@ -359,6 +229,7 @@ button:focus-visible {
   border-radius: 8px;
 
   font-weight: 700;
+
   text-align: center;
 
   transition:
@@ -369,6 +240,7 @@ button:focus-visible {
 
 .directions-button:hover {
   border-color: var(--orange);
+
   transform: translateY(-3px);
 
   box-shadow:
@@ -376,182 +248,96 @@ button:focus-visible {
 }
 
 /* ======================================
-   TABLET
+   TABLETS, IPADS AND SMALLER DESKTOPS
+
+   PRESERVE THE ENTIRE HERO IMAGE
+   WITHOUT CROPPING OR DISTORTION
 ====================================== */
 
-@media (max-width: 1100px) {
-
-  .site-header .header-container {
-    flex-wrap: wrap;
-    justify-content: space-between;
-    padding: 18px 0;
-  }
-
-  .site-header .main-nav {
-    order: 3;
-    width: 100%;
-
-    justify-content: center;
-    flex-wrap: wrap;
-
-    gap: 16px;
-  }
-
-}
-
-/* ======================================
-   TABLET HERO
-   PRESERVE NATURAL IMAGE PROPORTIONS
-====================================== */
-
-@media (max-width: 900px) {
+@media (max-width: 1408px) {
 
   .contact-hero {
-    height: 400px;
-    min-height: 400px;
+    width: 100%;
+    height: auto;
 
-    background-size: cover;
+    min-height: 0;
+    max-height: 440px;
+
+    aspect-ratio: 16 / 5;
+
+    background-size: contain;
     background-position: center center;
+    background-repeat: no-repeat;
+
+    overflow: hidden;
   }
 
 }
 
 /* ======================================
-   MOBILE HEADER
+   MOBILE DEVICES
+
+   HEADER RESPONSIVENESS IS NOW
+   CONTROLLED BY header.css
 ====================================== */
 
 @media (max-width: 700px) {
 
-  .site-header .header-container {
-    width: 92%;
-    min-height: 75px;
-    gap: 10px;
-  }
-
-  .site-header .site-logo {
-    width: 165px;
-    flex: 0 0 165px;
-  }
-
-  .site-header .logo-name {
-    font-size: 21px;
-  }
-
-  .site-header .logo-subtitle {
-    font-size: 11px;
-    letter-spacing: 1px;
-  }
-
-  .site-header .menu-toggle {
-    display: block;
-
-    margin-left: auto;
-    order: 1;
-  }
-
-  .site-header .main-nav {
-    display: none;
-
-    order: 3;
-    width: 100%;
-
-    flex-direction: column;
-    align-items: stretch;
-    flex-wrap: nowrap;
-
-    gap: 0;
-    padding: 12px 0;
-
-    border-top: 1px solid var(--border);
-  }
-
-  .site-header .main-nav.open {
-    display: flex;
-  }
-
-  .site-header .main-nav .nav-link {
-    display: block;
-
-    padding: 13px 10px;
-
-    font-size: 13px;
-    text-align: left;
-  }
-
-  .site-header .contact-button {
-    order: 2;
-
-    padding: 10px 13px;
-    font-size: 11px;
-  }
-
-  /* MOBILE HERO - PREVENT IMAGE DISTORTION */
+  /* MOBILE HERO */
 
   .contact-hero {
-    height: 280px;
-    min-height: 280px;
+    width: 100%;
+    height: auto;
 
-    background-size: cover;
+    min-height: 0;
+
+    aspect-ratio: 16 / 5;
+
+    background-size: contain;
     background-position: center center;
   }
 
 }
 
 /* ======================================
-   SMALL MOBILE
+   SMALL MOBILE DEVICES
 ====================================== */
 
 @media (max-width: 600px) {
 
-  /* SMALL MOBILE HERO */
-
-  .contact-hero {
-    height: 220px;
-    min-height: 220px;
-
-    background-size: cover;
-    background-position: center center;
-  }
+  /* CONTACT SECTION */
 
   .contact-section {
     margin: 35px auto 60px;
+
     padding: 0 15px;
   }
 
+  /* CONTACT INFORMATION CARD */
+
   .contact-information {
     width: 100%;
+
     padding: 25px 20px;
   }
 
 }
 
 /* ======================================
-   EXTRA SMALL MOBILE
+   EXTRA SMALL MOBILE DEVICES
 ====================================== */
 
-@media (max-width: 380px) {
+@media (max-width: 480px) {
 
-  .site-header .site-logo {
-    width: 145px;
-    flex: 0 0 145px;
-  }
+  .contact-hero {
+    width: 100%;
+    height: auto;
 
-  .site-header .logo-name {
-    font-size: 19px;
-  }
+    min-height: 0;
 
-  .site-header .logo-subtitle {
-    font-size: 10px;
-    letter-spacing: .7px;
-  }
+    aspect-ratio: 16 / 5;
 
-  .site-header .header-container {
-    gap: 6px;
-  }
-
-  .site-header .contact-button {
-    padding: 9px 10px;
-    font-size: 10px;
+    background-size: contain;
   }
 
 }
@@ -566,41 +352,27 @@ button:focus-visible {
     scroll-behavior: auto;
   }
 
-  .nav-link,
-  .contact-button,
   .directions-button,
   .footer-social-icon,
   .footer-column a {
     transition: none;
   }
 
-  .nav-link:hover,
-  .contact-button:hover,
   .directions-button:hover,
   .footer-social-icon:hover {
     transform: none;
   }
 
 }
+
 /* ======================================
-   RESPONSIVE CONTACT HERO
-   PRESERVE EXACT IMAGE PROPORTIONS
+   SHARED WEBSITE COMPONENTS
+
+   HEADER:
+   header.html
+   header.css
+   header.js
+
+   FOOTER:
+   footer.css
 ====================================== */
-
-@media (max-width: 900px) {
-
-  .contact-hero {
-    width: 100%;
-
-    height: auto;
-    min-height: 0;
-
-    aspect-ratio: 16 / 5;
-    box-sizing: content-box;
-
-    background-size: contain;
-    background-position: center center;
-    background-repeat: no-repeat;
-  }
-
-}
