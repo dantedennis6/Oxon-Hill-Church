@@ -25,18 +25,22 @@
     href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@400;500;600;700;800;900&display=swap"
     rel="stylesheet">
 
-  <!-- PAGE STYLES -->
+  <!-- ======================================
+       WEBSITE STYLESHEETS
+  ====================================== -->
 
   <link rel="stylesheet" href="./videos.css">
-
-  <!-- SHARED WEBSITE FOOTER -->
-
+  <link rel="stylesheet" href="./header.css">
   <link rel="stylesheet" href="./footer.css">
+
+  <!-- SHARED HEADER JAVASCRIPT -->
+
+  <script src="./header.js" defer></script>
 
   <!-- ======================================
        STANDARD RESPONSIVE HERO BANNER
 
-       MATCHES HOMEPAGE, BELIEFS AND WORSHIP
+       MATCHES OTHER WEBSITE PAGES
 
        IMAGE: VideoHeroBanner.png
        ORIGINAL DIMENSIONS: 2048 x 640
@@ -360,78 +364,14 @@
        aria-hidden="true"></div>
 
   <!-- ======================================
-       HEADER
+       SHARED WEBSITE HEADER
+
+       LOADED FROM HEADER.HTML
+       STYLED BY HEADER.CSS
+       CONTROLLED BY HEADER.JS
   ====================================== -->
 
-  <header class="site-header">
-
-    <div class="header-container">
-
-      <a href="./"
-         class="site-logo"
-         aria-label="Oxon Hill Church of Christ Home">
-
-        <span class="logo-name">Oxon Hill</span>
-
-        <span class="logo-subtitle">
-          CHURCH OF CHRIST
-        </span>
-
-      </a>
-
-      <nav class="main-nav"
-           id="main-navigation"
-           aria-label="Main navigation">
-
-        <a href="./index.html" class="nav-link">
-          Home
-        </a>
-
-        <a href="./beliefs.html" class="nav-link">
-          What We Believe
-        </a>
-
-        <a href="./worship.html" class="nav-link">
-          Worship
-        </a>
-
-        <a href="./videos.html"
-           class="nav-link active"
-           aria-current="page">
-
-          Videos
-
-        </a>
-
-        <a href="./events.html" class="nav-link">
-          Ministries/Events
-        </a>
-
-        <a href="./giving.html" class="nav-link">
-          Giving
-        </a>
-
-      </nav>
-
-      <button class="menu-toggle"
-              type="button"
-              aria-label="Toggle navigation"
-              aria-controls="main-navigation"
-              aria-expanded="false">
-
-        <span></span>
-        <span></span>
-        <span></span>
-
-      </button>
-
-      <a href="./ContactPage.html" class="contact-button">
-        Contact Us
-      </a>
-
-    </div>
-
-  </header>
+  <div id="header-container"></div>
 
   <main>
 
@@ -806,7 +746,7 @@
           </a>
 
           <a href="./ContactPage.html"
-             class="contact-button bottom-contact-button">
+             class="bottom-contact-button">
 
             Contact Us
 
@@ -822,7 +762,7 @@
 
   <!-- ======================================
        STANDARD WEBSITE FOOTER
-       SHARED WITH ALL WEBSITE PAGES
+       CONTROLLED BY FOOTER.CSS
   ====================================== -->
 
   <footer class="site-footer">
@@ -948,56 +888,23 @@
   </footer>
 
   <!-- ======================================
-       JAVASCRIPT
+       PAGE-SPECIFIC JAVASCRIPT
+
+       MOBILE NAVIGATION IS NOW
+       CONTROLLED BY HEADER.JS
   ====================================== -->
 
   <script>
 
-    // MOBILE NAVIGATION
-
-    const menuToggle =
-      document.querySelector(".menu-toggle");
-
-    const mainNav =
-      document.querySelector(".main-nav");
-
-
-    menuToggle.addEventListener("click", () => {
-
-      const isOpen =
-        mainNav.classList.toggle("open");
-
-      menuToggle.setAttribute(
-        "aria-expanded",
-        String(isOpen)
-      );
-
-    });
-
-
-    mainNav.querySelectorAll("a").forEach(link => {
-
-      link.addEventListener("click", () => {
-
-        mainNav.classList.remove("open");
-
-        menuToggle.setAttribute(
-          "aria-expanded",
-          "false"
-        );
-
-      });
-
-    });
-
-
-    // AUTOMATIC COPYRIGHT YEAR
+    /* AUTOMATIC COPYRIGHT YEAR */
 
     document.getElementById("current-year").textContent =
       new Date().getFullYear();
 
 
-    // VIDEO SPOTLIGHT EFFECT
+    /* ======================================
+       VIDEO SPOTLIGHT EFFECT
+    ====================================== */
 
     const spotlightTarget =
       document.getElementById("spotlight-target");
@@ -1023,6 +930,7 @@
         "active",
         active
       );
+
 
       spotlightTarget.classList.toggle(
         "spotlight-active",
@@ -1075,4 +983,5 @@
   </script>
 
 </body>
+
 </html>
