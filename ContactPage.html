@@ -2,8 +2,11 @@
 <html lang="en">
 
 <head>
+
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
 
   <meta
     name="description"
@@ -12,26 +15,42 @@
 
   <title>Contact Us | Oxon Hill Church of Christ</title>
 
+  <!-- GOOGLE FONTS -->
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
 
   <link
     href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Montserrat:wght@400;600;700;800&display=swap"
     rel="stylesheet"
   >
 
+  <!-- PAGE STYLES -->
+
   <link rel="stylesheet" href="./ContactPage.css">
   <link rel="stylesheet" href="./footer.css">
 
-  <!-- =====================================
-       UPDATED RESPONSIVE CONTACT HERO
-       IMAGE: ContactBanner.png
-       ORIGINAL DIMENSIONS: 2048 x 640
+  <!-- ======================================
+       STANDARD RESPONSIVE HERO BANNER
+
+       MATCHES ALL WEBSITE HERO BANNERS
+
+       IMAGE: ContactUsHeroBanner.png
+       ASPECT RATIO: 16:5
+       MAXIMUM CONTENT HEIGHT: 440PX
+
+       IMAGE ONLY
+       NO DARK OVERLAY
+       NO ADDITIONAL HTML TEXT
+       NO IMAGE DISTORTION
   ====================================== -->
 
   <style>
 
-    /* =====================================
+    /* ======================================
        DESKTOP HERO BANNER
     ====================================== */
 
@@ -39,36 +58,58 @@
       position: relative;
 
       width: 100%;
+      height: auto;
 
-      background-image: url("./ContactBanner.png");
+      min-height: 0;
+      max-height: 440px;
+
+      aspect-ratio: 16 / 5;
+      box-sizing: content-box;
+
+      margin: 0;
+      padding: 0;
+
+      background-color: var(--navy-dark);
+
+      background-image: url("./ContactUsHeroBanner.png");
 
       background-size: cover;
       background-position: center center;
       background-repeat: no-repeat;
 
-      background-color: var(--navy-dark);
+      border-top: 3px solid var(--orange);
+      border-bottom: 3px solid var(--orange);
 
       overflow: hidden;
     }
 
-    /* =====================================
-       TABLETS, IPADS AND MOBILE DEVICES
-
-       DISPLAY THE ENTIRE IMAGE WITHOUT
-       CROPPING OR STRETCHING
+    /* ======================================
+       ENSURE THERE IS NO IMAGE OVERLAY
     ====================================== */
 
-    @media (max-width: 1366px), (pointer: coarse) {
+    .contact-hero::before,
+    .contact-hero::after {
+      content: none;
+      display: none;
+    }
+
+    /* ======================================
+       TABLETS, IPADS AND SMALLER DESKTOPS
+
+       PRESERVE THE ENTIRE IMAGE WITHOUT
+       CROPPING OR DISTORTION
+    ====================================== */
+
+    @media (max-width: 1408px) {
 
       .contact-hero {
         width: 100%;
-
         height: auto;
+
         min-height: 0;
+        max-height: 440px;
 
-        aspect-ratio: 2048 / 640;
-
-        box-sizing: content-box;
+        aspect-ratio: 16 / 5;
 
         background-size: contain;
         background-position: center center;
@@ -79,13 +120,55 @@
 
     }
 
+    /* ======================================
+       MOBILE PHONES
+
+       MAINTAIN THE SAME IMAGE PROPORTIONS
+       AS ALL OTHER WEBSITE BANNERS
+    ====================================== */
+
+    @media (max-width: 700px) {
+
+      .contact-hero {
+        width: 100%;
+        height: auto;
+
+        min-height: 0;
+
+        aspect-ratio: 16 / 5;
+
+        background-size: contain;
+        background-position: center center;
+      }
+
+    }
+
+    /* ======================================
+       SMALL MOBILE DEVICES
+    ====================================== */
+
+    @media (max-width: 480px) {
+
+      .contact-hero {
+        width: 100%;
+        height: auto;
+
+        min-height: 0;
+
+        aspect-ratio: 16 / 5;
+
+        background-size: contain;
+      }
+
+    }
+
   </style>
 
 </head>
 
 <body>
 
-  <!-- =====================================
+  <!-- ======================================
        HEADER
   ====================================== -->
 
@@ -93,16 +176,25 @@
 
     <div class="header-container">
 
-      <a href="./" class="site-logo" aria-label="Oxon Hill Church of Christ Home">
+      <a href="./"
+         class="site-logo"
+         aria-label="Oxon Hill Church of Christ Home">
 
         <span class="logo-name">Oxon Hill</span>
-        <span class="logo-subtitle">CHURCH OF CHRIST</span>
+
+        <span class="logo-subtitle">
+          CHURCH OF CHRIST
+        </span>
 
       </a>
 
-      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <nav class="main-nav"
+           id="mainNav"
+           aria-label="Main navigation">
 
-        <a href="./" class="nav-link">Home</a>
+        <a href="./" class="nav-link">
+          Home
+        </a>
 
         <a href="./beliefs.html" class="nav-link">
           What We Believe
@@ -131,7 +223,9 @@
         class="contact-button"
         aria-current="page"
       >
+
         Contact Us
+
       </a>
 
       <button
@@ -141,20 +235,24 @@
         aria-controls="mainNav"
         aria-expanded="false"
       >
+
         <span></span>
         <span></span>
         <span></span>
+
       </button>
 
     </div>
 
   </header>
 
+  <!-- ======================================
+       STANDARD RESPONSIVE HERO BANNER
 
-  <!-- =====================================
-       RESPONSIVE HERO BANNER
-       IMAGE: ContactBanner.png
-       IMAGE ONLY - NO ADDITIONAL OVERLAY
+       IMAGE: ContactUsHeroBanner.png
+
+       IMAGE ONLY
+       NO ADDITIONAL OVERLAY
   ====================================== -->
 
   <section
@@ -164,8 +262,7 @@
   >
   </section>
 
-
-  <!-- =====================================
+  <!-- ======================================
        CONTACT INFORMATION
   ====================================== -->
 
@@ -184,7 +281,9 @@
             to hearing from you.
           </p>
 
-          <!-- ADDRESS -->
+          <!-- ======================================
+               ADDRESS
+          ====================================== -->
 
           <div class="info-item">
 
@@ -197,35 +296,49 @@
 
           </div>
 
-          <!-- PHONE -->
+          <!-- ======================================
+               PHONE NUMBER
+          ====================================== -->
 
           <div class="info-item">
 
             <h3>Phone Number</h3>
 
             <p>
+
               <a href="tel:+13018945412">
+
                 (301) 894-5412
+
               </a>
+
             </p>
 
           </div>
 
-          <!-- EMAIL -->
+          <!-- ======================================
+               EMAIL ADDRESS
+          ====================================== -->
 
           <div class="info-item">
 
             <h3>Email Address</h3>
 
             <p>
+
               <a href="mailto:1oxonhillcoc@gmail.com">
+
                 1oxonhillcoc@gmail.com
+
               </a>
+
             </p>
 
           </div>
 
-          <!-- OFFICE HOURS -->
+          <!-- ======================================
+               OFFICE HOURS
+          ====================================== -->
 
           <div class="info-item">
 
@@ -238,7 +351,9 @@
 
           </div>
 
-          <!-- DIRECTIONS -->
+          <!-- ======================================
+               GET DIRECTIONS
+          ====================================== -->
 
           <a
             href="https://www.google.com/maps/dir/?api=1&amp;destination=4201+Brinkley+Road,+Temple+Hills,+MD+20748"
@@ -246,7 +361,9 @@
             target="_blank"
             rel="noopener noreferrer"
           >
+
             Get Directions
+
           </a>
 
         </aside>
@@ -257,8 +374,7 @@
 
   </main>
 
-
-  <!-- =====================================
+  <!-- ======================================
        STANDARD WEBSITE FOOTER
        CONTROLLED BY footer.css
   ====================================== -->
@@ -267,7 +383,7 @@
 
     <div class="footer-container">
 
-      <!-- ABOUT -->
+      <!-- CHURCH DESCRIPTION -->
 
       <div class="footer-column footer-about">
 
@@ -308,11 +424,15 @@
         </p>
 
         <a href="tel:+13018945412">
+
           (301) 894-5412
+
         </a>
 
         <a href="mailto:1oxonhillcoc@gmail.com">
+
           1oxonhillcoc@gmail.com
+
         </a>
 
       </div>
@@ -386,15 +506,16 @@
     <!-- COPYRIGHT -->
 
     <div class="footer-bottom">
+
       &copy; <span id="currentYear"></span>
       Oxon Hill Church of Christ.
       All rights reserved.
+
     </div>
 
   </footer>
 
-
-  <!-- =====================================
+  <!-- ======================================
        JAVASCRIPT
   ====================================== -->
 
@@ -448,4 +569,5 @@
   </script>
 
 </body>
+
 </html>
