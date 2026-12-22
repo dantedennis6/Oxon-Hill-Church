@@ -25,10 +25,17 @@
     href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@400;500;600;700;800;900&display=swap"
     rel="stylesheet">
 
-  <!-- PAGE STYLES -->
+  <!-- ======================================
+       WEBSITE STYLESHEETS
+  ====================================== -->
 
   <link rel="stylesheet" href="./beliefs.css">
+  <link rel="stylesheet" href="./header.css">
   <link rel="stylesheet" href="./footer.css">
+
+  <!-- SHARED HEADER JAVASCRIPT -->
+
+  <script src="./header.js" defer></script>
 
   <!-- ======================================
        STANDARD RESPONSIVE HERO BANNER
@@ -57,6 +64,7 @@
       max-height: 440px;
 
       aspect-ratio: 16 / 5;
+
       box-sizing: content-box;
 
       margin: 0;
@@ -94,6 +102,7 @@
       border-bottom: 3px solid var(--orange);
 
       text-align: center;
+
       overflow: hidden;
     }
 
@@ -110,6 +119,7 @@
 
       width: 100%;
       height: 100%;
+
       min-height: 0;
       max-width: 900px;
 
@@ -118,6 +128,7 @@
 
       display: flex;
       flex-direction: column;
+
       align-items: center;
       justify-content: center;
 
@@ -134,6 +145,7 @@
       font-family: "Montserrat", Arial, sans-serif;
       font-size: 1.05rem;
       font-weight: 800;
+
       letter-spacing: 0.12em;
       line-height: 1.5;
 
@@ -150,6 +162,7 @@
       font-family: "Montserrat", Arial, sans-serif;
       font-size: clamp(2.1rem, 4.5vw, 3.6rem);
       font-weight: 800;
+
       line-height: 1.35;
 
       text-shadow: 0 3px 12px rgba(0, 0, 0, 0.75);
@@ -159,6 +172,7 @@
 
     .page-hero .hero-inner > p:last-child {
       max-width: 750px;
+
       margin: 0;
 
       color: #f1f5fb;
@@ -218,6 +232,7 @@
         margin: 0 0 5px;
 
         font-size: clamp(10px, 2.4vw, 14px);
+
         letter-spacing: 0.08em;
         line-height: 1.2;
       }
@@ -286,79 +301,22 @@
 
 <body>
 
-  <!-- OVAL SPOTLIGHT OVERLAY -->
+  <!-- ======================================
+       OVAL SPOTLIGHT OVERLAY
+  ====================================== -->
 
   <div class="salvation-spotlight-overlay"
        aria-hidden="true"></div>
 
   <!-- ======================================
-       HEADER
+       SHARED WEBSITE HEADER
+
+       LOADED FROM HEADER.HTML
+       STYLED BY HEADER.CSS
+       CONTROLLED BY HEADER.JS
   ====================================== -->
 
-  <header class="site-header">
-
-    <div class="header-container">
-
-      <a href="./"
-         class="site-logo"
-         aria-label="Oxon Hill Church of Christ Home">
-
-        <span class="logo-name">Oxon Hill</span>
-        <span class="logo-subtitle">CHURCH OF CHRIST</span>
-
-      </a>
-
-      <nav class="main-nav"
-           id="main-navigation"
-           aria-label="Main navigation">
-
-        <a href="./" class="nav-link">
-          Home
-        </a>
-
-        <a href="./beliefs.html"
-           class="nav-link active"
-           aria-current="page">
-          What We Believe
-        </a>
-
-        <a href="./worship.html" class="nav-link">
-          Worship
-        </a>
-
-        <a href="./videos.html" class="nav-link">
-          Videos
-        </a>
-
-        <a href="./events.html" class="nav-link">
-          Ministries/Events
-        </a>
-
-        <a href="./giving.html" class="nav-link">
-          Giving
-        </a>
-
-      </nav>
-
-      <button class="menu-toggle"
-              type="button"
-              aria-label="Toggle navigation"
-              aria-controls="main-navigation"
-              aria-expanded="false">
-
-        <span></span>
-        <span></span>
-        <span></span>
-
-      </button>
-
-      <a href="./ContactPage.html" class="contact-button">
-        Contact Us
-      </a>
-
-    </div>
-
-  </header>
+  <div id="header-container"></div>
 
   <main>
 
@@ -408,6 +366,7 @@
         and that we are called not only to teach His Word,
         but also to live according to it, continually
         growing in faith and in the knowledge of His truth
+
         <span class="references">
           (2 Timothy 3:16–17; James 1:22; 2 Peter 3:18).
         </span>
@@ -415,10 +374,14 @@
 
       <p>
         While the Old Testament was written for our learning
+
         <span class="references">(Romans 15:4)</span>,
+
         we recognize that we are now under the New Covenant
         established through Jesus Christ
+
         <span class="references">(Hebrews 9:15–17)</span>.
+
         The teachings of Jesus Christ and His inspired apostles
         serve as our authority in matters of faith and practice,
         guiding us in understanding and obeying the truth
@@ -482,7 +445,9 @@
                 <span class="status-dot"
                       aria-hidden="true"></span>
 
-                <span class="status-text">Unread</span>
+                <span class="status-text">
+                  Unread
+                </span>
 
               </span>
 
@@ -540,7 +505,9 @@
                 <span class="status-dot"
                       aria-hidden="true"></span>
 
-                <span class="status-text">Unread</span>
+                <span class="status-text">
+                  Unread
+                </span>
 
               </span>
 
@@ -613,7 +580,9 @@
                 <span class="status-dot"
                       aria-hidden="true"></span>
 
-                <span class="status-text">Unread</span>
+                <span class="status-text">
+                  Unread
+                </span>
 
               </span>
 
@@ -684,7 +653,9 @@
                 <span class="status-dot"
                       aria-hidden="true"></span>
 
-                <span class="status-text">Unread</span>
+                <span class="status-text">
+                  Unread
+                </span>
 
               </span>
 
@@ -757,7 +728,9 @@
                 <span class="status-dot"
                       aria-hidden="true"></span>
 
-                <span class="status-text">Unread</span>
+                <span class="status-text">
+                  Unread
+                </span>
 
               </span>
 
@@ -850,7 +823,9 @@
                 <span class="status-dot"
                       aria-hidden="true"></span>
 
-                <span class="status-text">Unread</span>
+                <span class="status-text">
+                  Unread
+                </span>
 
               </span>
 
@@ -897,11 +872,9 @@
         </div>
 
         <p class="translation-note">
-
           Scripture quotations are from the
           King James Version (KJV),
           public domain in the United States.
-
         </p>
 
       </div>
@@ -934,6 +907,7 @@
 
   <!-- ======================================
        STANDARD WEBSITE FOOTER
+       CONTROLLED BY FOOTER.CSS
   ====================================== -->
 
   <footer class="site-footer">
@@ -981,15 +955,11 @@
         </p>
 
         <a href="tel:+13018945412">
-
           (301) 894-5412
-
         </a>
 
         <a href="mailto:1oxonhillcoc@gmail.com">
-
           1oxonhillcoc@gmail.com
-
         </a>
 
       </div>
@@ -1017,7 +987,7 @@
                  xmlns="http://www.w3.org/2000/svg"
                  aria-hidden="true">
 
-              <path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.51 1.49-3.89 3.78-3.89 1.1 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/>
+              <path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.51 1.49-3.89 3.78-3.89 1.1 0 2.25.2 2.25.2v2.47H15.2c-1.25 0-1.64.77-1.64 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/>
 
             </svg>
 
@@ -1063,51 +1033,13 @@
   </footer>
 
   <!-- ======================================
-       MOBILE NAVIGATION
-  ====================================== -->
+       PAGE-SPECIFIC JAVASCRIPT
 
-  <script>
-
-    const menuToggle =
-      document.querySelector(".menu-toggle");
-
-    const mainNav =
-      document.querySelector(".main-nav");
-
-
-    menuToggle.addEventListener("click", function () {
-
-      const isOpen =
-        mainNav.classList.toggle("open");
-
-      menuToggle.setAttribute(
-        "aria-expanded",
-        String(isOpen)
-      );
-
-    });
-
-
-    mainNav.querySelectorAll("a").forEach(function (link) {
-
-      link.addEventListener("click", function () {
-
-        mainNav.classList.remove("open");
-
-        menuToggle.setAttribute(
-          "aria-expanded",
-          "false"
-        );
-
-      });
-
-    });
-
-  </script>
-
-  <!-- ======================================
        SPOTLIGHT AND SALVATION CARD
        READING STATUS
+
+       MOBILE NAVIGATION IS HANDLED
+       SEPARATELY BY HEADER.JS
   ====================================== -->
 
   <script>
@@ -1118,7 +1050,9 @@
       new Date().getFullYear();
 
 
-    // SALVATION SPOTLIGHT
+    /* ======================================
+       SALVATION SPOTLIGHT
+    ====================================== */
 
     const salvationSection =
       document.querySelector(".salvation-section");
@@ -1159,22 +1093,31 @@
 
 
     window.addEventListener(
+
       "scroll",
+
       updateSalvationSpotlight,
+
       { passive: true }
+
     );
 
 
     window.addEventListener(
+
       "resize",
+
       updateSalvationSpotlight
+
     );
 
 
     updateSalvationSpotlight();
 
 
-    // MARK SCRIPTURE CARD AS READ
+    /* ======================================
+       MARK SCRIPTURE CARD AS READ
+    ====================================== */
 
     function markCardAsRead(card) {
 
@@ -1184,9 +1127,13 @@
       const statusText =
         card.querySelector(".status-text");
 
+
       if (!status || !statusText) {
+
         return;
+
       }
+
 
       status.classList.remove("unread");
 
@@ -1197,7 +1144,9 @@
     }
 
 
-    // SALVATION CARD ANIMATIONS
+    /* ======================================
+       SALVATION CARD ANIMATIONS
+    ====================================== */
 
     salvationCards.forEach(function (card) {
 
@@ -1208,7 +1157,9 @@
 
       let isAnimating = false;
 
+
       card.open = false;
+
 
       const status =
         card.querySelector(".reading-status");
@@ -1216,12 +1167,15 @@
       const statusText =
         card.querySelector(".status-text");
 
+
       status.classList.remove("read");
 
       status.classList.add("unread");
 
       statusText.textContent = "Unread";
 
+
+      /* COMPLETE CARD ANIMATION */
 
       function finishAnimation(open) {
 
@@ -1238,20 +1192,27 @@
       }
 
 
+      /* EXPAND OR COLLAPSE CARD */
+
       function animateCard(open) {
 
         if (isAnimating) {
+
           return;
+
         }
 
         isAnimating = true;
 
+
         const startHeight =
           card.getBoundingClientRect().height;
+
 
         card.open = true;
 
         card.style.height = "auto";
+
 
         const fullHeight =
           card.scrollHeight;
@@ -1262,10 +1223,13 @@
         const endHeight =
           open ? fullHeight : summaryHeight;
 
+
         card.style.height = startHeight + "px";
 
         card.style.overflow = "hidden";
 
+
+        /* REDUCED MOTION SUPPORT */
 
         if (reducedMotion.matches) {
 
@@ -1279,19 +1243,26 @@
         currentAnimation = card.animate(
 
           [
+
             { height: startHeight + "px" },
+
             { height: endHeight + "px" }
+
           ],
 
           {
+
             duration: 750,
+
             easing: "cubic-bezier(0.22, 1, 0.36, 1)"
+
           }
 
         );
 
 
-        const animation = currentAnimation;
+        const animation =
+          currentAnimation;
 
 
         animation.onfinish = function () {
@@ -1324,21 +1295,29 @@
       }
 
 
+      /* CARD CLICK HANDLER */
+
       summary.addEventListener("click", function (event) {
 
         event.preventDefault();
 
+
         if (isAnimating) {
+
           return;
+
         }
 
+
         const opening = !card.open;
+
 
         if (opening) {
 
           markCardAsRead(card);
 
         }
+
 
         animateCard(opening);
 
