@@ -25,10 +25,17 @@
     href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@400;500;600;700;800;900&display=swap"
     rel="stylesheet">
 
-  <!-- PAGE STYLES -->
+  <!-- ======================================
+       WEBSITE STYLESHEETS
+  ====================================== -->
 
   <link rel="stylesheet" href="./worship.css">
+  <link rel="stylesheet" href="./header.css">
   <link rel="stylesheet" href="./footer.css">
+
+  <!-- SHARED HEADER JAVASCRIPT -->
+
+  <script src="./header.js" defer></script>
 
   <!-- ======================================
        STANDARD RESPONSIVE HERO BANNER
@@ -198,9 +205,6 @@
 
        WHITE TEXT WHEN DISPLAYED
        OVER THE HERO IMAGE
-
-       SPECIFIC SELECTOR PREVENTS
-       WORSHIP.CSS FROM OVERRIDING IT
     ====================================== */
 
     .page-hero .hero-content > p.hero-description {
@@ -430,77 +434,14 @@
        aria-hidden="true"></div>
 
   <!-- ======================================
-       HEADER
+       SHARED WEBSITE HEADER
+
+       LOADED FROM HEADER.HTML
+       STYLED BY HEADER.CSS
+       CONTROLLED BY HEADER.JS
   ====================================== -->
 
-  <header class="site-header">
-
-    <div class="header-container">
-
-      <a href="./"
-         class="site-logo"
-         aria-label="Oxon Hill Church of Christ Home">
-
-        <span class="logo-name">Oxon Hill</span>
-
-        <span class="logo-subtitle">
-          CHURCH OF CHRIST
-        </span>
-
-      </a>
-
-      <nav class="main-nav"
-           id="main-navigation"
-           aria-label="Main navigation">
-
-        <a href="./" class="nav-link">
-          Home
-        </a>
-
-        <a href="./beliefs.html" class="nav-link">
-          What We Believe
-        </a>
-
-        <a href="./worship.html"
-           class="nav-link active"
-           aria-current="page">
-          Worship
-        </a>
-
-        <a href="./videos.html" class="nav-link">
-          Videos
-        </a>
-
-        <a href="./events.html" class="nav-link">
-          Ministries/Events
-        </a>
-
-        <a href="./giving.html" class="nav-link">
-          Giving
-        </a>
-
-      </nav>
-
-      <button class="menu-toggle"
-              type="button"
-              aria-label="Toggle navigation"
-              aria-controls="main-navigation"
-              aria-expanded="false">
-
-        <span></span>
-        <span></span>
-        <span></span>
-
-      </button>
-
-      <a href="./ContactPage.html"
-         class="contact-button">
-        Contact Us
-      </a>
-
-    </div>
-
-  </header>
+  <div id="header-container"></div>
 
   <main>
 
@@ -1096,6 +1037,7 @@
 
   <!-- ======================================
        STANDARD SHARED WEBSITE FOOTER
+       CONTROLLED BY FOOTER.CSS
   ====================================== -->
 
   <footer class="site-footer">
@@ -1143,15 +1085,11 @@
         </p>
 
         <a href="tel:+13018945412">
-
           (301) 894-5412
-
         </a>
 
         <a href="mailto:1oxonhillcoc@gmail.com">
-
           1oxonhillcoc@gmail.com
-
         </a>
 
       </div>
@@ -1179,7 +1117,7 @@
                  xmlns="http://www.w3.org/2000/svg"
                  aria-hidden="true">
 
-              <path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.51 1.49-3.89 3.77-3.89 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/>
+              <path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.51 1.49-3.89 3.78-3.89 1.1 0 2.25.2 2.25.2v2.47H15.2c-1.25 0-1.64.77-1.64 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/>
 
             </svg>
 
@@ -1225,7 +1163,10 @@
   </footer>
 
   <!-- ======================================
-       WEBSITE INTERACTIONS
+       PAGE-SPECIFIC JAVASCRIPT
+
+       MOBILE NAVIGATION IS NOW
+       CONTROLLED BY HEADER.JS
   ====================================== -->
 
   <script>
@@ -1234,46 +1175,6 @@
 
     document.getElementById("current-year").textContent =
       new Date().getFullYear();
-
-
-    /* ======================================
-       MOBILE NAVIGATION
-    ====================================== */
-
-    const menuToggle =
-      document.querySelector(".menu-toggle");
-
-    const mainNav =
-      document.querySelector(".main-nav");
-
-
-    menuToggle.addEventListener("click", function () {
-
-      const isOpen =
-        mainNav.classList.toggle("open");
-
-      menuToggle.setAttribute(
-        "aria-expanded",
-        String(isOpen)
-      );
-
-    });
-
-
-    mainNav.querySelectorAll("a").forEach(function (link) {
-
-      link.addEventListener("click", function () {
-
-        mainNav.classList.remove("open");
-
-        menuToggle.setAttribute(
-          "aria-expanded",
-          "false"
-        );
-
-      });
-
-    });
 
 
     /* ======================================
