@@ -29,13 +29,25 @@
        WEBSITE STYLESHEETS
   ====================================== -->
 
+  <!-- PAGE-SPECIFIC STYLES -->
+
   <link rel="stylesheet" href="./beliefs.css">
+
+  <!-- SHARED HEADER STYLES -->
+
   <link rel="stylesheet" href="./header.css">
+
+  <!-- SHARED FOOTER STYLES -->
+
   <link rel="stylesheet" href="./footer.css">
 
-  <!-- SHARED HEADER JAVASCRIPT -->
+  <!-- ======================================
+       SHARED JAVASCRIPT FILES
+  ====================================== -->
 
   <script src="./header.js" defer></script>
+
+  <script src="./footer.js" defer></script>
 
   <!-- ======================================
        STANDARD RESPONSIVE HERO BANNER
@@ -64,7 +76,6 @@
       max-height: 440px;
 
       aspect-ratio: 16 / 5;
-
       box-sizing: content-box;
 
       margin: 0;
@@ -113,6 +124,7 @@
     .page-hero .hero-inner {
       position: absolute;
       inset: 0;
+
       z-index: 1;
 
       box-sizing: border-box;
@@ -128,7 +140,6 @@
 
       display: flex;
       flex-direction: column;
-
       align-items: center;
       justify-content: center;
 
@@ -162,7 +173,6 @@
       font-family: "Montserrat", Arial, sans-serif;
       font-size: clamp(2.1rem, 4.5vw, 3.6rem);
       font-weight: 800;
-
       line-height: 1.35;
 
       text-shadow: 0 3px 12px rgba(0, 0, 0, 0.75);
@@ -311,7 +321,7 @@
   <!-- ======================================
        SHARED WEBSITE HEADER
 
-       LOADED FROM HEADER.HTML
+       AUTOMATICALLY LOADED FROM HEADER.HTML
        STYLED BY HEADER.CSS
        CONTROLLED BY HEADER.JS
   ====================================== -->
@@ -370,6 +380,7 @@
         <span class="references">
           (2 Timothy 3:16–17; James 1:22; 2 Peter 3:18).
         </span>
+
       </p>
 
       <p>
@@ -871,6 +882,8 @@
 
         </div>
 
+        <!-- SCRIPTURE TRANSLATION NOTICE -->
+
         <p class="translation-note">
           Scripture quotations are from the
           King James Version (KJV),
@@ -906,149 +919,30 @@
   </main>
 
   <!-- ======================================
-       STANDARD WEBSITE FOOTER
-       CONTROLLED BY FOOTER.CSS
+       SHARED WEBSITE FOOTER
+
+       AUTOMATICALLY LOADED FROM FOOTER.HTML
+       STYLED BY FOOTER.CSS
+       CONTROLLED BY FOOTER.JS
+
+       COPYRIGHT YEAR AUTOMATICALLY UPDATED
+       BY FOOTER.JS
   ====================================== -->
 
-  <footer class="site-footer">
-
-    <div class="footer-container">
-
-      <!-- CHURCH DESCRIPTION -->
-
-      <div class="footer-column footer-about">
-
-        <h3>Oxon Hill Church of Christ</h3>
-
-        <p>
-          A congregation committed to worshiping God,
-          studying His Word, and sharing the gospel
-          of Jesus Christ.
-        </p>
-
-      </div>
-
-      <!-- QUICK LINKS -->
-
-      <div class="footer-column">
-
-        <h3>Quick Links</h3>
-
-        <a href="./">Home</a>
-        <a href="./beliefs.html">What We Believe</a>
-        <a href="./worship.html">Worship</a>
-        <a href="./videos.html">Videos</a>
-        <a href="./events.html">Events and Activities</a>
-        <a href="./giving.html">Giving</a>
-
-      </div>
-
-      <!-- VISIT US -->
-
-      <div class="footer-column">
-
-        <h3>Visit Us</h3>
-
-        <p>
-          4201 Brinkley Road<br>
-          Temple Hills, Maryland 20748
-        </p>
-
-        <a href="tel:+13018945412">
-          (301) 894-5412
-        </a>
-
-        <a href="mailto:1oxonhillcoc@gmail.com">
-          1oxonhillcoc@gmail.com
-        </a>
-
-      </div>
-
-      <!-- SOCIAL MEDIA -->
-
-      <div class="footer-column">
-
-        <h3>Connect With Us</h3>
-
-        <div class="footer-social-links">
-
-          <!-- FACEBOOK ICON -->
-
-          <a
-            href="https://www.facebook.com/p/Oxon-Hill-Church-of-Christ-100064627841522/"
-            class="footer-social-icon facebook-icon"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Visit Oxon Hill Church of Christ on Facebook"
-            title="Facebook">
-
-            <svg viewBox="0 0 24 24"
-                 fill="currentColor"
-                 xmlns="http://www.w3.org/2000/svg"
-                 aria-hidden="true">
-
-              <path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.51 1.49-3.89 3.78-3.89 1.1 0 2.25.2 2.25.2v2.47H15.2c-1.25 0-1.64.77-1.64 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/>
-
-            </svg>
-
-          </a>
-
-          <!-- YOUTUBE ICON -->
-
-          <a
-            href="https://www.youtube.com/channel/UCO5NVNcjxsgcHHzc_xCSlww"
-            class="footer-social-icon youtube-icon"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Visit Oxon Hill Church of Christ on YouTube"
-            title="YouTube">
-
-            <svg viewBox="0 0 24 24"
-                 fill="currentColor"
-                 xmlns="http://www.w3.org/2000/svg"
-                 aria-hidden="true">
-
-              <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.2 3.6-6.2 3.6Z"/>
-
-            </svg>
-
-          </a>
-
-        </div>
-
-      </div>
-
-    </div>
-
-    <!-- COPYRIGHT -->
-
-    <div class="footer-bottom">
-
-      &copy; <span id="current-year"></span>
-      Oxon Hill Church of Christ.
-      All rights reserved.
-
-    </div>
-
-  </footer>
+  <div id="footer-container"></div>
 
   <!-- ======================================
        PAGE-SPECIFIC JAVASCRIPT
 
-       SPOTLIGHT AND SALVATION CARD
+       SALVATION SPOTLIGHT
        READING STATUS
+       EXPANDABLE CARD ANIMATIONS
 
-       MOBILE NAVIGATION IS HANDLED
-       SEPARATELY BY HEADER.JS
+       MOBILE NAVIGATION: header.js
+       COPYRIGHT YEAR: footer.js
   ====================================== -->
 
   <script>
-
-    // AUTOMATIC COPYRIGHT YEAR
-
-    document.getElementById("current-year").textContent =
-      new Date().getFullYear();
-
 
     /* ======================================
        SALVATION SPOTLIGHT
@@ -1093,22 +987,15 @@
 
 
     window.addEventListener(
-
       "scroll",
-
       updateSalvationSpotlight,
-
       { passive: true }
-
     );
 
 
     window.addEventListener(
-
       "resize",
-
       updateSalvationSpotlight
-
     );
 
 
@@ -1127,13 +1014,9 @@
       const statusText =
         card.querySelector(".status-text");
 
-
       if (!status || !statusText) {
-
         return;
-
       }
-
 
       status.classList.remove("unread");
 
@@ -1157,16 +1040,13 @@
 
       let isAnimating = false;
 
-
       card.open = false;
-
 
       const status =
         card.querySelector(".reading-status");
 
       const statusText =
         card.querySelector(".status-text");
-
 
       status.classList.remove("read");
 
@@ -1197,22 +1077,17 @@
       function animateCard(open) {
 
         if (isAnimating) {
-
           return;
-
         }
 
         isAnimating = true;
 
-
         const startHeight =
           card.getBoundingClientRect().height;
-
 
         card.open = true;
 
         card.style.height = "auto";
-
 
         const fullHeight =
           card.scrollHeight;
@@ -1222,7 +1097,6 @@
 
         const endHeight =
           open ? fullHeight : summaryHeight;
-
 
         card.style.height = startHeight + "px";
 
@@ -1240,30 +1114,27 @@
         }
 
 
+        /* SMOOTH EXPANSION ANIMATION */
+
         currentAnimation = card.animate(
 
           [
-
             { height: startHeight + "px" },
-
             { height: endHeight + "px" }
-
           ],
 
           {
-
             duration: 750,
-
             easing: "cubic-bezier(0.22, 1, 0.36, 1)"
-
           }
 
         );
 
-
         const animation =
           currentAnimation;
 
+
+        /* ANIMATION COMPLETE */
 
         animation.onfinish = function () {
 
@@ -1275,6 +1146,8 @@
 
         };
 
+
+        /* ANIMATION CANCELLED */
 
         animation.oncancel = function () {
 
@@ -1301,23 +1174,17 @@
 
         event.preventDefault();
 
-
         if (isAnimating) {
-
           return;
-
         }
 
-
         const opening = !card.open;
-
 
         if (opening) {
 
           markCardAsRead(card);
 
         }
-
 
         animateCard(opening);
 
