@@ -28,7 +28,18 @@
   <!-- PAGE STYLES -->
 
   <link rel="stylesheet" href="./giving.css">
+
+  <!-- SHARED WEBSITE HEADER -->
+
+  <link rel="stylesheet" href="./header.css">
+
+  <!-- SHARED WEBSITE FOOTER -->
+
   <link rel="stylesheet" href="./footer.css">
+
+  <!-- SHARED HEADER JAVASCRIPT -->
+
+  <script src="./header.js" defer></script>
 
   <!-- ======================================
        STANDARD RESPONSIVE HERO BANNER
@@ -43,9 +54,7 @@
 
   <style>
 
-    /* ======================================
-       DESKTOP HERO BANNER
-    ====================================== */
+    /* DESKTOP HERO BANNER */
 
     .page-hero {
       position: relative;
@@ -88,6 +97,7 @@
         no-repeat;
 
       color: var(--white);
+
       text-align: center;
 
       border-top: 3px solid var(--orange);
@@ -96,9 +106,7 @@
       overflow: hidden;
     }
 
-    /* ======================================
-       HERO CONTENT
-    ====================================== */
+    /* HERO CONTENT */
 
     .page-hero .hero-container {
       position: absolute;
@@ -297,9 +305,7 @@
 
     }
 
-    /* ======================================
-       SMALL MOBILE DEVICES
-    ====================================== */
+    /* SMALL MOBILE DEVICES */
 
     @media (max-width: 480px) {
 
@@ -331,9 +337,7 @@
 
     }
 
-    /* ======================================
-       EXTRA SMALL MOBILE DEVICES
-    ====================================== */
+    /* EXTRA SMALL MOBILE DEVICES */
 
     @media (max-width: 360px) {
 
@@ -356,9 +360,7 @@
 
     }
 
-    /* ======================================
-       REDUCED MOTION
-    ====================================== */
+    /* REDUCED MOTION */
 
     @media (prefers-reduced-motion: reduce) {
 
@@ -382,79 +384,14 @@
        aria-hidden="true"></div>
 
   <!-- ======================================
-       HEADER
+       SHARED WEBSITE HEADER
+
+       AUTOMATICALLY LOADED FROM header.html
+       CONTROLLED BY header.js
+       STYLED BY header.css
   ====================================== -->
 
-  <header class="site-header">
-
-    <div class="header-container">
-
-      <a class="site-logo"
-         href="./"
-         aria-label="Oxon Hill Church of Christ home">
-
-        <span class="logo-name">Oxon Hill</span>
-
-        <span class="logo-subtitle">
-          CHURCH OF CHRIST
-        </span>
-
-      </a>
-
-      <button class="menu-toggle"
-              type="button"
-              aria-label="Toggle navigation"
-              aria-controls="main-navigation"
-              aria-expanded="false">
-
-        <span></span>
-        <span></span>
-        <span></span>
-
-      </button>
-
-      <nav class="main-nav"
-           id="main-navigation"
-           aria-label="Main navigation">
-
-        <a href="./">Home</a>
-
-        <a href="./beliefs.html">
-          What We Believe
-        </a>
-
-        <a href="./worship.html">
-          Worship
-        </a>
-
-        <a href="./videos.html">
-          Videos
-        </a>
-
-        <a href="./events.html">
-          Ministries/Events
-        </a>
-
-        <a href="./giving.html"
-           class="active"
-           aria-current="page">
-
-          Giving
-
-        </a>
-
-      </nav>
-
-      <a href="./ContactPage.html"
-         class="contact-button">
-
-        Contact Us
-
-      </a>
-
-    </div>
-
-  </header>
+  <div id="header-container"></div>
 
   <main>
 
@@ -561,9 +498,7 @@
 
         </div>
 
-        <!-- ======================================
-             THREE GIVING CARDS
-        ====================================== -->
+        <!-- THREE GIVING CARDS -->
 
         <div class="giving-principles"
              id="giving-principles">
@@ -777,7 +712,7 @@
               Oxon Hill Church of Christ
             </p>
 
-            <!-- PLACEHOLDER: CONFIRM MAILING ADDRESS -->
+            <!-- CONFIRM MAILING ADDRESS -->
 
             <address>
               4201 Brinkley Road<br>
@@ -879,15 +814,11 @@
         </p>
 
         <a href="tel:+13018945412">
-
           (301) 894-5412
-
         </a>
 
         <a href="mailto:1oxonhillcoc@gmail.com">
-
           1oxonhillcoc@gmail.com
-
         </a>
 
       </div>
@@ -1007,15 +938,11 @@
       <div class="zelle-modal-recipient">
 
         <p class="zelle-modal-recipient-name">
-
           Oxon Hill Church of Christ
-
         </p>
 
         <p class="zelle-modal-phone">
-
           (227) 722-5915
-
         </p>
 
         <button type="button"
@@ -1039,9 +966,7 @@
           </svg>
 
           <span id="copy-button-text">
-
             Copy Phone Number
-
           </span>
 
         </button>
@@ -1104,7 +1029,10 @@
   </div>
 
   <!-- ======================================
-       JAVASCRIPT
+       PAGE-SPECIFIC JAVASCRIPT
+
+       MOBILE NAVIGATION IS NOW CONTROLLED
+       BY THE SHARED header.js FILE
   ====================================== -->
 
   <script>
@@ -1113,48 +1041,6 @@
 
     document.getElementById("current-year").textContent =
       new Date().getFullYear();
-
-
-    /* MOBILE NAVIGATION */
-
-    const menuToggle =
-      document.querySelector(".menu-toggle");
-
-    const mainNav =
-      document.querySelector(".main-nav");
-
-
-    if (menuToggle && mainNav) {
-
-      menuToggle.addEventListener("click", () => {
-
-        const isOpen =
-          mainNav.classList.toggle("open");
-
-        menuToggle.setAttribute(
-          "aria-expanded",
-          String(isOpen)
-        );
-
-      });
-
-
-      mainNav.querySelectorAll("a").forEach(link => {
-
-        link.addEventListener("click", () => {
-
-          mainNav.classList.remove("open");
-
-          menuToggle.setAttribute(
-            "aria-expanded",
-            "false"
-          );
-
-        });
-
-      });
-
-    }
 
 
     /* ======================================
@@ -1242,7 +1128,6 @@
       "2277225915";
 
     let previousFocus = null;
-
     let zelleCloseTimer = null;
 
 
@@ -1375,7 +1260,6 @@
 
         const last =
           focusable[focusable.length - 1];
-
 
         if (
           event.shiftKey &&
