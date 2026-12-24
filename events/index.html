@@ -25,42 +25,23 @@
     href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Montserrat:wght@400;600;700;800&display=swap"
     rel="stylesheet">
 
-  <!-- ======================================
-       WEBSITE STYLESHEETS
-  ====================================== -->
-
   <!-- PAGE-SPECIFIC STYLES -->
 
   <link rel="stylesheet" href="./events.css">
 
-  <!-- SHARED HEADER STYLES -->
+  <!-- SHARED HEADER AND FOOTER -->
 
-  <link rel="stylesheet" href="./header.css">
+  <link rel="stylesheet" href="/shared/header.css">
+  <link rel="stylesheet" href="/shared/footer.css">
 
-  <!-- SHARED FOOTER STYLES -->
-
-  <link rel="stylesheet" href="./footer.css">
-
-  <!-- ======================================
-       SHARED JAVASCRIPT FILES
-  ====================================== -->
-
-  <script src="./header.js" defer></script>
-
-  <script src="./footer.js" defer></script>
+  <script src="/shared/header.js" defer></script>
+  <script src="/shared/footer.js" defer></script>
 
   <!-- ======================================
-       STANDARD RESPONSIVE HERO BANNER
-
-       ASPECT RATIO: 16:5
-       MAXIMUM IMAGE HEIGHT: 440PX
-
-       PRESERVES EXISTING SLIDESHOW
+       RESPONSIVE HERO SLIDESHOW
   ====================================== -->
 
   <style>
-
-    /* HERO SECTION */
 
     .page-hero {
       position: relative;
@@ -86,14 +67,12 @@
       overflow: hidden;
     }
 
-    /* STANDARD SLIDESHOW DIMENSIONS */
+    /* SLIDESHOW DIMENSIONS */
 
     .page-hero .hero-slideshow {
       grid-area: 1 / 1;
-
       position: relative;
       inset: auto;
-
       z-index: 0;
 
       align-self: start;
@@ -130,7 +109,6 @@
 
     .page-hero .hero-container {
       grid-area: 1 / 1;
-
       position: relative;
       z-index: 1;
 
@@ -170,7 +148,6 @@
 
       letter-spacing: 0.12em;
       line-height: 1.5;
-
       text-transform: uppercase;
 
       text-shadow: 0 2px 6px rgba(0, 0, 0, 0.75);
@@ -200,7 +177,6 @@
       margin: 0 auto 18px;
 
       background: var(--orange);
-
       border-radius: 10px;
     }
 
@@ -223,9 +199,7 @@
       text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
     }
 
-    /* ======================================
-       LAPTOPS, TABLETS AND IPADS
-    ====================================== */
+    /* TABLETS AND SMALLER DESKTOPS */
 
     @media (max-width: 1408px) {
 
@@ -236,21 +210,18 @@
       .page-hero .eyebrow {
         font-size: clamp(12px, 1.4vw, 17px);
         line-height: 1.3;
-
         margin-bottom: 8px;
       }
 
       .page-hero h1 {
         font-size: clamp(20px, 4vw, 48px);
         line-height: 1.3;
-
         margin-bottom: 10px;
       }
 
       .page-hero .hero-accent {
         width: 60px;
         height: 3px;
-
         margin-bottom: 12px;
       }
 
@@ -261,12 +232,7 @@
 
     }
 
-    /* ======================================
-       MOBILE DEVICES
-
-       DISPLAY LONGER DESCRIPTION BELOW
-       THE IMAGE FOR BETTER READABILITY
-    ====================================== */
+    /* MOBILE DEVICES */
 
     @media (max-width: 700px) {
 
@@ -282,34 +248,28 @@
         grid-area: 1 / 1;
 
         position: relative;
-
         z-index: 1;
 
         align-self: center;
         justify-self: center;
 
         width: 100%;
-
         padding: 8px 14px;
 
         box-sizing: border-box;
-
         text-align: center;
       }
 
       .page-hero .eyebrow {
         font-size: clamp(10px, 2.4vw, 14px);
-
         letter-spacing: 0.08em;
         line-height: 1.2;
-
         margin-bottom: 5px;
       }
 
       .page-hero h1 {
         font-size: clamp(16px, 4.4vw, 30px);
         line-height: 1.25;
-
         margin-bottom: 8px;
 
         text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
@@ -318,7 +278,6 @@
       .page-hero .hero-accent {
         width: 40px;
         height: 3px;
-
         margin: 0 auto;
       }
 
@@ -340,7 +299,6 @@
         line-height: 1.75;
 
         text-align: center;
-
         text-shadow: none;
       }
 
@@ -360,7 +318,6 @@
 
       .page-hero h1 {
         font-size: clamp(16px, 4.4vw, 22px);
-
         margin-bottom: 6px;
       }
 
@@ -409,21 +366,14 @@
 
 <body>
 
-  <!-- ======================================
-       SHARED WEBSITE HEADER
-
-       AUTOMATICALLY LOADED FROM HEADER.HTML
-       STYLED BY HEADER.CSS
-       CONTROLLED BY HEADER.JS
-  ====================================== -->
+  <!-- SHARED WEBSITE HEADER -->
 
   <div id="header-container"></div>
 
   <main>
 
     <!-- ======================================
-         STANDARD RESPONSIVE HERO BANNER
-         EXISTING THREE-IMAGE SLIDESHOW
+         HERO SLIDESHOW
     ====================================== -->
 
     <section class="page-hero"
@@ -467,7 +417,7 @@
     </section>
 
     <!-- ======================================
-         CHURCH CALENDAR
+         CHURCH EVENTS CALENDAR
     ====================================== -->
 
     <section class="calendar-section">
@@ -650,7 +600,7 @@
     </section>
 
     <!-- ======================================
-         SCRIPTURE
+         SCRIPTURE SECTION
     ====================================== -->
 
     <section class="scripture-section">
@@ -683,7 +633,7 @@
     </section>
 
     <!-- ======================================
-         INVITATION
+         INVITATION SECTION
     ====================================== -->
 
     <section class="invitation-section">
@@ -704,14 +654,14 @@
 
         <div class="invitation-actions">
 
-          <a href="./ContactPage.html"
+          <a href="/contact/"
              class="primary-button">
 
             Contact Us
 
           </a>
 
-          <a href="./worship.html"
+          <a href="/worship/"
              class="secondary-button">
 
             Learn About Our Worship
@@ -726,37 +676,15 @@
 
   </main>
 
-  <!-- ======================================
-       SHARED WEBSITE FOOTER
-
-       AUTOMATICALLY LOADED FROM FOOTER.HTML
-       STYLED BY FOOTER.CSS
-       CONTROLLED BY FOOTER.JS
-
-       COPYRIGHT YEAR AUTOMATICALLY UPDATED
-       BY FOOTER.JS
-  ====================================== -->
+  <!-- SHARED WEBSITE FOOTER -->
 
   <div id="footer-container"></div>
 
   <!-- ======================================
-       PAGE-SPECIFIC JAVASCRIPT
-
-       CHURCH CALENDAR
-       ANNUAL HOLIDAYS
-       EASTERN TIME
-       CALENDAR NAVIGATION
-       SPECIAL EVENTS
-
-       MOBILE NAVIGATION: header.js
-       COPYRIGHT YEAR: footer.js
+       CALENDAR JAVASCRIPT
   ====================================== -->
 
   <script>
-
-    /* ======================================
-       LOAD EVENTS FROM JSON
-    ====================================== */
 
     let specialEvents = {};
 
@@ -764,7 +692,7 @@
 
       try {
 
-        const response = await fetch("./events.json", {
+        const response = await fetch("/events.json", {
           cache: "no-store"
         });
 
@@ -805,11 +733,6 @@
 
     }
 
-
-    /* ======================================
-       CALENDAR SETUP
-    ====================================== */
-
     const calendarDays =
       document.getElementById("calendar-days");
 
@@ -826,10 +749,7 @@
       "Saturday"
     ];
 
-
-    /* ======================================
-       EASTERN TIME
-    ====================================== */
+    /* GET CURRENT EASTERN DATE */
 
     function getEasternToday() {
 
@@ -856,13 +776,9 @@
     const initialToday = getEasternToday();
 
     let displayedYear = initialToday.year;
-
     let displayedMonth = initialToday.month;
 
-
-    /* ======================================
-       ANNUAL HOLIDAYS
-    ====================================== */
+    /* AUTOMATIC RECURRING HOLIDAYS */
 
     function getRecurringEvents(year, month, day) {
 
@@ -895,11 +811,6 @@
         addHoliday(fixedHolidays[dateKey]);
       }
 
-
-      /* ======================================
-         FLOATING HOLIDAY HELPERS
-      ====================================== */
-
       function nthWeekday(
         targetMonth,
         weekday,
@@ -915,7 +826,6 @@
 
       }
 
-
       function lastWeekday(targetMonth, weekday) {
 
         const lastDay =
@@ -926,96 +836,57 @@
 
       }
 
-
-      /* ======================================
-         FLOATING HOLIDAYS
-      ====================================== */
-
-      /* MARTIN LUTHER KING JR. DAY */
-
       if (
         month === 0 &&
         day === nthWeekday(0, 1, 3)
       ) {
-
         addHoliday("Martin Luther King Jr. Day");
-
       }
-
-
-      /* PRESIDENTS' DAY */
 
       if (
         month === 1 &&
         day === nthWeekday(1, 1, 3)
       ) {
-
         addHoliday("Presidents' Day");
-
       }
-
-
-      /* MEMORIAL DAY */
 
       if (
         month === 4 &&
         day === lastWeekday(4, 1)
       ) {
-
         addHoliday("Memorial Day");
-
       }
-
-
-      /* LABOR DAY */
 
       if (
         month === 8 &&
         day === nthWeekday(8, 1, 1)
       ) {
-
         addHoliday("Labor Day");
-
       }
-
-
-      /* COLUMBUS DAY */
 
       if (
         month === 9 &&
         day === nthWeekday(9, 1, 2)
       ) {
-
         addHoliday("Columbus Day");
-
       }
-
-
-      /* THANKSGIVING DAY */
 
       if (
         month === 10 &&
         day === nthWeekday(10, 4, 4)
       ) {
-
         addHoliday("Thanksgiving Day");
-
       }
 
-
-      /* ======================================
-         EASTER CALCULATION
-      ====================================== */
+      /* CALCULATE EASTER DATE */
 
       function getEasterDate(year) {
 
         const a = year % 19;
         const b = Math.floor(year / 100);
         const c = year % 100;
-
         const d = Math.floor(b / 4);
         const e = b % 4;
-
         const f = Math.floor((b + 8) / 25);
         const g = Math.floor((b - f + 1) / 3);
 
@@ -1023,7 +894,6 @@
           (19 * a + b - d - g + 15) % 30;
 
         const i = Math.floor(c / 4);
-
         const k = c % 4;
 
         const l =
@@ -1056,19 +926,14 @@
         month === easter.getMonth() &&
         day === easter.getDate()
       ) {
-
         addHoliday("Easter");
-
       }
 
       return holidays;
 
     }
 
-
-    /* ======================================
-       DATE KEY
-    ====================================== */
+    /* FORMAT DATE KEY */
 
     function formatDateKey(year, month, day) {
 
@@ -1080,10 +945,7 @@
 
     }
 
-
-    /* ======================================
-       SCROLL CALENDAR TO TODAY
-    ====================================== */
+    /* AUTOMATICALLY SCROLL TO TODAY */
 
     function scrollCalendarToToday() {
 
@@ -1123,15 +985,11 @@
 
     }
 
-
-    /* ======================================
-       RENDER CALENDAR
-    ====================================== */
+    /* RENDER MONTHLY CALENDAR */
 
     function renderCalendar(scrollToToday = false) {
 
       calendarDays.replaceChildren();
-
       calendarDays.scrollTop = 0;
 
       calendarMonthTitle.textContent =
@@ -1177,6 +1035,7 @@
           );
 
         const allEvents = [
+
           ...getRecurringEvents(
             displayedYear,
             displayedMonth,
@@ -1184,17 +1043,13 @@
           ),
 
           ...(specialEvents[dateKey] || [])
+
         ];
 
         const isToday =
           displayedYear === today.year &&
           displayedMonth === today.month &&
           day === today.day;
-
-
-        /* ======================================
-           DAY ROW
-        ====================================== */
 
         const dayRow =
           document.createElement("div");
@@ -1211,11 +1066,6 @@
           );
 
         }
-
-
-        /* ======================================
-           DATE COLUMN
-        ====================================== */
 
         const dateColumn =
           document.createElement("div");
@@ -1239,11 +1089,7 @@
         weekdayLabel.textContent = weekday;
 
         dateColumn.appendChild(dateNumber);
-
         dateColumn.appendChild(weekdayLabel);
-
-
-        /* TODAY LABEL */
 
         if (isToday) {
 
@@ -1259,19 +1105,11 @@
 
         }
 
-
-        /* ======================================
-           EVENTS COLUMN
-        ====================================== */
-
         const eventsColumn =
           document.createElement("div");
 
         eventsColumn.className =
           "calendar-events";
-
-
-        /* NO EVENTS */
 
         if (allEvents.length === 0) {
 
@@ -1287,8 +1125,6 @@
 
         } else {
 
-          /* DISPLAY SCHEDULED EVENTS */
-
           allEvents.forEach(event => {
 
             const eventElement =
@@ -1303,9 +1139,6 @@
             title.textContent = event.title;
 
             eventElement.appendChild(title);
-
-
-            /* DISPLAY EVENT TIME */
 
             if (event.time) {
 
@@ -1329,36 +1162,24 @@
 
         }
 
-
-        /* ADD COMPLETED DAY ROW */
-
         dayRow.appendChild(dateColumn);
-
         dayRow.appendChild(eventsColumn);
 
         calendarDays.appendChild(dayRow);
 
       }
 
-
-      /* AUTOMATICALLY SCROLL TO TODAY */
-
       if (scrollToToday) {
 
         requestAnimationFrame(() => {
-
           scrollCalendarToToday();
-
         });
 
       }
 
     }
 
-
-    /* ======================================
-       PREVIOUS MONTH BUTTON
-    ====================================== */
+    /* PREVIOUS MONTH */
 
     document.getElementById("previous-month")
       .addEventListener("click", () => {
@@ -1368,7 +1189,6 @@
         if (displayedMonth < 0) {
 
           displayedMonth = 11;
-
           displayedYear--;
 
         }
@@ -1377,10 +1197,7 @@
 
       });
 
-
-    /* ======================================
-       NEXT MONTH BUTTON
-    ====================================== */
+    /* NEXT MONTH */
 
     document.getElementById("next-month")
       .addEventListener("click", () => {
@@ -1390,7 +1207,6 @@
         if (displayedMonth > 11) {
 
           displayedMonth = 0;
-
           displayedYear++;
 
         }
@@ -1399,10 +1215,7 @@
 
       });
 
-
-    /* ======================================
-       RETURN TO TODAY
-    ====================================== */
+    /* RETURN TO TODAY */
 
     document.getElementById("current-month-button")
       .addEventListener("click", () => {
@@ -1410,17 +1223,13 @@
         const today = getEasternToday();
 
         displayedYear = today.year;
-
         displayedMonth = today.month;
 
         renderCalendar(true);
 
       });
 
-
-    /* ======================================
-       INITIALIZE CALENDAR
-    ====================================== */
+    /* INITIALIZE CALENDAR */
 
     renderCalendar(true);
 
@@ -1432,14 +1241,9 @@
 
   </script>
 
-  <!-- ======================================
-       FEATURED EVENTS
+  <!-- FEATURED EVENTS JAVASCRIPT -->
 
-       PRESERVES UPCOMING AND PAST
-       EVENT FUNCTIONALITY
-  ====================================== -->
-
-  <script src="./featured-events.js" defer></script>
+  <script src="/featured-events.js" defer></script>
 
 </body>
 
