@@ -25,34 +25,23 @@
     href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Montserrat:wght@400;600;700;800&display=swap"
     rel="stylesheet">
 
-  <!-- ======================================
-       WEBSITE STYLESHEETS
-  ====================================== -->
+  <!-- PAGE-SPECIFIC STYLES -->
 
   <link rel="stylesheet" href="./giving.css">
-  <link rel="stylesheet" href="./header.css">
-  <link rel="stylesheet" href="./footer.css">
 
-  <!-- ======================================
-       SHARED WEBSITE COMPONENTS
-  ====================================== -->
+  <!-- SHARED HEADER AND FOOTER -->
 
-  <script src="./header.js" defer></script>
-  <script src="./footer.js" defer></script>
+  <link rel="stylesheet" href="/shared/header.css">
+  <link rel="stylesheet" href="/shared/footer.css">
+
+  <script src="/shared/header.js" defer></script>
+  <script src="/shared/footer.js" defer></script>
 
   <!-- ======================================
        STANDARD RESPONSIVE HERO BANNER
-
-       IMAGE: GivingHeroBanner.png
-       ASPECT RATIO: 16:5
-       MAXIMUM CONTENT HEIGHT: 440PX
   ====================================== -->
 
   <style>
-
-    /* ======================================
-       DESKTOP HERO BANNER
-    ====================================== */
 
     .page-hero {
       position: relative;
@@ -95,7 +84,6 @@
         no-repeat;
 
       color: var(--white);
-
       text-align: center;
 
       border-top: 3px solid var(--orange);
@@ -104,9 +92,7 @@
       overflow: hidden;
     }
 
-    /* ======================================
-       HERO CONTENT
-    ====================================== */
+    /* HERO CONTENT */
 
     .page-hero .hero-container {
       position: absolute;
@@ -146,7 +132,6 @@
 
       letter-spacing: 0.12em;
       line-height: 1.5;
-
       text-transform: uppercase;
 
       text-shadow: 0 2px 6px rgba(0, 0, 0, 0.75);
@@ -201,10 +186,7 @@
     }
 
     /* ======================================
-       TABLETS, IPADS AND SMALLER DESKTOPS
-
-       PRESERVE THE ENTIRE IMAGE
-       WITHOUT CROPPING OR DISTORTION
+       TABLETS AND SMALLER DESKTOPS
     ====================================== */
 
     @media (max-width: 1408px) {
@@ -225,24 +207,19 @@
 
       .page-hero .eyebrow {
         font-size: clamp(12px, 1.4vw, 17px);
-
         margin: 0 0 8px;
-
         line-height: 1.3;
       }
 
       .page-hero h1 {
         font-size: clamp(24px, 4.5vw, 50px);
-
         margin: 0 0 10px;
-
         line-height: 1.3;
       }
 
       .page-hero .hero-accent {
         width: 60px;
         height: 3px;
-
         margin-bottom: 12px;
       }
 
@@ -255,8 +232,6 @@
 
     /* ======================================
        MOBILE DEVICES
-
-       ALL TEXT REMAINS INSIDE THE BANNER
     ====================================== */
 
     @media (max-width: 700px) {
@@ -267,18 +242,14 @@
 
       .page-hero .eyebrow {
         font-size: clamp(10px, 2.4vw, 14px);
-
         letter-spacing: 0.08em;
         line-height: 1.2;
-
         margin: 0 0 4px;
       }
 
       .page-hero h1 {
         font-size: clamp(18px, 4.8vw, 32px);
-
         line-height: 1.2;
-
         margin: 0 0 5px;
 
         text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
@@ -287,13 +258,11 @@
       .page-hero .hero-accent {
         width: 40px;
         height: 3px;
-
         margin: 0 auto 6px;
       }
 
       .page-hero .hero-description {
         max-width: 580px;
-
         font-size: clamp(12px, 3vw, 16px);
         line-height: 1.28;
 
@@ -305,9 +274,7 @@
 
     }
 
-    /* ======================================
-       SMALL MOBILE DEVICES
-    ====================================== */
+    /* SMALL MOBILE DEVICES */
 
     @media (max-width: 480px) {
 
@@ -321,14 +288,12 @@
 
       .page-hero h1 {
         font-size: clamp(18px, 4.8vw, 24px);
-
         margin-bottom: 4px;
       }
 
       .page-hero .hero-accent {
         width: 35px;
         height: 3px;
-
         margin-bottom: 5px;
       }
 
@@ -339,9 +304,7 @@
 
     }
 
-    /* ======================================
-       EXTRA SMALL MOBILE DEVICES
-    ====================================== */
+    /* EXTRA SMALL MOBILE DEVICES */
 
     @media (max-width: 360px) {
 
@@ -364,9 +327,7 @@
 
     }
 
-    /* ======================================
-       REDUCED MOTION
-    ====================================== */
+    /* REDUCED MOTION */
 
     @media (prefers-reduced-motion: reduce) {
 
@@ -383,27 +344,20 @@
 <body>
 
   <!-- ======================================
-       STATIONARY OVAL SPOTLIGHT
+       GIVING SPOTLIGHT OVERLAY
   ====================================== -->
 
   <div class="giving-spotlight-overlay"
        aria-hidden="true"></div>
 
-  <!-- ======================================
-       SHARED WEBSITE HEADER
-
-       LOADED FROM HEADER.HTML
-       STYLED BY HEADER.CSS
-       CONTROLLED BY HEADER.JS
-  ====================================== -->
+  <!-- SHARED WEBSITE HEADER -->
 
   <div id="header-container"></div>
 
   <main>
 
     <!-- ======================================
-         STANDARD RESPONSIVE HERO BANNER
-         IMAGE: GivingHeroBanner.png
+         HERO BANNER
     ====================================== -->
 
     <section class="page-hero"
@@ -430,7 +384,7 @@
     </section>
 
     <!-- ======================================
-         SCRIPTURE
+         SCRIPTURE SECTION
     ====================================== -->
 
     <section class="scripture-section">
@@ -460,7 +414,7 @@
     </section>
 
     <!-- ======================================
-         BIBLICAL PRINCIPLE
+         THE PURPOSE OF GIVING
     ====================================== -->
 
     <section class="giving-section"
@@ -503,10 +457,6 @@
           </p>
 
         </div>
-
-        <!-- ======================================
-             THREE GIVING CARDS
-        ====================================== -->
 
         <div class="giving-principles"
              id="giving-principles">
@@ -566,7 +516,7 @@
     </section>
 
     <!-- ======================================
-         ELECTRONIC GIVING
+         ONLINE GIVING
     ====================================== -->
 
     <section class="online-giving-section"
@@ -757,7 +707,7 @@
           1 Corinthians 16:2 (KJV)
         </p>
 
-        <a href="./ContactPage.html"
+        <a href="/contact/"
            class="secondary-button">
 
           Contact Us
@@ -770,18 +720,12 @@
 
   </main>
 
-  <!-- ======================================
-       SHARED WEBSITE FOOTER
-
-       LOADED FROM FOOTER.HTML
-       STYLED BY FOOTER.CSS
-       CONTROLLED BY FOOTER.JS
-  ====================================== -->
+  <!-- SHARED WEBSITE FOOTER -->
 
   <div id="footer-container"></div>
 
   <!-- ======================================
-       ZELLE POP-UP MODAL
+       ZELLE INSTRUCTIONS POP-UP
   ====================================== -->
 
   <div class="zelle-modal-overlay"
@@ -827,15 +771,11 @@
       <div class="zelle-modal-recipient">
 
         <p class="zelle-modal-recipient-name">
-
           Oxon Hill Church of Christ
-
         </p>
 
         <p class="zelle-modal-phone">
-
           (227) 722-5915
-
         </p>
 
         <button type="button"
@@ -859,9 +799,7 @@
           </svg>
 
           <span id="copy-button-text">
-
             Copy Phone Number
-
           </span>
 
         </button>
@@ -904,11 +842,9 @@
       </div>
 
       <p class="zelle-modal-warning">
-
         Please verify the recipient information before sending.
         Contributions should only be sent after confirming the
         correct recipient in your banking app.
-
       </p>
 
       <button type="button"
@@ -925,20 +861,12 @@
 
   <!-- ======================================
        PAGE-SPECIFIC JAVASCRIPT
-
-       MOBILE NAVIGATION IS CONTROLLED
-       BY HEADER.JS
-
-       COPYRIGHT YEAR IS CONTROLLED
-       BY FOOTER.JS
   ====================================== -->
 
   <script>
 
     /* ======================================
-       STATIONARY GIVING SPOTLIGHT
-
-       SAME BEHAVIOR ON ALL DEVICES
+       GIVING SPOTLIGHT
     ====================================== */
 
     const givingSection =
@@ -946,7 +874,6 @@
 
     const spotlightOverlay =
       document.querySelector(".giving-spotlight-overlay");
-
 
     function updateGivingSpotlight() {
 
@@ -974,22 +901,18 @@
 
     }
 
-
     window.addEventListener(
       "scroll",
       updateGivingSpotlight,
       { passive: true }
     );
 
-
     window.addEventListener(
       "resize",
       updateGivingSpotlight
     );
 
-
     updateGivingSpotlight();
-
 
     /* ======================================
        ZELLE POP-UP
@@ -1022,10 +945,7 @@
     let previousFocus = null;
     let zelleCloseTimer = null;
 
-
-    /* ======================================
-       OPEN ZELLE MODAL
-    ====================================== */
+    /* OPEN ZELLE MODAL */
 
     function openZelleModal() {
 
@@ -1058,10 +978,7 @@
 
     }
 
-
-    /* ======================================
-       CLOSE ZELLE MODAL
-    ====================================== */
+    /* CLOSE ZELLE MODAL */
 
     function closeZelleModal() {
 
@@ -1070,8 +987,10 @@
       document.body.classList.remove("modal-open");
 
       if (
+
         previousFocus &&
         typeof previousFocus.focus === "function"
+
       ) {
 
         previousFocus.focus();
@@ -1095,10 +1014,7 @@
 
     }
 
-
-    /* ======================================
-       MODAL BUTTONS
-    ====================================== */
+    /* MODAL BUTTONS */
 
     openZelleButton.addEventListener(
       "click",
@@ -1115,10 +1031,7 @@
       closeZelleModal
     );
 
-
-    /* ======================================
-       CLOSE WHEN CLICKING OUTSIDE THE MODAL
-    ====================================== */
+    /* CLOSE WHEN CLICKING OUTSIDE */
 
     zelleModal.addEventListener("click", event => {
 
@@ -1130,10 +1043,7 @@
 
     });
 
-
-    /* ======================================
-       ESCAPE KEY AND FOCUS TRAP
-    ====================================== */
+    /* ESCAPE KEY AND FOCUS TRAP */
 
     document.addEventListener("keydown", event => {
 
@@ -1163,10 +1073,11 @@
         const last =
           focusable[focusable.length - 1];
 
-
         if (
+
           event.shiftKey &&
           document.activeElement === first
+
         ) {
 
           event.preventDefault();
@@ -1174,8 +1085,10 @@
           last.focus();
 
         } else if (
+
           !event.shiftKey &&
           document.activeElement === last
+
         ) {
 
           event.preventDefault();
@@ -1188,7 +1101,6 @@
 
     });
 
-
     /* ======================================
        COPY ZELLE PHONE NUMBER
     ====================================== */
@@ -1198,8 +1110,10 @@
       try {
 
         if (
+
           navigator.clipboard &&
           window.isSecureContext
+
         ) {
 
           await navigator.clipboard.writeText(
@@ -1228,7 +1142,9 @@
           document.body.removeChild(temporaryInput);
 
           if (!copied) {
+
             throw new Error("Copy failed");
+
           }
 
         }
