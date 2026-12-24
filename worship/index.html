@@ -16,57 +16,30 @@
   <!-- GOOGLE FONTS -->
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
-
-  <link rel="preconnect"
-        href="https://fonts.gstatic.com"
+  <link rel="preconnect" href="https://fonts.gstatic.com"
         crossorigin>
 
   <link
     href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@400;500;600;700;800;900&display=swap"
     rel="stylesheet">
 
-  <!-- ======================================
-       WEBSITE STYLESHEETS
-  ====================================== -->
-
-  <!-- PAGE-SPECIFIC STYLES -->
+  <!-- WEBSITE STYLESHEETS -->
 
   <link rel="stylesheet" href="./worship.css">
+  <link rel="stylesheet" href="/shared/header.css">
+  <link rel="stylesheet" href="/shared/footer.css">
 
-  <!-- SHARED HEADER STYLES -->
+  <!-- SHARED JAVASCRIPT -->
 
-  <link rel="stylesheet" href="./header.css">
-
-  <!-- SHARED FOOTER STYLES -->
-
-  <link rel="stylesheet" href="./footer.css">
-
-  <!-- ======================================
-       SHARED JAVASCRIPT FILES
-  ====================================== -->
-
-  <script src="./header.js" defer></script>
-
-  <script src="./footer.js" defer></script>
+  <script src="/shared/header.js" defer></script>
+  <script src="/shared/footer.js" defer></script>
 
   <!-- ======================================
-       STANDARD RESPONSIVE HERO BANNER
-
-       MATCHES OTHER WEBSITE PAGES
-
+       RESPONSIVE WORSHIP HERO BANNER
        IMAGE: Worship1.jpg
-       ASPECT RATIO: 16:5
-       MAXIMUM IMAGE HEIGHT: 440PX
-
-       MOBILE DESCRIPTION MATCHES
-       MINISTRIES AND EVENTS PAGE
   ====================================== -->
 
   <style>
-
-    /* ======================================
-       HERO SECTION
-    ====================================== */
 
     .page-hero {
       position: relative;
@@ -88,20 +61,13 @@
       border: none;
 
       color: var(--white);
-
       text-align: center;
 
       overflow: hidden;
     }
 
-    /* ======================================
-       STANDARD HERO IMAGE
-       SAME DIMENSIONS AS OTHER PAGES
-    ====================================== */
-
     .worship-hero-image {
       grid-area: 1 / 1;
-
       align-self: start;
 
       width: 100%;
@@ -141,13 +107,10 @@
       overflow: hidden;
     }
 
-    /* ======================================
-       HERO CONTENT
-    ====================================== */
+    /* HERO CONTENT */
 
     .page-hero .hero-content {
       grid-area: 1 / 1;
-
       position: relative;
       z-index: 1;
 
@@ -207,16 +170,10 @@
       text-shadow: 0 3px 12px rgba(0, 0, 0, 0.75);
     }
 
-    /* ======================================
-       DESKTOP HERO DESCRIPTION
-
-       WHITE TEXT WHEN DISPLAYED
-       OVER THE HERO IMAGE
-    ====================================== */
+    /* HERO DESCRIPTION */
 
     .page-hero .hero-content > p.hero-description {
       max-width: 850px;
-
       margin: 0 auto;
 
       color: #f1f5fb;
@@ -228,9 +185,7 @@
       text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
     }
 
-    /* ======================================
-       LAPTOPS AND LARGE TABLETS
-    ====================================== */
+    /* TABLETS AND SMALLER DESKTOPS */
 
     @media (max-width: 1408px) {
 
@@ -250,16 +205,7 @@
 
     }
 
-    /* ======================================
-       TABLETS AND IPADS
-
-       KEEP THE HERO BANNER CONSISTENT
-
-       PLACE THE LONGER DESCRIPTION
-       UNDERNEATH THE IMAGE
-
-       MATCH MINISTRIES AND EVENTS PAGE
-    ====================================== */
+    /* TABLETS AND MOBILE DEVICES */
 
     @media (max-width: 900px) {
 
@@ -283,7 +229,6 @@
         width: 100%;
 
         padding: 10px 18px;
-
         box-sizing: border-box;
 
         text-align: center;
@@ -318,17 +263,12 @@
         line-height: 1.75;
 
         text-align: center;
-
         text-shadow: none;
       }
 
     }
 
-    /* ======================================
-       MOBILE DEVICES
-
-       DESCRIPTION MATCHES EVENTS PAGE
-    ====================================== */
+    /* MOBILE DEVICES */
 
     @media (max-width: 700px) {
 
@@ -340,7 +280,6 @@
         margin: 0 0 5px;
 
         font-size: clamp(10px, 2.4vw, 14px);
-
         letter-spacing: 0.08em;
         line-height: 1.2;
       }
@@ -366,9 +305,7 @@
 
     }
 
-    /* ======================================
-       SMALL MOBILE DEVICES
-    ====================================== */
+    /* SMALL MOBILE DEVICES */
 
     @media (max-width: 480px) {
 
@@ -386,9 +323,7 @@
 
     }
 
-    /* ======================================
-       EXTRA SMALL MOBILE DEVICES
-    ====================================== */
+    /* EXTRA SMALL MOBILE DEVICES */
 
     @media (max-width: 360px) {
 
@@ -404,15 +339,12 @@
         padding: 20px 15px 0;
 
         color: #263445;
-
         text-shadow: none;
       }
 
     }
 
-    /* ======================================
-       REDUCED MOTION
-    ====================================== */
+    /* REDUCED MOTION */
 
     @media (prefers-reduced-motion: reduce) {
 
@@ -428,27 +360,19 @@
 
 <body>
 
-  <!-- ======================================
-       OVAL SPOTLIGHT OVERLAY
-  ====================================== -->
+  <!-- WORSHIP SPOTLIGHT OVERLAY -->
 
   <div class="worship-spotlight-overlay"
        aria-hidden="true"></div>
 
-  <!-- ======================================
-       SHARED WEBSITE HEADER
-
-       AUTOMATICALLY LOADED FROM HEADER.HTML
-       STYLED BY HEADER.CSS
-       CONTROLLED BY HEADER.JS
-  ====================================== -->
+  <!-- SHARED WEBSITE HEADER -->
 
   <div id="header-container"></div>
 
   <main>
 
     <!-- ======================================
-         RESPONSIVE WORSHIP HERO BANNER
+         WORSHIP HERO BANNER
     ====================================== -->
 
     <section class="page-hero"
@@ -511,7 +435,7 @@
       <div class="card-list">
 
         <!-- ======================================
-             CARD 1: SINGING
+             SINGING
         ====================================== -->
 
         <details class="worship-card">
@@ -582,7 +506,7 @@
         </details>
 
         <!-- ======================================
-             CARD 2: PRAYER
+             PRAYER
         ====================================== -->
 
         <details class="worship-card">
@@ -654,7 +578,7 @@
         </details>
 
         <!-- ======================================
-             CARD 3: PREACHING AND TEACHING
+             PREACHING AND TEACHING
         ====================================== -->
 
         <details class="worship-card">
@@ -724,7 +648,7 @@
         </details>
 
         <!-- ======================================
-             CARD 4: THE LORD'S SUPPER
+             THE LORD'S SUPPER
         ====================================== -->
 
         <details class="worship-card">
@@ -795,7 +719,7 @@
         </details>
 
         <!-- ======================================
-             CARD 5: GIVING
+             GIVING
         ====================================== -->
 
         <details class="worship-card">
@@ -898,9 +822,7 @@
 
         <div class="schedule-grid">
 
-          <!-- ======================================
-               SUNDAY
-          ====================================== -->
+          <!-- SUNDAY -->
 
           <article class="day-card">
 
@@ -934,9 +856,7 @@
 
           </article>
 
-          <!-- ======================================
-               WEDNESDAY
-          ====================================== -->
+          <!-- WEDNESDAY -->
 
           <article class="day-card">
 
@@ -956,9 +876,7 @@
 
           </article>
 
-          <!-- ======================================
-               SATURDAY
-          ====================================== -->
+          <!-- SATURDAY -->
 
           <article class="day-card">
 
@@ -1031,7 +949,7 @@
           </a>
 
           <a class="secondary-button"
-             href="./ContactPage.html">
+             href="/contact/">
 
             Contact Us
 
@@ -1045,42 +963,23 @@
 
   </main>
 
-  <!-- ======================================
-       SHARED WEBSITE FOOTER
-
-       AUTOMATICALLY LOADED FROM FOOTER.HTML
-       STYLED BY FOOTER.CSS
-       CONTROLLED BY FOOTER.JS
-
-       COPYRIGHT YEAR AUTOMATICALLY UPDATED
-       BY FOOTER.JS
-  ====================================== -->
+  <!-- SHARED WEBSITE FOOTER -->
 
   <div id="footer-container"></div>
 
   <!-- ======================================
        PAGE-SPECIFIC JAVASCRIPT
-
-       WORSHIP SPOTLIGHT
-       READING STATUS
-       SMOOTH CARD ANIMATIONS
-
-       MOBILE NAVIGATION: header.js
-       COPYRIGHT YEAR: footer.js
   ====================================== -->
 
   <script>
 
-    /* ======================================
-       OVAL SPOTLIGHT EFFECT
-    ====================================== */
+    /* WORSHIP SPOTLIGHT EFFECT */
 
     const worshipSection =
       document.querySelector(".worship-section");
 
     const spotlightOverlay =
       document.querySelector(".worship-spotlight-overlay");
-
 
     function updateWorshipSpotlight() {
 
@@ -1106,27 +1005,21 @@
 
     }
 
-
     window.addEventListener(
       "scroll",
       updateWorshipSpotlight,
       { passive: true }
     );
 
-
     window.addEventListener(
       "resize",
       updateWorshipSpotlight
     );
 
-
     updateWorshipSpotlight();
 
 
-    /* ======================================
-       READING STATUS AND SMOOTH
-       CARD EXPANSION
-    ====================================== */
+    /* EXPANDABLE WORSHIP CARDS */
 
     const reducedMotion =
       window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -1144,7 +1037,6 @@
         card.open = false;
 
         card.style.height = "";
-
         card.style.overflow = "";
 
         const status =
@@ -1154,7 +1046,6 @@
           card.querySelector(".status-text");
 
         status.classList.remove("read");
-
         status.classList.add("unread");
 
         statusText.textContent = "Unread";
@@ -1163,13 +1054,10 @@
 
     }
 
-
     resetWorshipCards();
 
 
-    /* ======================================
-       EXPAND AND COLLAPSE WORSHIP CARDS
-    ====================================== */
+    /* INITIALIZE CARD ANIMATIONS */
 
     worshipCards.forEach(function (card) {
 
@@ -1183,7 +1071,6 @@
         card.querySelector(".status-text");
 
       let isAnimating = false;
-
 
       summary.addEventListener("click", function (event) {
 
@@ -1199,7 +1086,6 @@
         if (opening) {
 
           status.classList.remove("unread");
-
           status.classList.add("read");
 
           statusText.textContent = "Read";
@@ -1217,14 +1103,12 @@
 
         }
 
-
         isAnimating = true;
 
         const startHeight =
           card.getBoundingClientRect().height;
 
         card.open = true;
-
         card.style.height = "auto";
 
         const fullHeight =
@@ -1236,9 +1120,7 @@
         const endHeight =
           opening ? fullHeight : summaryHeight;
 
-
         card.style.height = startHeight + "px";
-
         card.style.overflow = "hidden";
 
 
@@ -1266,16 +1148,13 @@
           card.open = opening;
 
           card.style.height = "";
-
           card.style.overflow = "";
 
           isAnimating = false;
 
         };
 
-
         animation.onfinish = finishAnimation;
-
         animation.oncancel = finishAnimation;
 
       });
@@ -1283,9 +1162,7 @@
     });
 
 
-    /* ======================================
-       RESET CARDS WHEN RETURNING TO PAGE
-    ====================================== */
+    /* RESET CARDS WHEN RETURNING TO PAGE */
 
     window.addEventListener("pageshow", function () {
 
