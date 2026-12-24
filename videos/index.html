@@ -25,55 +25,30 @@
     href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@400;500;600;700;800;900&display=swap"
     rel="stylesheet">
 
-  <!-- ======================================
-       WEBSITE STYLESHEETS
-  ====================================== -->
-
-  <!-- PAGE-SPECIFIC STYLES -->
+  <!-- PAGE STYLES -->
 
   <link rel="stylesheet" href="./videos.css">
 
-  <!-- SHARED HEADER STYLES -->
+  <!-- SHARED HEADER AND FOOTER STYLES -->
 
-  <link rel="stylesheet" href="./header.css">
+  <link rel="stylesheet" href="/shared/header.css">
+  <link rel="stylesheet" href="/shared/footer.css">
 
-  <!-- SHARED FOOTER STYLES -->
+  <!-- SHARED JAVASCRIPT -->
 
-  <link rel="stylesheet" href="./footer.css">
-
-  <!-- ======================================
-       SHARED JAVASCRIPT FILES
-  ====================================== -->
-
-  <script src="./header.js" defer></script>
-
-  <script src="./footer.js" defer></script>
+  <script src="/shared/header.js" defer></script>
+  <script src="/shared/footer.js" defer></script>
 
   <!-- ======================================
        STANDARD RESPONSIVE HERO BANNER
-
-       MATCHES OTHER WEBSITE PAGES
-
-       IMAGE: VideoHeroBanner.png
-       ORIGINAL DIMENSIONS: 2048 x 640
-       ASPECT RATIO: 16:5
-       MAXIMUM CONTENT HEIGHT: 440PX
-
-       ALL TEXT REMAINS INSIDE THE BANNER
   ====================================== -->
 
   <style>
 
-    /* ======================================
-       DESKTOP HERO BANNER
-    ====================================== */
-
     .page-hero {
       position: relative;
-
       width: 100%;
       height: auto;
-
       min-height: 0;
       max-height: 440px;
 
@@ -117,14 +92,11 @@
       overflow: hidden;
     }
 
-    /* ======================================
-       HERO CONTENT
-    ====================================== */
+    /* HERO CONTENT */
 
     .page-hero > .content-width {
       position: absolute;
       inset: 0;
-
       z-index: 1;
 
       width: 100%;
@@ -158,7 +130,6 @@
 
       letter-spacing: 0.12em;
       line-height: 1.5;
-
       text-transform: uppercase;
 
       text-shadow: 0 2px 6px rgba(0, 0, 0, 0.65);
@@ -199,10 +170,7 @@
     }
 
     /* ======================================
-       TABLETS, IPADS AND SMALLER DESKTOPS
-
-       PRESERVE THE ENTIRE IMAGE WITHOUT
-       CROPPING OR DISTORTION
+       TABLETS AND SMALLER DESKTOPS
     ====================================== */
 
     @media (max-width: 1408px) {
@@ -223,26 +191,20 @@
 
       .page-hero .eyebrow {
         font-size: clamp(12px, 1.4vw, 17px);
-
         margin: 0 0 8px;
-
         line-height: 1.3;
       }
 
       .page-hero h1 {
         font-size: clamp(20px, 4vw, 48px);
-
         line-height: 1.3;
-
         margin: 0 auto 10px;
       }
 
       .page-hero .video-hero-description {
         max-width: 800px;
-
         font-size: clamp(14px, 1.5vw, 17px);
         line-height: 1.5;
-
         margin: 0 auto;
       }
 
@@ -250,10 +212,6 @@
 
     /* ======================================
        MOBILE PHONES
-
-       FULL IMAGE
-       ALL TEXT INSIDE THE BANNER
-       NO SEPARATE NAVY SECTION
     ====================================== */
 
     @media (max-width: 700px) {
@@ -264,10 +222,8 @@
 
       .page-hero .eyebrow {
         font-size: clamp(10px, 2.4vw, 14px);
-
         letter-spacing: 0.08em;
         line-height: 1.2;
-
         margin: 0 0 4px;
 
         text-shadow: 0 2px 6px rgba(0, 0, 0, 0.85);
@@ -275,9 +231,7 @@
 
       .page-hero h1 {
         font-size: clamp(16px, 4.4vw, 30px);
-
         line-height: 1.2;
-
         margin: 0 auto 5px;
 
         text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
@@ -285,7 +239,6 @@
 
       .page-hero .video-hero-description {
         max-width: 580px;
-
         font-size: clamp(12px, 3vw, 16px);
         line-height: 1.28;
 
@@ -297,9 +250,7 @@
 
     }
 
-    /* ======================================
-       SMALL MOBILE DEVICES
-    ====================================== */
+    /* SMALL MOBILE DEVICES */
 
     @media (max-width: 480px) {
 
@@ -323,9 +274,7 @@
 
     }
 
-    /* ======================================
-       EXTRA SMALL MOBILE PHONES
-    ====================================== */
+    /* EXTRA SMALL MOBILE PHONES */
 
     @media (max-width: 360px) {
 
@@ -350,9 +299,7 @@
 
     }
 
-    /* ======================================
-       REDUCED MOTION
-    ====================================== */
+    /* REDUCED MOTION */
 
     @media (prefers-reduced-motion: reduce) {
 
@@ -368,19 +315,13 @@
 
 <body>
 
-  <!-- ======================================
-       VIDEO SPOTLIGHT OVERLAY
-  ====================================== -->
+  <!-- VIDEO SPOTLIGHT OVERLAY -->
 
   <div class="video-spotlight-overlay"
        aria-hidden="true"></div>
 
   <!-- ======================================
        SHARED WEBSITE HEADER
-
-       AUTOMATICALLY LOADED FROM HEADER.HTML
-       STYLED BY HEADER.CSS
-       CONTROLLED BY HEADER.JS
   ====================================== -->
 
   <div id="header-container"></div>
@@ -388,8 +329,7 @@
   <main>
 
     <!-- ======================================
-         STANDARD RESPONSIVE HERO BANNER
-         IMAGE: VideoHeroBanner.png
+         HERO BANNER
     ====================================== -->
 
     <section class="page-hero"
@@ -458,9 +398,7 @@
 
       </div>
 
-      <!-- ======================================
-           VIDEO PLAYER
-      ====================================== -->
+      <!-- VIDEO PLAYER -->
 
       <div class="video-spotlight-target"
            id="spotlight-target">
@@ -595,9 +533,7 @@
 
         <div class="schedule-grid">
 
-          <!-- ======================================
-               SUNDAY
-          ====================================== -->
+          <!-- SUNDAY -->
 
           <article class="schedule-card">
 
@@ -614,7 +550,6 @@
               <div class="schedule-item">
 
                 <span>Bible Study</span>
-
                 <strong>9:30 AM</strong>
 
               </div>
@@ -622,7 +557,6 @@
               <div class="schedule-item">
 
                 <span>Worship</span>
-
                 <strong>10:30 AM</strong>
 
               </div>
@@ -636,9 +570,7 @@
 
           </article>
 
-          <!-- ======================================
-               WEDNESDAY
-          ====================================== -->
+          <!-- WEDNESDAY -->
 
           <article class="schedule-card">
 
@@ -655,7 +587,6 @@
               <div class="schedule-item">
 
                 <span>Bible Study via Zoom</span>
-
                 <strong>7:00 PM</strong>
 
               </div>
@@ -764,7 +695,7 @@
 
           </a>
 
-          <a href="./ContactPage.html"
+          <a href="/contact/"
              class="bottom-contact-button">
 
             Contact Us
@@ -781,38 +712,21 @@
 
   <!-- ======================================
        SHARED WEBSITE FOOTER
-
-       AUTOMATICALLY LOADED FROM FOOTER.HTML
-       STYLED BY FOOTER.CSS
-       CONTROLLED BY FOOTER.JS
-
-       COPYRIGHT YEAR AUTOMATICALLY UPDATED
-       BY FOOTER.JS
   ====================================== -->
 
   <div id="footer-container"></div>
 
   <!-- ======================================
-       PAGE-SPECIFIC JAVASCRIPT
-
-       VIDEO SPOTLIGHT EFFECT
-
-       MOBILE NAVIGATION: header.js
-       COPYRIGHT YEAR: footer.js
+       VIDEO SPOTLIGHT JAVASCRIPT
   ====================================== -->
 
   <script>
-
-    /* ======================================
-       VIDEO SPOTLIGHT EFFECT
-    ====================================== */
 
     const spotlightTarget =
       document.getElementById("spotlight-target");
 
     const spotlightOverlay =
       document.querySelector(".video-spotlight-overlay");
-
 
     function updateVideoSpotlight() {
 
@@ -826,18 +740,15 @@
         rect.top <= viewportMiddle &&
         rect.bottom >= viewportMiddle;
 
-
       spotlightOverlay.classList.toggle(
         "active",
         active
       );
 
-
       spotlightTarget.classList.toggle(
         "spotlight-active",
         active
       );
-
 
       if (active) {
 
@@ -865,19 +776,16 @@
 
     }
 
-
     window.addEventListener(
       "scroll",
       updateVideoSpotlight,
       { passive: true }
     );
 
-
     window.addEventListener(
       "resize",
       updateVideoSpotlight
     );
-
 
     updateVideoSpotlight();
 
