@@ -29,30 +29,17 @@
        WEBSITE STYLESHEETS
   ====================================== -->
 
-  <!-- PAGE-SPECIFIC STYLES -->
-
   <link rel="stylesheet" href="./beliefs.css">
+  <link rel="stylesheet" href="/shared/header.css">
+  <link rel="stylesheet" href="/shared/footer.css">
 
-  <!-- SHARED HEADER STYLES -->
+  <!-- SHARED JAVASCRIPT -->
 
-  <link rel="stylesheet" href="./header.css">
-
-  <!-- SHARED FOOTER STYLES -->
-
-  <link rel="stylesheet" href="./footer.css">
-
-  <!-- ======================================
-       SHARED JAVASCRIPT FILES
-  ====================================== -->
-
-  <script src="./header.js" defer></script>
-
-  <script src="./footer.js" defer></script>
+  <script src="/shared/header.js" defer></script>
+  <script src="/shared/footer.js" defer></script>
 
   <!-- ======================================
        STANDARD RESPONSIVE HERO BANNER
-
-       MATCHES ALL WEBSITE HERO BANNERS
 
        IMAGE: BeliefHeroBanner.png
        ORIGINAL DIMENSIONS: 2048 x 640
@@ -61,10 +48,6 @@
   ====================================== -->
 
   <style>
-
-    /* ======================================
-       DESKTOP HERO BANNER
-    ====================================== */
 
     .page-hero {
       position: relative;
@@ -113,13 +96,10 @@
       border-bottom: 3px solid var(--orange);
 
       text-align: center;
-
       overflow: hidden;
     }
 
-    /* ======================================
-       HERO CONTENT
-    ====================================== */
+    /* HERO CONTENT */
 
     .page-hero .hero-inner {
       position: absolute;
@@ -193,12 +173,7 @@
       text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
     }
 
-    /* ======================================
-       TABLETS AND IPADS
-
-       PRESERVE THE ENTIRE IMAGE
-       WITHOUT STRETCHING OR CROPPING
-    ====================================== */
+    /* TABLETS AND SMALLER DESKTOPS */
 
     @media (max-width: 1408px) {
 
@@ -228,9 +203,7 @@
 
     }
 
-    /* ======================================
-       MOBILE DEVICES
-    ====================================== */
+    /* MOBILE DEVICES */
 
     @media (max-width: 700px) {
 
@@ -242,7 +215,6 @@
         margin: 0 0 5px;
 
         font-size: clamp(10px, 2.4vw, 14px);
-
         letter-spacing: 0.08em;
         line-height: 1.2;
       }
@@ -265,9 +237,7 @@
 
     }
 
-    /* ======================================
-       SMALL MOBILE DEVICES
-    ====================================== */
+    /* SMALL MOBILE DEVICES */
 
     @media (max-width: 480px) {
 
@@ -285,9 +255,7 @@
 
     }
 
-    /* ======================================
-       EXTRA SMALL MOBILE DEVICES
-    ====================================== */
+    /* EXTRA SMALL MOBILE DEVICES */
 
     @media (max-width: 360px) {
 
@@ -311,29 +279,21 @@
 
 <body>
 
-  <!-- ======================================
-       OVAL SPOTLIGHT OVERLAY
-  ====================================== -->
+  <!-- SALVATION SPOTLIGHT OVERLAY -->
 
   <div class="salvation-spotlight-overlay"
        aria-hidden="true"></div>
 
   <!-- ======================================
        SHARED WEBSITE HEADER
-
-       AUTOMATICALLY LOADED FROM HEADER.HTML
-       STYLED BY HEADER.CSS
-       CONTROLLED BY HEADER.JS
+       LOADED FROM /shared/header.html
   ====================================== -->
 
   <div id="header-container"></div>
 
   <main>
 
-    <!-- ======================================
-         RESPONSIVE HERO BANNER
-         IMAGE: BeliefHeroBanner.png
-    ====================================== -->
+    <!-- HERO BANNER -->
 
     <section class="page-hero"
              aria-labelledby="page-title">
@@ -376,23 +336,17 @@
         and that we are called not only to teach His Word,
         but also to live according to it, continually
         growing in faith and in the knowledge of His truth
-
         <span class="references">
           (2 Timothy 3:16–17; James 1:22; 2 Peter 3:18).
         </span>
-
       </p>
 
       <p>
         While the Old Testament was written for our learning
-
         <span class="references">(Romans 15:4)</span>,
-
         we recognize that we are now under the New Covenant
         established through Jesus Christ
-
         <span class="references">(Hebrews 9:15–17)</span>.
-
         The teachings of Jesus Christ and His inspired apostles
         serve as our authority in matters of faith and practice,
         guiding us in understanding and obeying the truth
@@ -895,7 +849,7 @@
     </section>
 
     <!-- ======================================
-         CLOSING INVITATION
+         CLOSING SECTION
     ====================================== -->
 
     <section class="closing-section content-width">
@@ -907,7 +861,7 @@
         together and answer your questions from God's Word.
       </p>
 
-      <a href="./ContactPage.html"
+      <a href="/contact/"
          class="closing-button">
 
         Contact Us
@@ -920,33 +874,16 @@
 
   <!-- ======================================
        SHARED WEBSITE FOOTER
-
-       AUTOMATICALLY LOADED FROM FOOTER.HTML
-       STYLED BY FOOTER.CSS
-       CONTROLLED BY FOOTER.JS
-
-       COPYRIGHT YEAR AUTOMATICALLY UPDATED
-       BY FOOTER.JS
+       LOADED FROM /shared/footer.html
   ====================================== -->
 
   <div id="footer-container"></div>
 
   <!-- ======================================
        PAGE-SPECIFIC JAVASCRIPT
-
-       SALVATION SPOTLIGHT
-       READING STATUS
-       EXPANDABLE CARD ANIMATIONS
-
-       MOBILE NAVIGATION: header.js
-       COPYRIGHT YEAR: footer.js
   ====================================== -->
 
   <script>
-
-    /* ======================================
-       SALVATION SPOTLIGHT
-    ====================================== */
 
     const salvationSection =
       document.querySelector(".salvation-section");
@@ -960,6 +897,10 @@
     const reducedMotion =
       window.matchMedia("(prefers-reduced-motion: reduce)");
 
+
+    /* ======================================
+       SALVATION SPOTLIGHT
+    ====================================== */
 
     function updateSalvationSpotlight() {
 
@@ -985,25 +926,22 @@
 
     }
 
-
     window.addEventListener(
       "scroll",
       updateSalvationSpotlight,
       { passive: true }
     );
 
-
     window.addEventListener(
       "resize",
       updateSalvationSpotlight
     );
 
-
     updateSalvationSpotlight();
 
 
     /* ======================================
-       MARK SCRIPTURE CARD AS READ
+       READING STATUS
     ====================================== */
 
     function markCardAsRead(card) {
@@ -1015,7 +953,9 @@
         card.querySelector(".status-text");
 
       if (!status || !statusText) {
+
         return;
+
       }
 
       status.classList.remove("unread");
@@ -1028,7 +968,7 @@
 
 
     /* ======================================
-       SALVATION CARD ANIMATIONS
+       EXPANDABLE SALVATION CARDS
     ====================================== */
 
     salvationCards.forEach(function (card) {
@@ -1037,7 +977,6 @@
         card.querySelector("summary");
 
       let currentAnimation = null;
-
       let isAnimating = false;
 
       card.open = false;
@@ -1049,7 +988,6 @@
         card.querySelector(".status-text");
 
       status.classList.remove("read");
-
       status.classList.add("unread");
 
       statusText.textContent = "Unread";
@@ -1062,11 +1000,9 @@
         card.open = open;
 
         card.style.height = "";
-
         card.style.overflow = "";
 
         isAnimating = false;
-
         currentAnimation = null;
 
       }
@@ -1077,7 +1013,9 @@
       function animateCard(open) {
 
         if (isAnimating) {
+
           return;
+
         }
 
         isAnimating = true;
@@ -1158,7 +1096,6 @@
             isAnimating = false;
 
             card.style.height = "";
-
             card.style.overflow = "";
 
           }
@@ -1175,7 +1112,9 @@
         event.preventDefault();
 
         if (isAnimating) {
+
           return;
+
         }
 
         const opening = !card.open;
