@@ -7,29 +7,47 @@
    1. LOAD footer.html INTO EACH PAGE
    2. AUTOMATICALLY UPDATE COPYRIGHT YEAR
    3. HANDLE FOOTER LOADING ERRORS
+   4. SUPPORT FOLDER-BASED WEBSITE PAGES
 ====================================== */
 
 (function () {
 
   "use strict";
 
+
+  /* ======================================
+     LOCATE SHARED FOOTER FILE
+
+     LOAD FOOTER.HTML FROM THE SAME
+     DIRECTORY AS FOOTER.JS
+  ====================================== */
+
+  const footerFile = new URL(
+    "./footer.html",
+    document.currentScript.src
+  );
+
+
+  /* ======================================
+     LOAD SHARED WEBSITE FOOTER
+  ====================================== */
+
   async function loadFooter() {
 
     const footerContainer =
       document.getElementById("footer-container");
 
-    // Stop if the current page does not
-    // contain a shared footer placeholder.
-
     if (!footerContainer) {
+
       return;
+
     }
 
     try {
 
       /* LOAD SHARED FOOTER HTML */
 
-      const response = await fetch("./footer.html", {
+      const response = await fetch(footerFile, {
         cache: "no-cache"
       });
 
@@ -42,18 +60,22 @@
 
       }
 
-      const footerHTML = await response.text();
+      const footerHTML =
+        await response.text();
 
 
       /* INSERT FOOTER INTO THE PAGE */
 
-      footerContainer.innerHTML = footerHTML;
+      footerContainer.innerHTML =
+        footerHTML;
 
 
       /* AUTOMATIC COPYRIGHT YEAR */
 
       const currentYear =
-        footerContainer.querySelector("#current-year");
+        footerContainer.querySelector(
+          "#current-year"
+        );
 
       if (currentYear) {
 
