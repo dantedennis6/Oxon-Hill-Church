@@ -29,19 +29,24 @@
   >
 
   <!-- ======================================
-       WEBSITE STYLESHEETS
+       PAGE-SPECIFIC STYLESHEET
   ====================================== -->
 
   <link rel="stylesheet" href="./ContactPage.css">
-  <link rel="stylesheet" href="./header.css">
-  <link rel="stylesheet" href="./footer.css">
 
   <!-- ======================================
-       SHARED WEBSITE COMPONENTS
+       SHARED HEADER AND FOOTER STYLES
   ====================================== -->
 
-  <script src="./header.js" defer></script>
-  <script src="./footer.js" defer></script>
+  <link rel="stylesheet" href="/shared/header.css">
+  <link rel="stylesheet" href="/shared/footer.css">
+
+  <!-- ======================================
+       SHARED JAVASCRIPT
+  ====================================== -->
+
+  <script src="/shared/header.js" defer></script>
+  <script src="/shared/footer.js" defer></script>
 
 </head>
 
@@ -50,9 +55,8 @@
   <!-- ======================================
        SHARED WEBSITE HEADER
 
-       AUTOMATICALLY LOADED FROM header.html
-       CONTROLLED BY header.js
-       STYLED BY header.css
+       AUTOMATICALLY LOADED FROM
+       /shared/header.html
   ====================================== -->
 
   <div id="header-container"></div>
@@ -191,9 +195,8 @@
   <!-- ======================================
        SHARED WEBSITE FOOTER
 
-       AUTOMATICALLY LOADED FROM footer.html
-       CONTROLLED BY footer.js
-       STYLED BY footer.css
+       AUTOMATICALLY LOADED FROM
+       /shared/footer.html
   ====================================== -->
 
   <div id="footer-container"></div>
