@@ -1,0 +1,1174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+        content="Learn about biblical giving at Oxon Hill Church of Christ and how to give through Zelle or personal checks.">
+
+  <title>Giving | Oxon Hill Church of Christ</title>
+
+  <!-- GOOGLE FONTS -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Montserrat:wght@400;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- PAGE-SPECIFIC STYLES -->
+
+  <link rel="stylesheet" href="./giving.css">
+
+  <!-- SHARED HEADER AND FOOTER -->
+
+  <link rel="stylesheet" href="/shared/header.css">
+  <link rel="stylesheet" href="/shared/footer.css">
+
+  <script src="/shared/header.js" defer></script>
+  <script src="/shared/footer.js" defer></script>
+
+  <!-- ======================================
+       STANDARD RESPONSIVE HERO BANNER
+  ====================================== -->
+
+  <style>
+
+    .page-hero {
+      position: relative;
+
+      width: 100%;
+      height: auto;
+
+      min-height: 0;
+      max-height: 440px;
+
+      aspect-ratio: 16 / 5;
+      box-sizing: content-box;
+
+      margin: 0;
+      padding: 0;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      background-color: var(--dark-navy);
+
+      background-image:
+        linear-gradient(
+          rgba(5, 20, 43, 0.44),
+          rgba(5, 20, 43, 0.52)
+        ),
+        url("./GivingHeroBanner.png");
+
+      background-size:
+        100% 100%,
+        cover;
+
+      background-position:
+        center center,
+        center center;
+
+      background-repeat:
+        no-repeat,
+        no-repeat;
+
+      color: var(--white);
+      text-align: center;
+
+      border-top: 3px solid var(--orange);
+      border-bottom: 3px solid var(--orange);
+
+      overflow: hidden;
+    }
+
+    /* HERO CONTENT */
+
+    .page-hero .hero-container {
+      position: absolute;
+      inset: 0;
+
+      z-index: 1;
+
+      width: 100%;
+      height: 100%;
+
+      min-height: 0;
+      max-width: 850px;
+
+      margin: auto;
+      padding: 15px 25px;
+
+      box-sizing: border-box;
+
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+
+      text-align: center;
+    }
+
+    /* HERO EYEBROW */
+
+    .page-hero .eyebrow {
+      margin: 0 0 12px;
+
+      color: var(--orange);
+
+      font-family: "Montserrat", Arial, sans-serif;
+      font-size: 1.05rem;
+      font-weight: 800;
+
+      letter-spacing: 0.12em;
+      line-height: 1.5;
+      text-transform: uppercase;
+
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.75);
+    }
+
+    /* HERO TITLE */
+
+    .page-hero h1 {
+      margin: 0 0 15px;
+
+      color: var(--white);
+
+      font-family: "Montserrat", Arial, sans-serif;
+      font-size: clamp(2.5rem, 5vw, 3.8rem);
+      font-weight: 800;
+      line-height: 1.3;
+
+      text-shadow: 0 3px 12px rgba(0, 0, 0, 0.75);
+    }
+
+    /* ORANGE HERO ACCENT */
+
+    .page-hero .hero-accent {
+      width: 75px;
+      height: 4px;
+
+      flex-shrink: 0;
+
+      margin: 0 auto 18px;
+
+      background: var(--orange);
+      border-radius: 10px;
+    }
+
+    /* HERO DESCRIPTION */
+
+    .page-hero .hero-description {
+      max-width: 700px;
+
+      margin: 0 auto;
+      padding: 0;
+
+      color: #e4ecf6;
+
+      font-family: "Lato", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.6;
+
+      text-align: center;
+
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
+    }
+
+    /* ======================================
+       TABLETS AND SMALLER DESKTOPS
+    ====================================== */
+
+    @media (max-width: 1408px) {
+
+      .page-hero {
+        background-size:
+          100% 100%,
+          contain;
+
+        background-position:
+          center center,
+          center center;
+      }
+
+      .page-hero .hero-container {
+        padding: 10px 18px;
+      }
+
+      .page-hero .eyebrow {
+        font-size: clamp(12px, 1.4vw, 17px);
+        margin: 0 0 8px;
+        line-height: 1.3;
+      }
+
+      .page-hero h1 {
+        font-size: clamp(24px, 4.5vw, 50px);
+        margin: 0 0 10px;
+        line-height: 1.3;
+      }
+
+      .page-hero .hero-accent {
+        width: 60px;
+        height: 3px;
+        margin-bottom: 12px;
+      }
+
+      .page-hero .hero-description {
+        font-size: clamp(14px, 1.5vw, 17px);
+        line-height: 1.5;
+      }
+
+    }
+
+    /* ======================================
+       MOBILE DEVICES
+    ====================================== */
+
+    @media (max-width: 700px) {
+
+      .page-hero .hero-container {
+        padding: 6px 12px;
+      }
+
+      .page-hero .eyebrow {
+        font-size: clamp(10px, 2.4vw, 14px);
+        letter-spacing: 0.08em;
+        line-height: 1.2;
+        margin: 0 0 4px;
+      }
+
+      .page-hero h1 {
+        font-size: clamp(18px, 4.8vw, 32px);
+        line-height: 1.2;
+        margin: 0 0 5px;
+
+        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
+      }
+
+      .page-hero .hero-accent {
+        width: 40px;
+        height: 3px;
+        margin: 0 auto 6px;
+      }
+
+      .page-hero .hero-description {
+        max-width: 580px;
+        font-size: clamp(12px, 3vw, 16px);
+        line-height: 1.28;
+
+        margin: 0 auto;
+        padding: 0;
+
+        text-wrap: pretty;
+      }
+
+    }
+
+    /* SMALL MOBILE DEVICES */
+
+    @media (max-width: 480px) {
+
+      .page-hero .hero-container {
+        padding: 5px 10px;
+      }
+
+      .page-hero .eyebrow {
+        margin-bottom: 4px;
+      }
+
+      .page-hero h1 {
+        font-size: clamp(18px, 4.8vw, 24px);
+        margin-bottom: 4px;
+      }
+
+      .page-hero .hero-accent {
+        width: 35px;
+        height: 3px;
+        margin-bottom: 5px;
+      }
+
+      .page-hero .hero-description {
+        font-size: 12px;
+        line-height: 1.25;
+      }
+
+    }
+
+    /* EXTRA SMALL MOBILE DEVICES */
+
+    @media (max-width: 360px) {
+
+      .page-hero .hero-container {
+        padding: 4px 8px;
+      }
+
+      .page-hero .eyebrow {
+        font-size: 10px;
+      }
+
+      .page-hero h1 {
+        font-size: 18px;
+      }
+
+      .page-hero .hero-description {
+        font-size: 11.5px;
+        line-height: 1.25;
+      }
+
+    }
+
+    /* REDUCED MOTION */
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .page-hero h1 {
+        animation: none;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- ======================================
+       GIVING SPOTLIGHT OVERLAY
+  ====================================== -->
+
+  <div class="giving-spotlight-overlay"
+       aria-hidden="true"></div>
+
+  <!-- SHARED WEBSITE HEADER -->
+
+  <div id="header-container"></div>
+
+  <main>
+
+    <!-- ======================================
+         HERO BANNER
+    ====================================== -->
+
+    <section class="page-hero"
+             aria-labelledby="page-title">
+
+      <div class="hero-container">
+
+        <p class="eyebrow">
+          GIVING WITH A CHEERFUL HEART
+        </p>
+
+        <h1 id="page-title">Giving</h1>
+
+        <div class="hero-accent"
+             aria-hidden="true"></div>
+
+        <p class="hero-description">
+          An opportunity to give willingly, cheerfully, and according
+          to the purpose of our hearts.
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- ======================================
+         SCRIPTURE SECTION
+    ====================================== -->
+
+    <section class="scripture-section">
+
+      <div class="content-container">
+
+        <div class="scripture-box">
+
+          <p class="eyebrow">
+            WHAT THE SCRIPTURES TEACH
+          </p>
+
+          <blockquote>
+            “Every man according as he purposeth in his heart,
+            so let him give; not grudgingly, or of necessity:
+            for God loveth a cheerful giver.”
+          </blockquote>
+
+          <p class="scripture-reference">
+            2 Corinthians 9:7 (KJV)
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ======================================
+         THE PURPOSE OF GIVING
+    ====================================== -->
+
+    <section class="giving-section"
+             id="biblical-principle">
+
+      <div class="content-container">
+
+        <div class="section-heading">
+
+          <p class="eyebrow">
+            A BIBLICAL PRINCIPLE
+          </p>
+
+          <h2>The Purpose of Giving</h2>
+
+          <p>
+            Giving is an important part of our worship
+            and service to God.
+          </p>
+
+        </div>
+
+        <div class="giving-content">
+
+          <p>
+            At Oxon Hill Church of Christ, we believe giving should
+            be done willingly and cheerfully, as taught in the Scriptures.
+          </p>
+
+          <p>
+            Each person is encouraged to give according to what they
+            have purposed in their heart, rather than out of reluctance
+            or compulsion.
+          </p>
+
+          <p>
+            The contributions of the congregation help support the
+            work of the church, including the teaching of God's Word,
+            evangelism, and other congregational needs.
+          </p>
+
+        </div>
+
+        <div class="giving-principles"
+             id="giving-principles">
+
+          <!-- WILLINGLY -->
+
+          <article class="principle-card"
+                   data-spotlight-card="1">
+
+            <div class="principle-number">01</div>
+
+            <h3>Willingly</h3>
+
+            <p>
+              Giving should come from a willing heart,
+              not from pressure or compulsion.
+            </p>
+
+          </article>
+
+          <!-- CHEERFULLY -->
+
+          <article class="principle-card"
+                   data-spotlight-card="2">
+
+            <div class="principle-number">02</div>
+
+            <h3>Cheerfully</h3>
+
+            <p>
+              God loves a cheerful giver. Our giving should
+              reflect gratitude and sincerity.
+            </p>
+
+          </article>
+
+          <!-- PURPOSEFULLY -->
+
+          <article class="principle-card"
+                   data-spotlight-card="3">
+
+            <div class="principle-number">03</div>
+
+            <h3>Purposefully</h3>
+
+            <p>
+              Each person should thoughtfully determine
+              what they intend to give.
+            </p>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ======================================
+         ONLINE GIVING
+    ====================================== -->
+
+    <section class="online-giving-section"
+             id="online-giving">
+
+      <div class="content-container">
+
+        <div class="section-heading">
+
+          <p class="eyebrow">
+            ELECTRONIC GIVING
+          </p>
+
+          <h2>Give Through Zelle</h2>
+
+          <p>
+            For those who prefer electronic giving, Zelle provides
+            an additional way to send contributions.
+          </p>
+
+        </div>
+
+        <!-- ZELLE CARD -->
+
+        <div class="zelle-card">
+
+          <div class="zelle-icon"
+               aria-hidden="true">
+
+            <svg viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="1.8"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+
+              <rect x="3" y="5"
+                    width="18" height="14"
+                    rx="3"></rect>
+
+              <path d="M3 10h18"></path>
+
+              <path d="M7 15h4"></path>
+
+            </svg>
+
+          </div>
+
+          <h3>Electronic Contributions</h3>
+
+          <p class="zelle-description">
+            You may give electronically through Zelle using your
+            participating bank or financial institution.
+          </p>
+
+          <div class="zelle-details">
+
+            <p class="zelle-label">
+              ZELLE RECIPIENT INFORMATION
+            </p>
+
+            <p class="zelle-recipient">
+              Oxon Hill Church of Christ
+            </p>
+
+            <p class="zelle-phone-label">
+              Registered Zelle Phone Number
+            </p>
+
+            <p class="zelle-phone">
+              (227) 722-5915
+            </p>
+
+            <p class="zelle-instructions">
+              Use the phone number above when sending a contribution
+              through your bank's Zelle service. Always verify the
+              recipient before sending.
+            </p>
+
+          </div>
+
+          <button type="button"
+                  class="zelle-button"
+                  id="open-zelle-modal"
+                  aria-haspopup="dialog"
+                  aria-controls="zelle-modal">
+
+            Give Through Zelle
+
+          </button>
+
+          <p class="zelle-notice">
+            Click the button above to view instructions for
+            sending a contribution through your banking app.
+          </p>
+
+        </div>
+
+        <!-- ======================================
+             PERSONAL CHECKS
+        ====================================== -->
+
+        <div class="check-card">
+
+          <div class="check-icon"
+               aria-hidden="true">
+
+            <svg viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="1.8"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+
+              <rect x="2.5" y="5"
+                    width="19" height="14"
+                    rx="2"></rect>
+
+              <path d="M6 10h6"></path>
+
+              <path d="M6 14h4"></path>
+
+              <path d="m15 13 2 2 3-4"></path>
+
+            </svg>
+
+          </div>
+
+          <p class="eyebrow">
+            GIVING BY MAIL
+          </p>
+
+          <h3>Personal Checks Accepted</h3>
+
+          <p class="check-description">
+            We also accept personal checks for those who
+            prefer to give by mail.
+          </p>
+
+          <p class="check-mailing-note">
+            Checks can be mailed to our personal address.
+          </p>
+
+          <div class="check-address">
+
+            <p class="check-address-label">
+              MAILING ADDRESS
+            </p>
+
+            <p class="check-recipient">
+              Oxon Hill Church of Christ
+            </p>
+
+            <address>
+              4201 Brinkley Road<br>
+              Temple Hills, Maryland 20748
+            </address>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ======================================
+         CLOSING SCRIPTURE
+    ====================================== -->
+
+    <section class="closing-section">
+
+      <div class="content-container">
+
+        <p class="eyebrow">
+          GIVING AS WE HAVE PROSPERED
+        </p>
+
+        <h2>Giving According to Scripture</h2>
+
+        <p class="closing-verse">
+          “Upon the first day of the week let every one of you
+          lay by him in store, as God hath prospered him,
+          that there be no gatherings when I come.”
+        </p>
+
+        <p class="closing-reference">
+          1 Corinthians 16:2 (KJV)
+        </p>
+
+        <a href="/contact/"
+           class="secondary-button">
+
+          Contact Us
+
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- SHARED WEBSITE FOOTER -->
+
+  <div id="footer-container"></div>
+
+  <!-- ======================================
+       ZELLE INSTRUCTIONS POP-UP
+  ====================================== -->
+
+  <div class="zelle-modal-overlay"
+       id="zelle-modal"
+       role="dialog"
+       aria-modal="true"
+       aria-labelledby="zelle-modal-title"
+       aria-describedby="zelle-modal-description"
+       aria-hidden="true"
+       hidden>
+
+    <div class="zelle-modal-box">
+
+      <!-- CLOSE BUTTON -->
+
+      <button type="button"
+              class="zelle-modal-close"
+              id="close-zelle-modal"
+              aria-label="Close Zelle instructions">
+
+        &times;
+
+      </button>
+
+      <p class="eyebrow">
+        ELECTRONIC GIVING
+      </p>
+
+      <h2 id="zelle-modal-title">
+        Giving Through Zelle
+      </h2>
+
+      <p class="zelle-modal-description"
+         id="zelle-modal-description">
+
+        To make a contribution, open Zelle through your banking
+        app and enter the following recipient information.
+
+      </p>
+
+      <!-- RECIPIENT INFORMATION -->
+
+      <div class="zelle-modal-recipient">
+
+        <p class="zelle-modal-recipient-name">
+          Oxon Hill Church of Christ
+        </p>
+
+        <p class="zelle-modal-phone">
+          (227) 722-5915
+        </p>
+
+        <button type="button"
+                class="zelle-copy-button"
+                id="copy-zelle-phone">
+
+          <svg viewBox="0 0 24 24"
+               fill="none"
+               stroke="currentColor"
+               stroke-width="1.8"
+               stroke-linecap="round"
+               stroke-linejoin="round"
+               aria-hidden="true">
+
+            <rect x="8" y="8"
+                  width="12" height="12"
+                  rx="2"></rect>
+
+            <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path>
+
+          </svg>
+
+          <span id="copy-button-text">
+            Copy Phone Number
+          </span>
+
+        </button>
+
+        <p class="copy-feedback"
+           id="copy-feedback"
+           aria-live="polite"></p>
+
+      </div>
+
+      <!-- ZELLE INSTRUCTIONS -->
+
+      <div class="zelle-modal-steps">
+
+        <p>
+          <strong>1.</strong>
+          Open your banking app and select Zelle.
+        </p>
+
+        <p>
+          <strong>2.</strong>
+          Choose the option to send money.
+        </p>
+
+        <p>
+          <strong>3.</strong>
+          Enter the phone number (227) 722-5915.
+        </p>
+
+        <p>
+          <strong>4.</strong>
+          Verify that the recipient is Oxon Hill Church of Christ.
+        </p>
+
+        <p>
+          <strong>5.</strong>
+          Enter your contribution amount and follow your bank's instructions.
+        </p>
+
+      </div>
+
+      <p class="zelle-modal-warning">
+        Please verify the recipient information before sending.
+        Contributions should only be sent after confirming the
+        correct recipient in your banking app.
+      </p>
+
+      <button type="button"
+              class="zelle-modal-done"
+              id="zelle-modal-done">
+
+        Done
+
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- ======================================
+       PAGE-SPECIFIC JAVASCRIPT
+  ====================================== -->
+
+  <script>
+
+    /* ======================================
+       GIVING SPOTLIGHT
+    ====================================== */
+
+    const givingSection =
+      document.querySelector(".giving-section");
+
+    const spotlightOverlay =
+      document.querySelector(".giving-spotlight-overlay");
+
+    function updateGivingSpotlight() {
+
+      if (!givingSection || !spotlightOverlay) return;
+
+      const rect =
+        givingSection.getBoundingClientRect();
+
+      const viewportMiddle =
+        window.innerHeight / 2;
+
+      const sectionActive =
+        rect.top <= viewportMiddle &&
+        rect.bottom >= viewportMiddle;
+
+      spotlightOverlay.classList.toggle(
+        "active",
+        sectionActive
+      );
+
+      givingSection.classList.toggle(
+        "spotlight-active",
+        sectionActive
+      );
+
+    }
+
+    window.addEventListener(
+      "scroll",
+      updateGivingSpotlight,
+      { passive: true }
+    );
+
+    window.addEventListener(
+      "resize",
+      updateGivingSpotlight
+    );
+
+    updateGivingSpotlight();
+
+    /* ======================================
+       ZELLE POP-UP
+    ====================================== */
+
+    const zelleModal =
+      document.getElementById("zelle-modal");
+
+    const openZelleButton =
+      document.getElementById("open-zelle-modal");
+
+    const closeZelleButton =
+      document.getElementById("close-zelle-modal");
+
+    const zelleDoneButton =
+      document.getElementById("zelle-modal-done");
+
+    const copyZelleButton =
+      document.getElementById("copy-zelle-phone");
+
+    const copyButtonText =
+      document.getElementById("copy-button-text");
+
+    const copyFeedback =
+      document.getElementById("copy-feedback");
+
+    const zellePhoneNumber =
+      "2277225915";
+
+    let previousFocus = null;
+    let zelleCloseTimer = null;
+
+    /* OPEN ZELLE MODAL */
+
+    function openZelleModal() {
+
+      clearTimeout(zelleCloseTimer);
+
+      previousFocus =
+        document.activeElement;
+
+      zelleModal.hidden = false;
+
+      zelleModal.setAttribute(
+        "aria-hidden",
+        "false"
+      );
+
+      document.body.classList.add("modal-open");
+
+      copyButtonText.textContent =
+        "Copy Phone Number";
+
+      copyFeedback.textContent = "";
+
+      requestAnimationFrame(() => {
+
+        zelleModal.classList.add("active");
+
+        closeZelleButton.focus();
+
+      });
+
+    }
+
+    /* CLOSE ZELLE MODAL */
+
+    function closeZelleModal() {
+
+      zelleModal.classList.remove("active");
+
+      document.body.classList.remove("modal-open");
+
+      if (
+
+        previousFocus &&
+        typeof previousFocus.focus === "function"
+
+      ) {
+
+        previousFocus.focus();
+
+      }
+
+      zelleCloseTimer = setTimeout(() => {
+
+        if (!zelleModal.classList.contains("active")) {
+
+          zelleModal.hidden = true;
+
+          zelleModal.setAttribute(
+            "aria-hidden",
+            "true"
+          );
+
+        }
+
+      }, 300);
+
+    }
+
+    /* MODAL BUTTONS */
+
+    openZelleButton.addEventListener(
+      "click",
+      openZelleModal
+    );
+
+    closeZelleButton.addEventListener(
+      "click",
+      closeZelleModal
+    );
+
+    zelleDoneButton.addEventListener(
+      "click",
+      closeZelleModal
+    );
+
+    /* CLOSE WHEN CLICKING OUTSIDE */
+
+    zelleModal.addEventListener("click", event => {
+
+      if (event.target === zelleModal) {
+
+        closeZelleModal();
+
+      }
+
+    });
+
+    /* ESCAPE KEY AND FOCUS TRAP */
+
+    document.addEventListener("keydown", event => {
+
+      if (!zelleModal.classList.contains("active")) return;
+
+      if (event.key === "Escape") {
+
+        closeZelleModal();
+
+        return;
+
+      }
+
+      if (event.key === "Tab") {
+
+        const focusable = Array.from(
+          zelleModal.querySelectorAll(
+            "button:not([disabled]), a[href]"
+          )
+        );
+
+        if (!focusable.length) return;
+
+        const first =
+          focusable[0];
+
+        const last =
+          focusable[focusable.length - 1];
+
+        if (
+
+          event.shiftKey &&
+          document.activeElement === first
+
+        ) {
+
+          event.preventDefault();
+
+          last.focus();
+
+        } else if (
+
+          !event.shiftKey &&
+          document.activeElement === last
+
+        ) {
+
+          event.preventDefault();
+
+          first.focus();
+
+        }
+
+      }
+
+    });
+
+    /* ======================================
+       COPY ZELLE PHONE NUMBER
+    ====================================== */
+
+    copyZelleButton.addEventListener("click", async () => {
+
+      try {
+
+        if (
+
+          navigator.clipboard &&
+          window.isSecureContext
+
+        ) {
+
+          await navigator.clipboard.writeText(
+            zellePhoneNumber
+          );
+
+        } else {
+
+          const temporaryInput =
+            document.createElement("textarea");
+
+          temporaryInput.value =
+            zellePhoneNumber;
+
+          temporaryInput.style.position = "fixed";
+
+          temporaryInput.style.opacity = "0";
+
+          document.body.appendChild(temporaryInput);
+
+          temporaryInput.select();
+
+          const copied =
+            document.execCommand("copy");
+
+          document.body.removeChild(temporaryInput);
+
+          if (!copied) {
+
+            throw new Error("Copy failed");
+
+          }
+
+        }
+
+        copyButtonText.textContent =
+          "Copied!";
+
+        copyFeedback.textContent =
+          "Phone number copied successfully.";
+
+      } catch (error) {
+
+        copyButtonText.textContent =
+          "Copy Phone Number";
+
+        copyFeedback.textContent =
+          "Unable to copy automatically. Please enter 2277225915 manually.";
+
+      }
+
+    });
+
+  </script>
+
+</body>
+
+</html>

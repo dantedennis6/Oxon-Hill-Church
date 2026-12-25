@@ -12,12 +12,11 @@
 
   "use strict";
 
-
   /* =========================================
      LOCATE SHARED HEADER FILE
 
-     USE THE LOCATION OF HEADER.JS
-     TO FIND HEADER.HTML
+     LOAD HEADER.HTML FROM THE SAME
+     DIRECTORY AS HEADER.JS
   ========================================= */
 
   const headerFile = new URL(
@@ -35,11 +34,9 @@
     const headerContainer =
       document.getElementById("header-container");
 
-
     if (!headerContainer) {
       return;
     }
-
 
     try {
 
@@ -53,21 +50,17 @@
 
       }
 
-
       const headerHTML =
         await response.text();
 
-
       headerContainer.innerHTML =
         headerHTML;
-
 
       /* INITIALIZE HEADER FUNCTIONS */
 
       setActiveNavigation();
 
       initializeMobileMenu();
-
 
     } catch (error) {
 
@@ -76,14 +69,13 @@
         error
       );
 
-
       headerContainer.innerHTML = `
         <div class="shared-header-error"
              role="alert">
 
           Website navigation is temporarily unavailable.
 
-          <a href="./">Return to Home</a>
+          <a href="/">Return to Home</a>
 
         </div>
       `;
@@ -96,16 +88,20 @@
   /* =========================================
      NORMALIZE WEBSITE PATHS
 
-     ALLOWS BOTH "/" AND "/INDEX.HTML"
-     TO BE RECOGNIZED AS THE HOME PAGE
+     SUPPORTS BOTH FOLDER URLS AND
+     EXPLICIT INDEX.HTML URLS
+
+     EXAMPLES:
+     /beliefs/
+     /beliefs/index.html
+
+     BOTH REPRESENT THE SAME PAGE
   ========================================= */
 
   function normalizePath(path) {
 
     return path
-
       .replace(/\/index\.html$/i, "/")
-
       .replace(/\/+$/, "");
 
   }
@@ -120,12 +116,10 @@
     const currentPath =
       normalizePath(window.location.pathname);
 
-
     const navigationLinks =
       document.querySelectorAll(
         ".shared-main-nav .shared-nav-link"
       );
-
 
     navigationLinks.forEach(function (link) {
 
@@ -134,16 +128,13 @@
           new URL(link.href).pathname
         );
 
-
       const isCurrentPage =
         linkPath === currentPath;
-
 
       link.classList.toggle(
         "active",
         isCurrentPage
       );
-
 
       if (isCurrentPage) {
 
@@ -163,15 +154,12 @@
     });
 
 
-    /* =========================================
-       CONTACT PAGE ACTIVE STATUS
-    ========================================= */
+    /* CONTACT PAGE ACTIVE STATUS */
 
     const contactButton =
       document.querySelector(
         ".shared-contact-button"
       );
-
 
     if (contactButton) {
 
@@ -180,16 +168,13 @@
           new URL(contactButton.href).pathname
         );
 
-
       const isContactPage =
         contactPath === currentPath;
-
 
       contactButton.classList.toggle(
         "active",
         isContactPage
       );
-
 
       if (isContactPage) {
 
@@ -222,34 +207,26 @@
         ".shared-menu-toggle"
       );
 
-
     const mainNav =
       document.getElementById(
         "shared-main-navigation"
       );
 
-
     if (!menuToggle || !mainNav) {
-
       return;
-
     }
 
 
-    /* =========================================
-       CLOSE MOBILE MENU
-    ========================================= */
+    /* CLOSE MOBILE MENU */
 
     function closeMenu() {
 
       mainNav.classList.remove("open");
 
-
       menuToggle.setAttribute(
         "aria-expanded",
         "false"
       );
-
 
       menuToggle.setAttribute(
         "aria-label",
@@ -259,9 +236,7 @@
     }
 
 
-    /* =========================================
-       OPEN OR CLOSE MOBILE MENU
-    ========================================= */
+    /* OPEN OR CLOSE MOBILE MENU */
 
     menuToggle.addEventListener(
       "click",
@@ -270,30 +245,23 @@
         const isOpen =
           mainNav.classList.toggle("open");
 
-
         menuToggle.setAttribute(
           "aria-expanded",
           String(isOpen)
         );
 
-
         menuToggle.setAttribute(
-
           "aria-label",
-
           isOpen
             ? "Close navigation menu"
             : "Open navigation menu"
-
         );
 
       }
     );
 
 
-    /* =========================================
-       CLOSE MENU AFTER SELECTING A LINK
-    ========================================= */
+    /* CLOSE MENU AFTER SELECTING A LINK */
 
     mainNav.querySelectorAll("a").forEach(
       function (link) {
@@ -307,16 +275,12 @@
     );
 
 
-    /* =========================================
-       CLOSE MENU WHEN CONTACT US
-       BUTTON IS SELECTED
-    ========================================= */
+    /* CLOSE MENU WHEN CONTACT US IS SELECTED */
 
     const contactButton =
       document.querySelector(
         ".shared-contact-button"
       );
-
 
     if (contactButton) {
 
@@ -328,20 +292,15 @@
     }
 
 
-    /* =========================================
-       CLOSE MOBILE MENU WITH ESCAPE KEY
-    ========================================= */
+    /* CLOSE MOBILE MENU WITH ESCAPE KEY */
 
     document.addEventListener(
       "keydown",
       function (event) {
 
         if (
-
           event.key === "Escape" &&
-
           mainNav.classList.contains("open")
-
         ) {
 
           closeMenu();
@@ -354,15 +313,10 @@
     );
 
 
-    /* =========================================
-       CLOSE MOBILE MENU WHEN SWITCHING
-       BACK TO DESKTOP OR TABLET VIEW
-    ========================================= */
+    /* CLOSE MENU WHEN RETURNING TO DESKTOP */
 
     window.addEventListener(
-
       "resize",
-
       function () {
 
         if (window.innerWidth > 700) {
@@ -372,7 +326,6 @@
         }
 
       }
-
     );
 
   }

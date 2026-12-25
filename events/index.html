@@ -1,0 +1,1250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+        content="Explore special programs, gospel meetings, fellowship gatherings, and upcoming events at Oxon Hill Church of Christ.">
+
+  <title>Ministries and Events | Oxon Hill Church of Christ</title>
+
+  <!-- GOOGLE FONTS -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Montserrat:wght@400;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- PAGE-SPECIFIC STYLES -->
+
+  <link rel="stylesheet" href="./events.css">
+
+  <!-- SHARED HEADER AND FOOTER -->
+
+  <link rel="stylesheet" href="/shared/header.css">
+  <link rel="stylesheet" href="/shared/footer.css">
+
+  <script src="/shared/header.js" defer></script>
+  <script src="/shared/footer.js" defer></script>
+
+  <!-- ======================================
+       RESPONSIVE HERO SLIDESHOW
+  ====================================== -->
+
+  <style>
+
+    .page-hero {
+      position: relative;
+      isolation: isolate;
+
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+
+      width: 100%;
+      height: auto;
+      min-height: 0;
+      max-height: none;
+
+      margin: 0;
+      padding: 0;
+
+      background: none;
+      border: none;
+
+      color: var(--white);
+      text-align: center;
+
+      overflow: hidden;
+    }
+
+    /* SLIDESHOW DIMENSIONS */
+
+    .page-hero .hero-slideshow {
+      grid-area: 1 / 1;
+      position: relative;
+      inset: auto;
+      z-index: 0;
+
+      align-self: start;
+
+      width: 100%;
+      height: auto;
+      min-height: 0;
+      max-height: 440px;
+
+      aspect-ratio: 16 / 5;
+      box-sizing: content-box;
+
+      background-color: var(--dark-navy);
+
+      border-top: 3px solid var(--orange);
+      border-bottom: 3px solid var(--orange);
+
+      overflow: hidden;
+    }
+
+    /* SLIDESHOW IMAGES */
+
+    .page-hero .hero-slide {
+      background-size:
+        100% 100%,
+        cover;
+
+      background-repeat:
+        no-repeat,
+        no-repeat;
+    }
+
+    /* HERO CONTENT */
+
+    .page-hero .hero-container {
+      grid-area: 1 / 1;
+      position: relative;
+      z-index: 1;
+
+      align-self: center;
+      justify-self: center;
+
+      width: 100%;
+      max-width: 850px;
+
+      margin: 0;
+      padding: 15px 25px;
+
+      box-sizing: border-box;
+
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+
+      text-align: center;
+    }
+
+    .page-hero .hero-heading {
+      width: 100%;
+    }
+
+    /* HERO EYEBROW */
+
+    .page-hero .eyebrow {
+      margin: 0 0 12px;
+
+      color: var(--orange);
+
+      font-family: "Montserrat", Arial, sans-serif;
+      font-size: 1.05rem;
+      font-weight: 800;
+
+      letter-spacing: 0.12em;
+      line-height: 1.5;
+      text-transform: uppercase;
+
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.75);
+    }
+
+    /* HERO TITLE */
+
+    .page-hero h1 {
+      margin: 0 auto 15px;
+
+      color: var(--white);
+
+      font-family: "Montserrat", Arial, sans-serif;
+      font-size: clamp(2.1rem, 4.5vw, 3.6rem);
+      font-weight: 800;
+      line-height: 1.35;
+
+      text-shadow: 0 3px 12px rgba(0, 0, 0, 0.75);
+    }
+
+    /* ORANGE HEADING ACCENT */
+
+    .page-hero .hero-accent {
+      width: 75px;
+      height: 4px;
+
+      margin: 0 auto 18px;
+
+      background: var(--orange);
+      border-radius: 10px;
+    }
+
+    /* HERO DESCRIPTION */
+
+    .page-hero .hero-description {
+      max-width: 720px;
+
+      margin: 0 auto;
+      padding: 0;
+
+      color: #e4ecf6;
+
+      font-family: "Lato", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.6;
+
+      text-align: center;
+
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
+    }
+
+    /* TABLETS AND SMALLER DESKTOPS */
+
+    @media (max-width: 1408px) {
+
+      .page-hero .hero-container {
+        padding: 10px 18px;
+      }
+
+      .page-hero .eyebrow {
+        font-size: clamp(12px, 1.4vw, 17px);
+        line-height: 1.3;
+        margin-bottom: 8px;
+      }
+
+      .page-hero h1 {
+        font-size: clamp(20px, 4vw, 48px);
+        line-height: 1.3;
+        margin-bottom: 10px;
+      }
+
+      .page-hero .hero-accent {
+        width: 60px;
+        height: 3px;
+        margin-bottom: 12px;
+      }
+
+      .page-hero .hero-description {
+        font-size: clamp(14px, 1.5vw, 17px);
+        line-height: 1.5;
+      }
+
+    }
+
+    /* MOBILE DEVICES */
+
+    @media (max-width: 700px) {
+
+      .page-hero {
+        grid-template-rows: auto auto;
+      }
+
+      .page-hero .hero-container {
+        display: contents;
+      }
+
+      .page-hero .hero-heading {
+        grid-area: 1 / 1;
+
+        position: relative;
+        z-index: 1;
+
+        align-self: center;
+        justify-self: center;
+
+        width: 100%;
+        padding: 8px 14px;
+
+        box-sizing: border-box;
+        text-align: center;
+      }
+
+      .page-hero .eyebrow {
+        font-size: clamp(10px, 2.4vw, 14px);
+        letter-spacing: 0.08em;
+        line-height: 1.2;
+        margin-bottom: 5px;
+      }
+
+      .page-hero h1 {
+        font-size: clamp(16px, 4.4vw, 30px);
+        line-height: 1.25;
+        margin-bottom: 8px;
+
+        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
+      }
+
+      .page-hero .hero-accent {
+        width: 40px;
+        height: 3px;
+        margin: 0 auto;
+      }
+
+      .page-hero .hero-description {
+        grid-area: 2 / 1;
+
+        width: 100%;
+        max-width: 720px;
+
+        margin: 0 auto;
+        padding: 22px 20px 0;
+
+        box-sizing: border-box;
+
+        background: var(--white);
+        color: var(--text);
+
+        font-size: 15px;
+        line-height: 1.75;
+
+        text-align: center;
+        text-shadow: none;
+      }
+
+    }
+
+    /* SMALL MOBILE DEVICES */
+
+    @media (max-width: 480px) {
+
+      .page-hero .hero-heading {
+        padding: 6px 12px;
+      }
+
+      .page-hero .eyebrow {
+        margin-bottom: 4px;
+      }
+
+      .page-hero h1 {
+        font-size: clamp(16px, 4.4vw, 22px);
+        margin-bottom: 6px;
+      }
+
+      .page-hero .hero-accent {
+        width: 35px;
+        height: 3px;
+      }
+
+    }
+
+    /* EXTRA SMALL MOBILE DEVICES */
+
+    @media (max-width: 360px) {
+
+      .page-hero .hero-heading {
+        padding: 5px 8px;
+      }
+
+      .page-hero .eyebrow {
+        font-size: 10px;
+      }
+
+      .page-hero h1 {
+        font-size: 16px;
+      }
+
+      .page-hero .hero-description {
+        padding: 20px 15px 0;
+      }
+
+    }
+
+    /* REDUCED MOTION */
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .page-hero h1 {
+        animation: none;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- SHARED WEBSITE HEADER -->
+
+  <div id="header-container"></div>
+
+  <main>
+
+    <!-- ======================================
+         HERO SLIDESHOW
+    ====================================== -->
+
+    <section class="page-hero"
+             aria-labelledby="page-title">
+
+      <div class="hero-slideshow"
+           aria-hidden="true">
+
+        <div class="hero-slide hero-slide-1"></div>
+        <div class="hero-slide hero-slide-2"></div>
+        <div class="hero-slide hero-slide-3"></div>
+
+      </div>
+
+      <div class="hero-container">
+
+        <div class="hero-heading">
+
+          <p class="eyebrow">
+            FELLOWSHIP AND COMMUNITY
+          </p>
+
+          <h1 id="page-title">
+            Ministries and Events
+          </h1>
+
+          <div class="hero-accent"
+               aria-hidden="true"></div>
+
+        </div>
+
+        <p class="hero-description">
+          Stay connected with the Oxon Hill Church of Christ.
+          Explore upcoming Bible studies, gospel meetings,
+          congregational gatherings, and other activities.
+          We look forward to seeing you!
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- ======================================
+         CHURCH EVENTS CALENDAR
+    ====================================== -->
+
+    <section class="calendar-section">
+
+      <div class="content-container">
+
+        <div class="section-heading">
+
+          <p class="eyebrow">
+            STAY CONNECTED
+          </p>
+
+          <h2>Church Events Calendar</h2>
+
+          <p>
+            Explore our monthly calendar for holidays,
+            upcoming programs, and special congregational activities.
+          </p>
+
+        </div>
+
+        <div class="custom-calendar">
+
+          <div class="custom-calendar-header">
+
+            <!-- PREVIOUS MONTH -->
+
+            <button type="button"
+                    class="calendar-nav-button"
+                    id="previous-month"
+                    aria-label="Previous month">
+
+              <svg viewBox="0 0 24 24"
+                   width="24"
+                   height="24"
+                   fill="none"
+                   stroke="currentColor"
+                   stroke-width="2.5"
+                   stroke-linecap="round"
+                   stroke-linejoin="round"
+                   aria-hidden="true">
+
+                <path d="m15 18-6-6 6-6"/>
+
+              </svg>
+
+            </button>
+
+            <!-- CALENDAR MONTH HEADING -->
+
+            <div class="calendar-month-heading">
+
+              <p>MONTHLY SCHEDULE</p>
+
+              <h3 id="calendar-month-title"></h3>
+
+            </div>
+
+            <!-- NEXT MONTH -->
+
+            <button type="button"
+                    class="calendar-nav-button"
+                    id="next-month"
+                    aria-label="Next month">
+
+              <svg viewBox="0 0 24 24"
+                   width="24"
+                   height="24"
+                   fill="none"
+                   stroke="currentColor"
+                   stroke-width="2.5"
+                   stroke-linecap="round"
+                   stroke-linejoin="round"
+                   aria-hidden="true">
+
+                <path d="m9 18 6-6-6-6"/>
+
+              </svg>
+
+            </button>
+
+          </div>
+
+          <!-- CALENDAR DAYS -->
+
+          <div id="calendar-days"
+               class="calendar-days"
+               aria-live="polite"
+               aria-label="Monthly events calendar"
+               tabindex="0">
+          </div>
+
+          <!-- CALENDAR FOOTER -->
+
+          <div class="custom-calendar-footer">
+
+            <p>
+              All scheduled times are Eastern Time.
+              The calendar automatically displays today's date.
+            </p>
+
+            <button type="button"
+                    id="current-month-button"
+                    class="calendar-today-button">
+
+              Return to Today
+
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ======================================
+         UPCOMING EVENTS
+    ====================================== -->
+
+    <section class="highlights-section upcoming-section"
+             id="upcoming-events">
+
+      <div class="content-container">
+
+        <div class="section-heading">
+
+          <p class="eyebrow">
+            WHAT'S AHEAD
+          </p>
+
+          <h2>Upcoming Events</h2>
+
+          <p>
+            Discover special programs and opportunities
+            to gather with us in the months ahead.
+          </p>
+
+        </div>
+
+        <div class="highlights-grid upcoming-grid"
+             id="upcoming-events-grid">
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ======================================
+         PAST EVENTS
+    ====================================== -->
+
+    <section class="highlights-section past-section"
+             id="past-events">
+
+      <div class="content-container">
+
+        <div class="section-heading">
+
+          <p class="eyebrow">
+            MOMENTS FROM OUR CONGREGATION
+          </p>
+
+          <h2>Past Events and Highlights</h2>
+
+          <p>
+            Look back on special gatherings, gospel teaching,
+            and opportunities for fellowship.
+          </p>
+
+        </div>
+
+        <div class="highlights-grid"
+             id="past-events-grid">
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ======================================
+         SCRIPTURE SECTION
+    ====================================== -->
+
+    <section class="scripture-section">
+
+      <div class="content-container">
+
+        <div class="scripture-box">
+
+          <p class="eyebrow">
+            ENCOURAGING ONE ANOTHER
+          </p>
+
+          <blockquote>
+            “And let us consider one another to provoke
+            unto love and to good works: Not forsaking
+            the assembling of ourselves together, as
+            the manner of some is; but exhorting one
+            another: and so much the more, as ye see
+            the day approaching.”
+          </blockquote>
+
+          <p class="scripture-reference">
+            Hebrews 10:24–25 (KJV)
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ======================================
+         INVITATION SECTION
+    ====================================== -->
+
+    <section class="invitation-section">
+
+      <div class="content-container invitation-content">
+
+        <p class="eyebrow">
+          YOU ARE WELCOME HERE
+        </p>
+
+        <h2>We Would Love to See You!</h2>
+
+        <p class="invitation-description">
+          Whether you are visiting for the first time
+          or looking for a place to study God's Word,
+          we invite you to join us.
+        </p>
+
+        <div class="invitation-actions">
+
+          <a href="/contact/"
+             class="primary-button">
+
+            Contact Us
+
+          </a>
+
+          <a href="/worship/"
+             class="secondary-button">
+
+            Learn About Our Worship
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- SHARED WEBSITE FOOTER -->
+
+  <div id="footer-container"></div>
+
+  <!-- ======================================
+       CALENDAR JAVASCRIPT
+  ====================================== -->
+
+  <script>
+
+    let specialEvents = {};
+
+    async function loadSpecialEvents() {
+
+      try {
+
+        const response = await fetch("/events.json", {
+          cache: "no-store"
+        });
+
+        if (!response.ok) {
+          throw new Error("Unable to load events");
+        }
+
+        const data = await response.json();
+
+        specialEvents = {};
+
+        for (const event of data.events || []) {
+
+          if (!event.date || !event.title) {
+            continue;
+          }
+
+          if (!specialEvents[event.date]) {
+            specialEvents[event.date] = [];
+          }
+
+          specialEvents[event.date].push({
+            title: event.title,
+            time: event.time || "",
+            description: event.description || ""
+          });
+
+        }
+
+      } catch (error) {
+
+        console.error(
+          "Calendar events could not be loaded:",
+          error
+        );
+
+      }
+
+    }
+
+    const calendarDays =
+      document.getElementById("calendar-days");
+
+    const calendarMonthTitle =
+      document.getElementById("calendar-month-title");
+
+    const weekdayNames = [
+      "Sunday",
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ];
+
+    /* GET CURRENT EASTERN DATE */
+
+    function getEasternToday() {
+
+      const parts = new Intl.DateTimeFormat("en-US", {
+        timeZone: "America/New_York",
+        year: "numeric",
+        month: "numeric",
+        day: "numeric"
+      }).formatToParts(new Date());
+
+      const value = type =>
+        Number(
+          parts.find(part => part.type === type).value
+        );
+
+      return {
+        year: value("year"),
+        month: value("month") - 1,
+        day: value("day")
+      };
+
+    }
+
+    const initialToday = getEasternToday();
+
+    let displayedYear = initialToday.year;
+    let displayedMonth = initialToday.month;
+
+    /* AUTOMATIC RECURRING HOLIDAYS */
+
+    function getRecurringEvents(year, month, day) {
+
+      const holidays = [];
+
+      function addHoliday(title) {
+
+        holidays.push({
+          title: title,
+          time: ""
+        });
+
+      }
+
+      const fixedHolidays = {
+        "01-01": "New Year's Day",
+        "06-19": "Juneteenth",
+        "07-04": "Independence Day",
+        "11-11": "Veterans Day",
+        "12-24": "Christmas Eve",
+        "12-25": "Christmas Day",
+        "12-31": "New Year's Eve"
+      };
+
+      const dateKey =
+        String(month + 1).padStart(2, "0") + "-" +
+        String(day).padStart(2, "0");
+
+      if (fixedHolidays[dateKey]) {
+        addHoliday(fixedHolidays[dateKey]);
+      }
+
+      function nthWeekday(
+        targetMonth,
+        weekday,
+        occurrence
+      ) {
+
+        const firstDay =
+          new Date(year, targetMonth, 1).getDay();
+
+        return 1 +
+          ((weekday - firstDay + 7) % 7) +
+          (occurrence - 1) * 7;
+
+      }
+
+      function lastWeekday(targetMonth, weekday) {
+
+        const lastDay =
+          new Date(year, targetMonth + 1, 0);
+
+        return lastDay.getDate() -
+          ((lastDay.getDay() - weekday + 7) % 7);
+
+      }
+
+      if (
+        month === 0 &&
+        day === nthWeekday(0, 1, 3)
+      ) {
+        addHoliday("Martin Luther King Jr. Day");
+      }
+
+      if (
+        month === 1 &&
+        day === nthWeekday(1, 1, 3)
+      ) {
+        addHoliday("Presidents' Day");
+      }
+
+      if (
+        month === 4 &&
+        day === lastWeekday(4, 1)
+      ) {
+        addHoliday("Memorial Day");
+      }
+
+      if (
+        month === 8 &&
+        day === nthWeekday(8, 1, 1)
+      ) {
+        addHoliday("Labor Day");
+      }
+
+      if (
+        month === 9 &&
+        day === nthWeekday(9, 1, 2)
+      ) {
+        addHoliday("Columbus Day");
+      }
+
+      if (
+        month === 10 &&
+        day === nthWeekday(10, 4, 4)
+      ) {
+        addHoliday("Thanksgiving Day");
+      }
+
+      /* CALCULATE EASTER DATE */
+
+      function getEasterDate(year) {
+
+        const a = year % 19;
+        const b = Math.floor(year / 100);
+        const c = year % 100;
+        const d = Math.floor(b / 4);
+        const e = b % 4;
+        const f = Math.floor((b + 8) / 25);
+        const g = Math.floor((b - f + 1) / 3);
+
+        const h =
+          (19 * a + b - d - g + 15) % 30;
+
+        const i = Math.floor(c / 4);
+        const k = c % 4;
+
+        const l =
+          (32 + 2 * e + 2 * i - h - k + 7) % 7;
+
+        const m =
+          Math.floor(
+            (a + 11 * h + 22 * l) / 451
+          );
+
+        const easterMonth =
+          Math.floor(
+            (h + l - 7 * m + 114) / 31
+          );
+
+        const easterDay =
+          ((h + l - 7 * m + 114) % 31) + 1;
+
+        return new Date(
+          year,
+          easterMonth - 1,
+          easterDay
+        );
+
+      }
+
+      const easter = getEasterDate(year);
+
+      if (
+        month === easter.getMonth() &&
+        day === easter.getDate()
+      ) {
+        addHoliday("Easter");
+      }
+
+      return holidays;
+
+    }
+
+    /* FORMAT DATE KEY */
+
+    function formatDateKey(year, month, day) {
+
+      return (
+        year + "-" +
+        String(month + 1).padStart(2, "0") + "-" +
+        String(day).padStart(2, "0")
+      );
+
+    }
+
+    /* AUTOMATICALLY SCROLL TO TODAY */
+
+    function scrollCalendarToToday() {
+
+      const todayRow =
+        calendarDays.querySelector(".is-today");
+
+      if (!todayRow) {
+        return;
+      }
+
+      const calendarHeight =
+        calendarDays.clientHeight;
+
+      const rowHeight =
+        todayRow.offsetHeight;
+
+      const rowPosition =
+        todayRow.offsetTop -
+        calendarDays.offsetTop;
+
+      const targetScroll =
+        rowPosition -
+        (calendarHeight / 2) +
+        (rowHeight / 2);
+
+      const maximumScroll =
+        calendarDays.scrollHeight -
+        calendarHeight;
+
+      const finalScroll =
+        Math.max(
+          0,
+          Math.min(targetScroll, maximumScroll)
+        );
+
+      calendarDays.scrollTop = finalScroll;
+
+    }
+
+    /* RENDER MONTHLY CALENDAR */
+
+    function renderCalendar(scrollToToday = false) {
+
+      calendarDays.replaceChildren();
+      calendarDays.scrollTop = 0;
+
+      calendarMonthTitle.textContent =
+        new Date(
+          displayedYear,
+          displayedMonth,
+          1
+        ).toLocaleString("en-US", {
+          month: "long",
+          year: "numeric"
+        });
+
+      const numberOfDays =
+        new Date(
+          displayedYear,
+          displayedMonth + 1,
+          0
+        ).getDate();
+
+      const today = getEasternToday();
+
+      for (
+        let day = 1;
+        day <= numberOfDays;
+        day++
+      ) {
+
+        const currentDate =
+          new Date(
+            displayedYear,
+            displayedMonth,
+            day
+          );
+
+        const weekday =
+          weekdayNames[currentDate.getDay()];
+
+        const dateKey =
+          formatDateKey(
+            displayedYear,
+            displayedMonth,
+            day
+          );
+
+        const allEvents = [
+
+          ...getRecurringEvents(
+            displayedYear,
+            displayedMonth,
+            day
+          ),
+
+          ...(specialEvents[dateKey] || [])
+
+        ];
+
+        const isToday =
+          displayedYear === today.year &&
+          displayedMonth === today.month &&
+          day === today.day;
+
+        const dayRow =
+          document.createElement("div");
+
+        dayRow.className = "calendar-day";
+
+        if (isToday) {
+
+          dayRow.classList.add("is-today");
+
+          dayRow.setAttribute(
+            "aria-current",
+            "date"
+          );
+
+        }
+
+        const dateColumn =
+          document.createElement("div");
+
+        dateColumn.className = "calendar-date";
+
+        const dateNumber =
+          document.createElement("span");
+
+        dateNumber.className =
+          "calendar-date-number";
+
+        dateNumber.textContent = day;
+
+        const weekdayLabel =
+          document.createElement("span");
+
+        weekdayLabel.className =
+          "calendar-weekday";
+
+        weekdayLabel.textContent = weekday;
+
+        dateColumn.appendChild(dateNumber);
+        dateColumn.appendChild(weekdayLabel);
+
+        if (isToday) {
+
+          const todayLabel =
+            document.createElement("span");
+
+          todayLabel.className =
+            "calendar-today-label";
+
+          todayLabel.textContent = "Today";
+
+          dateColumn.appendChild(todayLabel);
+
+        }
+
+        const eventsColumn =
+          document.createElement("div");
+
+        eventsColumn.className =
+          "calendar-events";
+
+        if (allEvents.length === 0) {
+
+          const emptyLabel =
+            document.createElement("span");
+
+          emptyLabel.className =
+            "calendar-no-event";
+
+          emptyLabel.textContent = "—";
+
+          eventsColumn.appendChild(emptyLabel);
+
+        } else {
+
+          allEvents.forEach(event => {
+
+            const eventElement =
+              document.createElement("div");
+
+            eventElement.className =
+              "calendar-event";
+
+            const title =
+              document.createElement("span");
+
+            title.textContent = event.title;
+
+            eventElement.appendChild(title);
+
+            if (event.time) {
+
+              const time =
+                document.createElement("span");
+
+              time.className =
+                "calendar-event-time";
+
+              time.textContent = event.time;
+
+              eventElement.appendChild(time);
+
+            }
+
+            eventsColumn.appendChild(
+              eventElement
+            );
+
+          });
+
+        }
+
+        dayRow.appendChild(dateColumn);
+        dayRow.appendChild(eventsColumn);
+
+        calendarDays.appendChild(dayRow);
+
+      }
+
+      if (scrollToToday) {
+
+        requestAnimationFrame(() => {
+          scrollCalendarToToday();
+        });
+
+      }
+
+    }
+
+    /* PREVIOUS MONTH */
+
+    document.getElementById("previous-month")
+      .addEventListener("click", () => {
+
+        displayedMonth--;
+
+        if (displayedMonth < 0) {
+
+          displayedMonth = 11;
+          displayedYear--;
+
+        }
+
+        renderCalendar(false);
+
+      });
+
+    /* NEXT MONTH */
+
+    document.getElementById("next-month")
+      .addEventListener("click", () => {
+
+        displayedMonth++;
+
+        if (displayedMonth > 11) {
+
+          displayedMonth = 0;
+          displayedYear++;
+
+        }
+
+        renderCalendar(false);
+
+      });
+
+    /* RETURN TO TODAY */
+
+    document.getElementById("current-month-button")
+      .addEventListener("click", () => {
+
+        const today = getEasternToday();
+
+        displayedYear = today.year;
+        displayedMonth = today.month;
+
+        renderCalendar(true);
+
+      });
+
+    /* INITIALIZE CALENDAR */
+
+    renderCalendar(true);
+
+    loadSpecialEvents().then(() => {
+
+      renderCalendar(true);
+
+    });
+
+  </script>
+
+  <!-- FEATURED EVENTS JAVASCRIPT -->
+
+  <script src="/featured-events.js" defer></script>
+
+</body>
+
+</html>
